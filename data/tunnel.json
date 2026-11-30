@@ -1,8 +1,11 @@
 {
   "base": "https://ai-pc-dev-rag.ngrok-free.app",
   "mcp": "https://ai-pc-dev-rag.ngrok-free.app/8789/mcp",
+  "mcp_alias": "https://ai-pc-dev-rag.ngrok-free.app/ai/mcp",
+  "files": "https://ai-pc-dev-rag.ngrok-free.app/files/ai/",
+  "catalog": "https://ai-pc-dev-rag.ngrok-free.app/",
   "llm": "https://ai-pc-dev-rag.ngrok-free.app/1234/v1/chat/completions",
   "model": "google/gemma-4-e2b",
-  "updated_at": "2026-11-26T00:35:19.592Z",
-  "note": "LLM=/1234 chat · MCP=/8789 AI-news archive tools (not chat)"
+  "updated_at": "2026-11-26T06:43:48.000Z",
+  "note": "Shared ngrok catalog at / ; LLM=/1234 chat · MCP=/8789 AI-news archive · files via /files/ai/"
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-06-25",
-  "generated_at": "2026-06-25T03:56:25+07:00",
+  "generated_at": "2026-06-25T19:00:00+07:00",
   "schema_version": "2.0",
   "stats": {
     "total": 17,
@@ -105,7 +105,7 @@
       "source_name": "Blognone",
       "category": "Thai",
       "urgency": "medium",
-      "content": "Meta is reportedly developing a standalone prediction market app called \"Arena,\" designed to compete with Polymarket and Kalshi but using a points-based system instead of real money, allowing the company to sidestep gambling regulations in the United States and other jurisdictions. The app will be a separate application—not embedded within Facebook or Instagram—though users can sign in with existing Meta accounts. Prediction markets have surged in popularity as crowd-sourced forecasting tools that routinely outperform traditional polls, making Arena a strategically important entry into the information aggregation space. Mark Zuckerberg has told Meta employees that AI-driven productivity gains will allow the company to accelerate development of new product lines at a pace previously unachievable. No official launch date for Arena has been announced. (Source: The New York Times via Blognone)",
+      "content": "Meta กำลังพัฒนาแอปพลิเคชันทำนายตลาดชื่อ 'Arena' ซึ่งคล้ายกับ Polymarket และ Kalshi แต่แตกต่างตรงที่ใช้ระบบแต้มสะสมแทนเงินจริง เพื่อหลีกเลี่ยงข้อจำกัดทางกฎหมายด้านการพนันออนไลน์ แอปนี้จะเป็นแอปพลิเคชันแยกต่างหาก ไม่ได้รวมอยู่ใน Facebook หรือ Instagram แต่ผู้ใช้สามารถล็อกอินด้วยบัญชี Meta เดิมได้ ตลาดทำนายเหตุการณ์กำลังได้รับความนิยมเพิ่มขึ้นอย่างรวดเร็วในฐานะเครื่องมือรวบรวมปัญญาประชาชนที่มีความแม่นยำสูง Mark Zuckerberg ได้บอกกับพนักงาน Meta ว่าประสิทธิภาพจาก AI จะทำให้บริษัทสามารถพัฒนาแอปพลิเคชันใหม่ได้มากขึ้นกว่าเดิม ขณะที่ผู้กำกับดูแลหลายประเทศยังคงศึกษาวิธีควบคุมแพลตฟอร์มประเภทนี้ โดยยังไม่มีกำหนดการเปิดตัว Arena อย่างเป็นทางการ รายงานนี้อ้างอิงจาก The New York Times",
       "source_url": "https://www.blognone.com/node/150977",
       "tech_impact": "การนำ AI มาช่วยเร่งการพัฒนาผลิตภัณฑ์ใหม่ของ Meta แสดงให้เห็นแนวโน้มที่บริษัทเทคโนโลยีขนาดใหญ่ใช้ AI เพื่อเพิ่มความเร็วในการออก product line ใหม่ ส่วนการใช้แต้มแทนเงินเพื่อหลีกเลี่ยง regulation เป็น pattern ที่น่าจับตามองในอุตสาหกรรม",
       "tags": [
@@ -144,7 +144,7 @@
       "source_name": "Blognone",
       "category": "Thai",
       "urgency": "high",
-      "content": "Anthropic has launched Claude Tag on Slack, a major upgrade to its previous Claude for Slack integration, targeting Enterprise and Team plan subscribers and powered by the Claude Opus 4.8 model. Key capabilities include persistent memory across sessions, cross-user conversation context retention, background task execution that does not require the user to stay active in a thread, and deep integration with third-party tools. Anthropic disclosed a striking internal benchmark: 65% of all code written at the company is now authored through @Claude within Slack, illustrating the depth of AI adoption achievable in engineering workflows. Claude Tag marks a meaningful shift from AI-as-chatbot to AI-as-team-member, operating inside real communication environments rather than isolated chat interfaces. (Source: Blognone)",
+      "content": "Anthropic เปิดตัว Claude Tag บน Slack เวอร์ชันที่อัปเกรดครั้งใหญ่สำหรับลูกค้า Enterprise และ Team โดยขับเคลื่อนด้วยโมเดล Claude Opus 4.8 เป็นการแทนที่ Claude for Slack รุ่นเดิม ความสามารถใหม่ที่โดดเด่น ได้แก่ การจดจำบริบทของบทสนทนาข้ามหลายคน ความจำระยะยาวที่คงอยู่ข้ามเซสชัน การรันงานในเบื้องหลังโดยไม่ต้องให้ผู้ใช้รอ และการผสมผสานกับเครื่องมือต่างๆ อย่างลึกซึ้ง ข้อมูลที่น่าสนใจคือ Anthropic เองใช้งาน @Claude บน Slack เขียนโค้ดถึง 65% ของโค้ดทั้งหมดในบริษัท นับเป็นตัวอย่างที่ชัดเจนของการนำ AI มาใช้ในกระบวนการทำงานจริงระดับองค์กร Claude Tag ถือเป็นก้าวสำคัญในการเปลี่ยน AI ให้เป็นสมาชิกทีมที่ทำงานในสภาพแวดล้อมการสื่อสารจริงแทนที่จะเป็นแค่เครื่องมือตอบคำถาม",
       "source_url": "https://www.blognone.com/node/150978",
       "tech_impact": "การที่ Anthropic ระบุว่า 65% ของโค้ดในบริษัทเขียนผ่าน @Claude in Slack เป็น benchmark สำคัญสำหรับองค์กรที่ต้องการวัด AI adoption ในทีม engineering คุณสมบัติ persistent memory และ background task execution ทำให้ Claude Tag เข้าใกล้ความเป็น 'AI coworker' มากกว่า chatbot",
       "tags": [
@@ -183,7 +183,7 @@
       "source_name": "Blognone",
       "category": "Thai",
       "urgency": "low",
-      "content": "Rockstar Games has officially priced Grand Theft Auto VI at $79.99, with an Ultimate Edition at $99.99, making it the most expensive major-publisher console game in history and establishing a new price ceiling for AAA titles industry-wide. Pre-orders open at midnight local time on June 25. Physical box editions will contain only a download code—no disc—signaling a definitive shift toward digital-only distribution even through traditional retail channels. At launch, only the single-player campaign will be available; GTA Online will follow later as a separate release. The game launches exclusively on PlayStation 5 and Xbox Series X/S; no PC release date has been confirmed. The $79.99 price point will be closely watched as a market test for premium AAA pricing. (Source: Blognone)",
+      "content": "Rockstar Games ประกาศราคา GTA VI อย่างเป็นทางการที่ 79.99 ดอลลาร์สหรัฐ และ 99.99 ดอลลาร์สำหรับรุ่น Ultimate Edition ถือเป็นเกมคอนโซลที่มีราคาแพงที่สุดในประวัติศาสตร์จากค่ายใหญ่ การจองล่วงหน้าจะเปิดให้ทำได้เที่ยงคืนของวันที่ 25 มิถุนายนตามเวลาท้องถิ่น เกมเวอร์ชันกล่องจะมีเพียงรหัสดาวน์โหลดเท่านั้น ไม่มีแผ่นดิสก์จริงอยู่ในกล่อง สะท้อนทิศทางของอุตสาหกรรมที่เปลี่ยนไปสู่ดิจิทัลอย่างสมบูรณ์ ในช่วงแรกเปิดตัวจะเล่นได้เฉพาะโหมด Single-player เท่านั้น โดย GTA Online เวอร์ชันใหม่จะตามมาในภายหลัง เกมจะวางจำหน่ายบน PlayStation 5 และ Xbox Series X/S ก่อน ยังไม่มีกำหนดการสำหรับ PC",
       "source_url": "https://www.blognone.com/node/150979",
       "tech_impact": "การตั้งราคาที่ $79.99 ถือเป็นการทดสอบตลาดว่าผู้บริโภคยินดีจ่ายสูงกว่า standard $69.99 ของ AAA games ในปัจจุบันหรือไม่ การเลิกใช้แผ่นดิสก์ในกล่องเป็น inflection point สำคัญของอุตสาหกรรม gaming ที่กำลังเปลี่ยนไปสู่ digital-only อย่างสมบูรณ์",
       "tags": [
@@ -221,7 +221,7 @@
       "source_name": "Techsauce",
       "category": "Thai",
       "urgency": "medium",
-      "content": "At the World Economic Forum's Summer Davos 2026 in Dalian, China, South Korea's Prime Minister announced a national strategy to become the world's third-largest AI superpower, paired with a Universal Basic Income proposal as a long-term policy response to workforce displacement driven by AI automation. The strategy calls for heavy investment in AI infrastructure including semiconductor chips, data centers, and development of large language models natively trained on Korean. The UBI proposal marks a concrete legislative step—moving the AI displacement conversation from academic debate to formal policy agenda. South Korea's announcement came amid intensifying technology competition between the United States and China, with Seoul positioning itself as a neutral but strategically capable third hub for global AI development. (Source: Techsauce)",
+      "content": "บนเวที Summer Davos 2026 ที่เมืองต้าเหลียน ประเทศจีน นายกรัฐมนตรีเกาหลีใต้ได้ประกาศวิสัยทัศน์ยุทธศาสตร์ผลักดันประเทศสู่การเป็นมหาอำนาจ AI อันดับ 3 ของโลก ควบคู่กับแนวคิดน่าสนใจเรื่องรายได้พื้นฐานถ้วนหน้า (Universal Basic Income) เพื่อรับมือกับการที่ AI เข้ามาแทนที่แรงงานมนุษย์ เกาหลีใต้มองว่าการลงทุนในโครงสร้างพื้นฐาน AI รวมถึงชิปเซมิคอนดักเตอร์ ศูนย์ข้อมูล และการพัฒนาโมเดลภาษาขนาดใหญ่ในภาษาเกาหลี เป็นปัจจัยสำคัญในการแข่งขันระดับโลก นโยบาย UBI ที่กล่าวถึงถือเป็นสัญญาณว่าเกาหลีใต้กำลังวางแผนรับมือผลกระทบทางสังคมจาก AI ในระยะยาวอย่างเป็นรูปธรรม ท่ามกลางการแข่งขันเทคโนโลยีระหว่างสหรัฐอเมริกาและจีน",
       "source_url": "https://techsauce.co/tech-and-biz/south-korea-summer-davos-ai-vision",
       "tech_impact": "แนวคิด UBI ที่เกาหลีใต้หยิบยกขึ้นมาในระดับ Summer Davos แสดงให้เห็นว่าประเด็น AI displacement กำลังกลายเป็น policy agenda ระดับชาติที่จริงจัง ไม่ใช่แค่การถกเถียงทางวิชาการ",
       "tags": [
@@ -260,7 +260,7 @@
       "source_name": "Techsauce",
       "category": "Thai",
       "urgency": "medium",
-      "content": "A Techsauce analysis published during Summer Davos 2026 examines China's transformation from \"world factory\" to a global technology innovator, driven by sustained R&D investment growth, a maturing startup ecosystem, and systematic state-backed support for innovation. China now competes at the leading edge in artificial intelligence, robotics, clean energy, and electric vehicles—no longer operating as a fast follower of Western technology. Hosting Summer Davos 2026 further underscores China's expanding influence in international economic forums. Chinese AI models such as DeepSeek and Qwen are already competitive with US counterparts on benchmarks at a fraction of the cost, directly challenging assumptions about American AI dominance and reshaping competitive dynamics for Southeast Asian technology ecosystems including Thailand. (Source: Techsauce)",
+      "content": "บทวิเคราะห์จาก Techsauce ในบริบทของ Summer Davos 2026 สำรวจการเปลี่ยนแปลงของจีนจาก 'โรงงานโลก' สู่ผู้นำด้านนวัตกรรมเทคโนโลยีระดับสากล โดยพิจารณาปัจจัยหลัก ได้แก่ การลงทุน R&D ที่เติบโตอย่างต่อเนื่อง ระบบนิเวศสตาร์ตอัปที่แข็งแกร่ง และนโยบายรัฐที่สนับสนุนนวัตกรรมอย่างเป็นระบบ จีนไม่ได้เพียงแค่ผลิตสินค้าราคาถูกอีกต่อไป แต่กำลังแข่งขันในระดับแนวหน้าด้าน AI หุ่นยนต์ พลังงานสะอาด และ EV การที่ Summer Davos 2026 จัดขึ้นในจีนยิ่งตอกย้ำอิทธิพลที่เพิ่มขึ้นของจีนในเวทีโลก ทั้งในด้านเศรษฐกิจและเทคโนโลยี ข้อมูลนี้มีความสำคัญสำหรับนักธุรกิจและนักลงทุนที่ต้องการเข้าใจพลวัตการแข่งขันระดับโลกในยุค AI",
       "source_url": "https://techsauce.co/tech-and-biz/china-innovation-global-rise",
       "tech_impact": "China's rapid rise in AI is directly relevant to Southeast Asian tech ecosystems: Chinese AI models (DeepSeek, Qwen) are already competitive with US models at a fraction of the cost, disrupting assumptions about US AI dominance.",
       "tags": [

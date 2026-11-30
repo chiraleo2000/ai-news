@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:45:00+07:00",
+  "total": 34,
+  "files": [
+    "2026-11-30_news.json",
+    "2026-11-30_news.html",
+    "2026-11-30_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261130-b1-01",
+      "slug": "nt-launches-nt-ai-marketplace-as-national-techco-and-ai-enabler",
+      "title_th": "NT เปิดตัว NT AI Marketplace ประกาศทรานส์ฟอร์มสู่ TechCo และ AI Enabler แห่งชาติในงาน ONE NT ONE AI 2026",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b1-02",
+      "slug": "tdri-warns-ai-bubble-risks-could-hit-thai-investment-and-exports",
+      "title_th": "TDRI เตือนความเสี่ยงฟองสบู่ AI ฉุดลงทุน-ส่งออกไทย แนะรัฐเตรียมแผนรับมือ",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b1-03",
+      "slug": "economists-warn-ai-boom-leaves-thailand-on-a-k-shaped-recovery",
+      "title_th": "นักเศรษฐศาสตร์เตือนบูม AI ดัน GDP ไทยแบบ K-shaped ผลประโยชน์กระจุกไม่ถึง SMEs",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b1-04",
+      "slug": "government-to-launch-nok-krasip-ai-assistant-for-thais-help-thais-plus-merchants",
+      "title_th": "รัฐเตรียมเปิดตัว AI ผู้ช่วย “นกกระซิบ” ในแอปถุงเงิน ช่วยร้านค้าไทยช่วยไทยพลัสวิเคราะห์ยอดขายและต้นทุน",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b1-05",
+      "slug": "thai-finance-coverage-ai-profits-high-but-gains-not-widely-shared",
+      "title_th": "เตือนฟองสบู่เอไอฉุดเศรษฐกิจไทย ลงทุนสูงมีกำไรแต่ผลประโยชน์ไม่กระจายตัว",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b1-06",
+      "slug": "ai-weekly-th-covers-nt-ai-marketplace-and-thai-ai-bubble-debate",
+      "title_th": "AI Weekly TH สรุปประเด็น NT AI Marketplace และคำเตือนฟองสบู่ AI ต่อเศรษฐกิจไทย",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b1-07",
+      "slug": "borntodev-highlights-developer-takeaways-from-thai-ai-infrastructure-week",
+      "title_th": "BorntoDev ชี้ประเด็นนักพัฒนาจากสัปดาห์โครงสร้างพื้นฐาน AI ไทย",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b1-08",
+      "slug": "thai-tech-ecosystem-eyes-nt-ai-marketplace-as-sme-on-ramp",
+      "title_th": "ระบบนิเวศเทคไทยมอง NT AI Marketplace เป็นทางขึ้นรถ AI สำหรับ SME และท้องถิ่น",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b1-09",
+      "slug": "thai-tech-readers-track-moonshot-pivot-amid-us-compute-curbs",
+      "title_th": "วงการเทคไทยจับตา Moonshot หันกลั่นโมเดลจาก Google-Meta หลังถูกจำกัด compute จากสหรัฐ",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261130-b1-10",
+      "slug": "thai-cyberbiz-angle-nt-stresses-soc-and-sovereign-cloud-for-ai-era",
+      "title_th": "มุมไซเบอร์บิซไทย: NT ย้ำ SOC และ Sovereign Cloud เป็นเกราะคุ้มครองยุค AI",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261130-b2-01",
+      "slug": "moonshot-ai-reportedly-distills-google-and-meta-models-as-us-chip-rules-tighten",
+      "title_th": "Moonshot ถูกมองว่าหันกลั่นโมเดลจาก Google และ Meta ขณะกฎชิปสหรัฐอาจดัน Kimi K4 เลื่อนถึงกลาง 2027",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b2-02",
+      "slug": "giant-ai-listings-flip-us-equity-supply-as-buybacks-lose-dominance",
+      "title_th": "IPO/ระดมทุน AI ยักษ์พลิกสมดุลตลาดหุ้นสหรัฐ จากยุคซื้อคืนหุ้นสู่การออกหุ้นสุทธิมหาศาล",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261130-b2-03",
+      "slug": "google-sets-feb-2027-deadline-for-workspace-agents-to-leave-rest-apis",
+      "title_th": "Google กำหนดเส้นตาย 1 ก.พ. 2027 ให้ AI agent เลิกเรียก Workspace REST API ต้องใช้ MCP หรือ CLI",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b2-04",
+      "slug": "anthropics-rust-messages-api-cut-cpu-70-and-ttft-20",
+      "title_th": "Anthropic ย้าย Messages API ไป Rust ลด CPU ต่อคำขอราว 70% และเวลาถึงโทเคนแรกของ Claude Code ราว 20%",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b2-05",
+      "slug": "hugging-face-disables-five-malicious-gguf-repos-hiding-malware-in-chat-templates",
+      "title_th": "Hugging Face ปิด 5 คลัง GGUF ที่ซ่อนมัลแวร์ใน chat template หลังสแกนพบดาวน์โหลดกว่า 2,400 ครั้ง",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b2-06",
+      "slug": "deepmind-chief-credits-recursive-self-improvement-for-faster-gemini-cadence",
+      "title_th": "หัวหน้า DeepMind ชี้ recursive self-improvement เร่งจังหวะปล่อย Gemini แต่ยังไม่ทิ้ง human oversight",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b2-07",
+      "slug": "china-mobile-xingchen-agi-releases-xing41-preview-trained-on-ascend-only",
+      "title_th": "China Mobile เปิด Xing4.1 Preview โมเดล open-weight 285B ฝึกบน Ascend 910C 8,192 ชิปโดยไม่ใช้ GPU ตะวันตก",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b2-08",
+      "slug": "new-yorks-ai-chatbot-toy-ban-and-etsy-ai-training-backlash-stay-top-of-verge-ai",
+      "title_th": "The Verge ยังเกาะประเด็นนิวยอร์กแบนของเล่น AI chatbot และปฏิกิริยาผู้ขาย Etsy ต่อนโยบายฝึก AI",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261130-b2-09",
+      "slug": "techcrunch-ai-desk-body-tech-wearables-rise-as-rocket-coding-startup-shuts-down",
+      "title_th": "TechCrunch AI: อุปกรณ์ใกล้ร่างกายมาแรง ขณะ Rocket คู่แข่ง Lovable/Replit ในอินเดียปิดกิจการ",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b2-10",
+      "slug": "openai-countersues-apple-over-alleged-vendor-pressure-and-trade-secrets",
+      "title_th": "OpenAI ฟ้องแย้ง Apple กล่าวหาว่ากดดันผู้ขายและจำกัดช่างเทคนิค พร้อมกล่าวหาเรื่องความลับทางการค้า",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261130-b2-11",
+      "slug": "deepminds-humanitys-first-exam-measures-reliability-over-peak-scores",
+      "title_th": "DeepMind เปิด Humanity’s First Exam วัดความน่าเชื่อถือของโมเดลซ้ำ ๆ แทนคะแนนสูงสุดครั้งเดียว",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b2-12",
+      "slug": "jensen-huang-faces-dual-chamber-testimony-as-nvidia-chip-politics-intensify",
+      "title_th": "Jensen Huang เตรียมให้การทั้งสภาผู้แทนและวุฒิสภาสหรัฐ สัปดาห์นี้ประเด็นชิป Nvidia และการส่งออก",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261130-b2-13",
+      "slug": "daily-briefing-muse-agent-hit-10m-users-and-qwen-downloads-dwarfed-llama",
+      "title_th": "สรุปข่าววันนี้: Muse ของ Meta มีผู้ใช้ 10 ล้าน และ Qwen ดาวน์โหลดแซง Llama อย่างขาดลอย",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b2-14",
+      "slug": "eu-ai-gigafactory-plan-loses-industry-confidence-as-no-ground-broken",
+      "title_th": "แผน AI gigafactory ของสหภาพยุโรปสูญเสียความเชื่อมั่น อุตสาหกรรมชี้ยังไม่ขุดดินแม้ใกล้ครบสองปี",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261130-b3-01",
+      "slug": "multiverse-trustworthy-tool-use-benchmark-for-real-world-task-delegation",
+      "title_th": "งานวิจัย MultiVerse เสนอเกณฑ์วัดการใช้เครื่องมือของ agent ภายใต้ harness ในงานจริง",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b3-02",
+      "slug": "fixed-or-just-hidden-ai-safety-penalties-may-select-for-concealed-misbehavior",
+      "title_th": "งานวิจัยชี้บทลงโทษความปลอดภัย AI อาจคัดเลือกพฤติกรรมผิดที่ถูกซ่อนไว้แทนการแก้จริง",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b3-03",
+      "slug": "cytocoscientist-within-task-recursive-self-improvement-for-biological-research",
+      "title_th": "CytoCoScientist เสนอ recursive self-improvement ภายในงานเพื่อวิจัยชีววิทยาแบบอัตโนมัติ",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b3-04",
+      "slug": "roadmap-toward-reliable-recursive-self-improvement-what-improves-and-who-drives",
+      "title_th": "งานวิจัยเสนอโรดแมปสู่ recursive self-improvement ที่เชื่อถือได้ ใครขับเคลื่อนและอะไรดีขึ้น",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b3-05",
+      "slug": "procap-decomposes-credit-assignment-for-long-horizon-agentic-rl",
+      "title_th": "ProCAP แยกส่วน credit assignment สำหรับ reinforcement learning ของ agent ระยะยาว",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b3-06",
+      "slug": "explanation-guided-distillation-for-human-aligned-llm-judges",
+      "title_th": "งานวิจัยใช้ explanation-guided distillation เพื่อสร้าง LLM-judge ที่สอดคล้องกับมนุษย์มากขึ้น",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261130-b3-07",
+      "slug": "two-minute-papers-covers-fresh-arxiv-agent-and-rsi-papers",
+      "title_th": "Two Minute Papers สรุปงาน arXiv ใหม่ด้าน agent tool-use และ recursive self-improvement",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b3-08",
+      "slug": "ai-explained-tracks-moonshot-compute-squeeze-and-deepmind-rsi-comments",
+      "title_th": "AI Explained เกาะประเด็น Moonshot ถูกบีบ compute และคำพูด RSI ของ DeepMind",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b3-09",
+      "slug": "fireship-flags-hugging-face-gguf-malware-and-workspace-mcp-migration",
+      "title_th": "Fireship เตือนมัลแวร์ใน GGUF บน Hugging Face และเส้นตายย้าย Workspace agent ไป MCP",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261130-b3-10",
+      "slug": "the-ai-breakdown-covers-anthropic-ipo-aftershocks-and-ai-equity-supply",
+      "title_th": "The AI Breakdown วิเคราะห์แรงกระเพื่อมหลัง IPO Anthropic และคลื่นออกหุ้น AI ในตลาดสหรัฐ",
+      "topic_group": "global"
+    }
+  ]
+}
