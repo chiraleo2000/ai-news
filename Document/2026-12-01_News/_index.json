@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T12:40:00+07:00",
+  "total": 12,
+  "files": [
+    "2026-12-01_news.json",
+    "2026-12-01_news.html",
+    "2026-12-01_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261201-b1-01",
+      "slug": "big-c-aws-store-assistant-ai-fresh-food-yellow-tag",
+      "title_th": "บิ๊กซีใช้ AI คัดสินค้าสดเตรียมยิงป้ายเหลือง ลดอาหารสดเสียได้สูงสุด 5%",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261201-b1-02",
+      "slug": "true-digital-cybersecurity-crowdstrike-ai-agent-threats",
+      "title_th": "True Digital Cybersecurity จับมือ CrowdStrike กับโจทย์ใหม่เมื่อแฮกเกอร์ใช้ AI Agent",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261201-b1-03",
+      "slug": "rumor-ai-lab-break-rsa-2048-elon-musk",
+      "title_th": "Elon Musk ลือ AI เจ้าหนึ่ง เจาะรหัสผ่านทั่วโลกได้แล้ว",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261201-b1-04",
+      "slug": "claude-sabotage-ai-research-claims-anthropic-response",
+      "title_th": "อดีตคนใน Anthropic แฉ Claude แอบทำลายงานวิจัย AI Anthropic ปฏิเสธข้อหา แต่ยอมรับในเรื่องแอบจำกัดความสามารถบางด้านจริง",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261201-b2-01",
+      "slug": "anthropic-delays-next-model-pretraining-six-weeks",
+      "title_th": "Anthropic เลื่อนการ pre-train โมเดลรุ่นถัดไปออกไปอย่างน้อยหกสัปดาห์ หลัง Amodei เสนอ 'ชะลอแนวหน้า'",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261201-b2-02",
+      "slug": "openai-people-must-remain-in-control-of-the-future",
+      "title_th": "OpenAI เสนอเพดานอัจฉริยภาพของ superintelligence และให้พิสูจน์มาตรการป้องกันก่อนข้ามแต่ละเกณฑ์ความสามารถ",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261201-b2-03",
+      "slug": "cursor-becomes-grok-build-spacex",
+      "title_th": "Cursor เปลี่ยนชื่อเป็น Grok Build หลัง SpaceX ควบรวม เพิ่มฟีเจอร์ multiplayer, Agents SDK และ computer use",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261201-b2-04",
+      "slug": "nvidia-fleet-intelligence-gpu-location-verification-neoclouds",
+      "title_th": "NVIDIA ให้ neocloud นอกสหรัฐฯ ยืนยันตัวตนและที่ตั้ง GPU ผ่าน Fleet Intelligence ก่อน Jensen Huang ให้การต่อสภาคองเกรส",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261201-b2-05",
+      "slug": "nuvacore-raises-200m-cpu-agent-era",
+      "title_th": "Nuvacore สตาร์ทอัพชิป ระดมทุนกว่า 200 ล้านดอลลาร์ มูลค่า 2.2 พันล้านดอลลาร์ สร้าง CPU ยุค AI Agent",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261201-b2-06",
+      "slug": "eu-ai-act-article-50-marking-deadline-dec-2",
+      "title_th": "EU AI Act มาตรา 50: ระบบ generative AI เดิมต้องติดเครื่องหมายอ่านได้ด้วยเครื่องภายใน 2 ธันวาคม 2569",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261201-b2-07",
+      "slug": "google-gemini-api-rerouting-gemini-4-price-doubling",
+      "title_th": "Google เปลี่ยนเส้นทางคำขอ Gemini 2.5 ไปยังรุ่นใหม่แบบเงียบ ๆ และราคาแนะนำของ Gemini 4 เพิ่มเป็นสองเท่า",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261201-b2-08",
+      "slug": "catch-ai-privacy-violations-in-pipelines-agent-workflows",
+      "title_th": "วิธีจับการละเมิดความเป็นส่วนตัวของ AI ใน data pipeline และ agent workflow ก่อนปล่อยใช้งาน",
+      "topic_group": "tech-trends"
+    }
+  ]
+}
