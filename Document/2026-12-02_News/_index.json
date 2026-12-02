@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:55:00+07:00",
+  "total": 9,
+  "files": [
+    "2026-12-02_news.json",
+    "2026-12-02_news.html",
+    "2026-12-02_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261202-b1-01",
+      "slug": "anthropic-six-week-safety-delay-next-frontier-model",
+      "title_th": "Anthropic ขอเวลา 6 สัปดาห์ ทบทวนความปลอดภัยก่อนปล่อยโมเดลเอไอรุ่นใหม่",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261202-b1-02",
+      "slug": "china-humanoid-robot-export-controls-december-29",
+      "title_th": "จีนเพิ่มกฎคุมส่งออกหุ่นยนต์ฮิวแมนนอยด์ ครอบคลุมตั้งแต่ฮาร์ดแวร์ถึงซอฟต์แวร์",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261202-b1-03",
+      "slug": "anthropic-post-quantum-lattice-papers-not-rsa-2048",
+      "title_th": "เฉลยข่าวลือ AI เจาะรหัสตัวจริงคือ Anthropic พบช่องโหว่รหัสยุคควอนตัม ไม่ใช่ RSA-2048",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261202-b1-04",
+      "slug": "amazon-sell-trainium-chips-external-data-centers-nvidia",
+      "title_th": "จากลูกค้ารายใหญ่สู่คู่แข่ง Amazon เตรียมขายชิป 'Trainium' ท้าชน Nvidia",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261202-b1-05",
+      "slug": "aws-quick-docs-sheets-slides-ai-office-suite",
+      "title_th": "AWS เปิดตัว Quick Docs, Sheets และ Slides โปรแกรมสำนักงาน AI ท้าชน Microsoft และ Google",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261202-b1-06",
+      "slug": "slopaganda-oxford-word-of-the-year-2026",
+      "title_th": "รู้จัก Slopaganda คำแห่งปี 2026 จาก Oxford เทรนด์คอนเทนต์ AI ปั่นกระแสยุคใหม่",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261202-b2-01",
+      "slug": "openai-aws-expand-partnership-reinvent-2026",
+      "title_th": "OpenAI ขยายความร่วมมือกับ AWS ที่ re:Invent เปิด GPT-6 Cyber บน Bedrock",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261202-b2-02",
+      "slug": "astral-ty-1-0-python-type-checker",
+      "title_th": "ty 1.0 ตัวตรวจชนิด Python จาก Astral พร้อมใช้ใน production",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261202-b3-01",
+      "slug": "millie-2-177b-llm-phone-million-token-context",
+      "title_th": "Millie 2 สตรีมโมเดลภาษา 177 พันล้านพารามิเตอร์บนโทรศัพท์ที่ context 1 ล้านโทเค็น",
+      "topic_group": "ai-trends"
+    }
+  ]
+}
