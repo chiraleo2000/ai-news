@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:45:00+07:00",
+  "total": 10,
+  "files": [
+    "2026-12-04_news.json",
+    "2026-12-04_news.html",
+    "2026-12-04_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261204-b1-01",
+      "slug": "thaipbs-ai-math-breakthrough-shakes-bank-encryption",
+      "title_th": "เมื่อ AI เก่งเกินต้าน จนระบบรหัสลับธนาคารสะท้าน",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261204-b1-02",
+      "slug": "real-smart-first-thai-listed-iso-42001-ai-management",
+      "title_th": "“เรียล สมาร์ท” ประกาศความเป็นผู้นำระบบบริหารจัดการ AI ตามมาตรฐาน ISO/IEC42001:2023",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261204-b1-03",
+      "slug": "bernie-sanders-ai-national-emergency-pause-superintelligence",
+      "title_th": "“เบอร์นี แซนเดอร์ส” ชี้ AI เป็นภัยฉุกเฉินระดับชาติ จี้สหรัฐเบรกพัฒนา AI ขั้นสูง",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261204-b2-01",
+      "slug": "nsa-post-quantum-warning-ai-labs-encryption-cfr",
+      "title_th": "คำเตือนของ NSA เรื่องการเข้ารหัสยุคหลังควอนตัม: AI เร่งเส้นตายการเปลี่ยนผ่านจริงหรือ",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261204-b2-02",
+      "slug": "nvidia-nemotron-4-super-gtc-washington",
+      "title_th": "Nvidia เปิดตัว Nemotron 4 Super และโมเดล open-weight ชุดใหม่ที่ GTC Washington",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261204-b2-03",
+      "slug": "aws-reinvent-ergo-open-weight-model-ai-cost",
+      "title_th": "AWS ชู Ergo โมเดล open-weight ราคาประหยัด และ Bedrock Gateway คุมงบ AI ที่ re:Invent",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261204-b2-04",
+      "slug": "google-medgemma-2-health-ai-open-model",
+      "title_th": "Google เปิดตัว MedGemma 2 โมเดล open ด้านสุขภาพ รองรับ tool calling",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261204-b2-05",
+      "slug": "nasa-bridgerna-open-source-gene-expression-foundation-model",
+      "title_th": "NASA เปิดตัว BridgeRNA โมเดล AI โอเพนซอร์สสำหรับวิจัยอวกาศและมะเร็ง",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261204-b2-06",
+      "slug": "parents-sue-google-gemini-in-schools-class-action",
+      "title_th": "ผู้ปกครองฟ้องกลุ่ม Google ให้ถอด Gemini ออกจากโรงเรียน อ้างผลเสียต่อเด็ก",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261204-b3-01",
+      "slug": "deepmind-gemini-4-cohen-lenstra-5-torsion-proof",
+      "title_th": "Google DeepMind อ้างพิสูจน์ Cohen-Lenstra กรณี 5-torsion ด้วยเอเจนต์ Gemini 4",
+      "topic_group": "ai-trends"
+    }
+  ]
+}
