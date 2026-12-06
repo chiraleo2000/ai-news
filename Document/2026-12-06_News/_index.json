@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T09:45:00+07:00",
+  "total": 12,
+  "files": [
+    "2026-12-06_news.json",
+    "2026-12-06_news.html",
+    "2026-12-06_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261206-b1-01",
+      "slug": "techsauce-google-deepmind-science-skills-biology-agent",
+      "title_th": "Google DeepMind เปิดซอร์ส Science Skills เชื่อม AI Agent กับฐานข้อมูลชีววิทยากว่า 30 แหล่ง ดันอัตราทำโจทย์วิจัยสำเร็จจาก 49% เป็น 93%",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261206-b1-02",
+      "slug": "techsauce-dex-horthy-12-factor-software-factories-no-ai-slop",
+      "title_th": "12 หลักสร้างโรงงานซอฟต์แวร์ให้ AI Agent เขียนโค้ดโดยไม่ปั่น Slop จาก Dex Horthy",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261206-b1-03",
+      "slug": "bitcoin-news-th-anthropic-openai-ai-found-crypto-weakness-pqc-2027",
+      "title_th": "Anthropic-OpenAI ชี้ข้อบกพร่องที่ AI พบ ยังไม่ใช่ภัยคุกคามทันทีต่อประชาชน",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261206-b1-04",
+      "slug": "investing-th-mi6-chief-warns-ai-outpacing-human-control",
+      "title_th": "หัวหน้าสายลับอังกฤษเตือน AI เติบโตเร็วเกินการควบคุมของมนุษย์",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261206-b1-05",
+      "slug": "thereporter-cloudflare-project-quantum-leap-post-quantum-2027",
+      "title_th": "Cloudflare เปิดตัว Project Quantum Leap เร่งสู่ Post-Quantum ปี 2027 เร็วขึ้น 2 ปี",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261206-b1-06",
+      "slug": "chiangrai-times-tourist-police-ai-drone-ccoc-mobile-mae-sai",
+      "title_th": "ตำรวจท่องเที่ยวเชียงรายเสริมโดรน AI-รถบัญชาการแม่สาย",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261206-b2-01",
+      "slug": "newsweek-fbi-warns-ai-cyberattacks-us-government",
+      "title_th": "FBI เตือนแฮกเกอร์ใช้ AI อัตโนมัติโจมตีหน่วยงานรัฐและบริษัทในสหรัฐฯ",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261206-b2-02",
+      "slug": "the-decoder-chinese-developers-distill-gemini-4-carbon-neon",
+      "title_th": "นักพัฒนา AI จีนหันไป distill Gemini 4 หลัง Anthropic และ OpenAI ล็อกโมเดลของตน",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261206-b2-03",
+      "slug": "newsweek-trump-demanded-50-percent-nvidia-china-chip-sales",
+      "title_th": "Jensen Huang เผยทรัมป์เคยเรียกส่วนแบ่ง 50% จากยอดขายชิป Nvidia ไปจีน ก่อนตกลงที่ 25%",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261206-b2-04",
+      "slug": "infobae-amazon-far-1-robot-foundation-model-500-warehouse-robots",
+      "title_th": "Amazon เปิดตัว FAR-1 โมเดล AI สำหรับหุ่นยนต์ 62,000 ล้านพารามิเตอร์ ใช้งานจริงกับหุ่นยนต์คลังสินค้า 500 ตัว",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261206-b2-05",
+      "slug": "androidheadlines-gemini-4-neon-search-ai-mode-pro-ultra",
+      "title_th": "Google ทยอยเปิด Gemini 4 Neon ใน AI Mode ของ Search ให้สมาชิก AI Pro และ Ultra ทั่วโลก",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261206-b2-06",
+      "slug": "elcomercio-alibaba-bermuda-ai-scientist-qwen-open",
+      "title_th": "Alibaba เปิด Bermuda ระบบ AI ช่วยวิจัยบนโมเดล Qwen ให้นักวิทยาศาสตร์ทั่วโลก",
+      "topic_group": "ai-trends"
+    }
+  ]
+}
