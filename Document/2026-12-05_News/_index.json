@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T19:05:00+07:00",
+  "total": 12,
+  "files": [
+    "2026-12-05_news.json",
+    "2026-12-05_news.html",
+    "2026-12-05_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261205-b1-01",
+      "slug": "thestandard-bill-gates-warns-ai-cyber-attacks-us-china-standards",
+      "title_th": "บิล เกตส์ เตือนภัยไซเบอร์จาก AI ครั้งใหญ่ ชี้สหรัฐฯ-จีนควรวางมาตรฐานความปลอดภัยร่วมกัน",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261205-b1-02",
+      "slug": "investing-th-eu-to-open-formal-probe-openai-anthropic",
+      "title_th": "EU เตรียมเปิดการสอบสวนอย่างเป็นทางการต่อ OpenAI และ Anthropic",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261205-b1-03",
+      "slug": "posttoday-ktc-2027-plan-ai-personalization-credit-card-growth",
+      "title_th": "เจาะแผนธุรกิจ KTC ปี 70 ชู AI ขับเคลื่อน ดันยอดใช้บัตรเครดิต-พอร์ตสินเชื่อโต",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261205-b1-04",
+      "slug": "sanook-tlwa-adtrust-ai-health-ad-risk-screening-launch",
+      "title_th": "\"TLWA\" หนุนใช้ \"AI\" ร่วมเปิดตัว \"AdTrust.ai\"",
+      "topic_group": "thailand"
+    },
+    {
+      "id": "20261205-b1-05",
+      "slug": "elseif-sakana-ai-launches-mobile-chat-app",
+      "title_th": "Sakana AI เปิดตัวแอปพลิเคชัน AI แชทสำหรับสมาร์ทโฟน",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261205-b2-01",
+      "slug": "minimax-m4-open-weight-flagship-2-74t-params-1m-context",
+      "title_th": "MiniMax M4 โมเดลเรือธง open-weight 2.74 ล้านล้านพารามิเตอร์ รองรับ context 1 ล้านโทเค็น",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261205-b2-02",
+      "slug": "alibaba-qwen4-35b-a3b-apache-open-model-runs-on-laptop",
+      "title_th": "Alibaba ปล่อย Qwen4-35B-A3B โมเดลเปิด Apache 2.0 ที่รันบนแล็ปท็อปได้",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261205-b2-03",
+      "slug": "google-medgemma-2-open-health-model-tool-calling-phones",
+      "title_th": "Google เปิดตัว MedGemma 2 โมเดลสุขภาพแบบเปิด รองรับ tool calling และรันบนมือถือได้",
+      "topic_group": "tech-trends"
+    },
+    {
+      "id": "20261205-b2-04",
+      "slug": "mistral-crash-dynamics-crashtral-physics-foundation-model",
+      "title_th": "Mistral เปิดตัว Crashtral โมเดลฟิสิกส์ทำนายการชนของรถยนต์ในไม่กี่วินาที",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261205-b2-05",
+      "slug": "king-charles-tech-giants-agree-dumfries-house-ai-principles",
+      "title_th": "พระเจ้าชาลส์ที่ 3 นำบิ๊กเทคตกลงหลักการ 10 ข้อว่าด้วยอนาคตของ AI",
+      "topic_group": "global"
+    },
+    {
+      "id": "20261205-b3-01",
+      "slug": "black-forest-labs-flung-8b-language-flow-model",
+      "title_th": "Black Forest Labs ปล่อย FLUNG 8B โมเดลภาษาแบบ flow สร้างข้อความทีละบล็อก",
+      "topic_group": "ai-trends"
+    },
+    {
+      "id": "20261205-b3-02",
+      "slug": "ai2-molmoweb-2-open-visual-browser-agents",
+      "title_th": "Ai2 เปิดตัว MolmoWeb 2 เอเจนต์เบราว์เซอร์แบบ visual พร้อมเครื่องมือฝึกแบบเปิด",
+      "topic_group": "tech-trends"
+    }
+  ]
+}
