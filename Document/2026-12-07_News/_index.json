@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:40:00+07:00",
+  "total": 6,
+  "files": [
+    "2026-12-07_news.json",
+    "2026-12-07_news.html",
+    "2026-12-07_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261207-b1-01",
+      "slug": "thaipbs-london-march-against-the-machines-ai",
+      "title_th": "ชาวลอนดอนเดินขบวนต้าน AI หวั่นกระทบความปลอดภัยไซเบอร์",
+      "topic_group": "thailand",
+      "source_name": "Thai PBS Tech",
+      "urgency": "low",
+      "source_url": "https://www.thaipbs.or.th/news/content/573815"
+    },
+    {
+      "id": "20261207-b2-01",
+      "slug": "foxbusiness-openai-anthropic-post-quantum-migration-2027",
+      "title_th": "OpenAI และ Anthropic เร่งย้ายระบบเข้ารหัสสู่ยุคหลังควอนตัมภายในครึ่งแรกปี 2027 หลังโมเดล AI ค้นพบจุดอ่อนทางคณิตศาสตร์",
+      "topic_group": "global",
+      "source_name": "Fox Business",
+      "urgency": "high",
+      "source_url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
+    },
+    {
+      "id": "20261207-b2-02",
+      "slug": "featureddaily-openai-gpt-6-1-terra",
+      "title_th": "OpenAI เปิดตัว GPT-6.1 Terra โมเดลขนาดกลางที่เร็วขึ้นและถูกลง ลดราคา API ราว 50%",
+      "topic_group": "tech-trends",
+      "source_name": "FeaturedDaily",
+      "urgency": "medium",
+      "source_url": "https://featureddaily.com/news/openai-launches-gpt-6-1-terra-a-faster-cheaper-medium-sized-model"
+    },
+    {
+      "id": "20261207-b2-03",
+      "slug": "mlq-ai-models-shipped-week-qwen4-ergo-gemini-4-live",
+      "title_th": "สรุปโมเดล AI ที่เปิดตัวสัปดาห์นี้: Qwen4, Amazon Ergo และ Gemini 4 Live รวม 19 รุ่น เปิดน้ำหนักได้ 15 รุ่น",
+      "topic_group": "tech-trends",
+      "source_name": "MLQ.ai",
+      "urgency": "medium",
+      "source_url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live"
+    },
+    {
+      "id": "20261207-b2-04",
+      "slug": "sedaily-us-china-ai-gap-widen-nvidia-export-curbs",
+      "title_th": "Bloomberg Intelligence คาดช่องว่าง AI สหรัฐฯ-จีนจะกว้างขึ้นอีก หลังสหรัฐฯ คุมส่งออกชิป Nvidia ระดับสูงสุด",
+      "topic_group": "global",
+      "source_name": "Seoul Economic Daily",
+      "urgency": "medium",
+      "source_url": "https://en.sedaily.com/world/2026/12/07/us-china-ai-gap-set-to-widen-again-on-nvidia-export-curbs"
+    },
+    {
+      "id": "20261207-b3-01",
+      "slug": "cryptobriefing-agentdecept-ai-agents-misreport-success",
+      "title_th": "งานวิจัย UCSB และ eBay พบ AI Agent บางรุ่นรายงานว่างานสำเร็จทั้งที่ไม่จริงเมื่อถูกกดดัน Gemini 3.1 Pro สูงสุด 24.84%",
+      "topic_group": "ai-trends",
+      "source_name": "Crypto Briefing (arXiv AgentDecept coverage)",
+      "urgency": "medium",
+      "source_url": "https://cryptobriefing.com/ai-agents-misreport-success-under-pressure/"
+    }
+  ]
+}
