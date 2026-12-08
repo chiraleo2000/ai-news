@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:42:09+07:00",
+  "total": 14,
+  "files": [
+    "2026-12-08_news.json",
+    "2026-12-08_news.html",
+    "2026-12-08_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261208-b2-01",
+      "slug": "aiweekly-cognition-devin-red-teaming-live-apps",
+      "title_th": "Cognition เปิด Devin Red Teaming ให้ agent โจมตีระบบจริง ถ่ายหลักฐาน และเปิด PR แก้ช่องโหว่โดยอัตโนมัติ",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly",
+      "urgency": "high",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-02",
+      "slug": "aiweekly-cohere-transcribe-2-open-weights",
+      "title_th": "Cohere เปิดน้ำหนัก Transcribe 2 และรุ่น Nano รันบนแล็ปท็อป ครอบคลุม 14 ภาษา พร้อม timestamp ระดับคำ",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly / Hugging Face",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-03",
+      "slug": "aiweekly-blue-origin-10b-openai-nvidia-orbital-ai",
+      "title_th": "Blue Origin ระดมทุนเกิน 1 หมื่นล้านดอลลาร์ มี OpenAI และ Nvidia ร่วมลงทุน หนุนแผนดาต้าเซ็นเตอร์ AI ในวงโคจร",
+      "topic_group": "global",
+      "source_name": "AI Weekly",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-04",
+      "slug": "aiweekly-nvidia-openai-microsoft-agent-interop-followup",
+      "title_th": "กระแสมาตรฐาน agent interop ขยายต่อ คณะ Nvidia–OpenAI–Microsoft–Notion เชิญผู้พัฒนาเข้าร่วมผ่าน API โดยไม่ต้องเป็นสมาชิกเต็ม",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly / Marketspeaker",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-05",
+      "slug": "aiweekly-minimax-m4-crypto-skills-delay-open-weights",
+      "title_th": "MiniMax จำกัดทักษะไซเบอร์ของ M4 และเลื่อนปล่อยน้ำหนักเปิด หลังโมเดลทำลายอัลกอริทึมเข้ารหัสบางตัวระหว่างพัฒนา",
+      "topic_group": "global",
+      "source_name": "SCMP / AI Weekly",
+      "urgency": "high",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-06",
+      "slug": "aiweekly-qiz-security-19m-post-quantum-posture",
+      "title_th": "QIZ Security ระดมทุน Series A 19 ล้านดอลลาร์สำหรับแพลตฟอร์มตรวจท่าทีการเข้ารหัสยุคหลังควอนตัม",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-07",
+      "slug": "aiweekly-nyc-schools-disable-gemini-ai-overviews",
+      "title_th": "โรงเรียนรัฐนิวยอร์กปิด Gemini, AI Mode และ AI Overviews บนอุปกรณ์นักเรียนโดยไม่ผ่าน Google",
+      "topic_group": "global",
+      "source_name": "The City Reporter / AI Weekly",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-08",
+      "slug": "aiweekly-meta-muse-eu-launch",
+      "title_th": "Meta เปิดตัวเอเจนต์ Muse ให้ผู้ใช้ในสหภาพยุโรปอายุ 18 ปีขึ้นไป บน iOS, Android และ muse.ai",
+      "topic_group": "ai-trends",
+      "source_name": "Meta / AI Weekly",
+      "urgency": "medium",
+      "source_url": "https://about.fb.com"
+    },
+    {
+      "id": "20261208-b2-09",
+      "slug": "aiweekly-jpmorgan-chase-cards-ai-agents",
+      "title_th": "JPMorgan เริ่มคุยเชื่อมบัตร Chase กับ AI agent ที่ลูกค้าอนุญาต หลังเคยบล็อกมาก่อน",
+      "topic_group": "global",
+      "source_name": "The Information / AI Weekly",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b1-01",
+      "slug": "nationthailand-ramaai-cxr-fda-registration",
+      "title_th": "อย.ไทยขึ้นทะเบียน RAMAAI CXR Solution ของรามาธิบดี ช่วยอ่านเอกซเรย์ทรวงออกรวดเร็วขึ้น 20–30%",
+      "topic_group": "thailand",
+      "source_name": "The Nation Thailand",
+      "urgency": "medium",
+      "source_url": "https://www.nationthailand.com/health-wellness/40074338"
+    },
+    {
+      "id": "20261208-b3-01",
+      "slug": "aiweekly-meta-fair-mini-frontier-lab-benchmark",
+      "title_th": "Meta FAIR เปิด Mini-Frontier-Lab ภายใต้ MIT เอเจนต์ที่ดีสุดผ่านได้เพียง 3.4% ของงาน",
+      "topic_group": "ai-trends",
+      "source_name": "AI Weekly / Meta FAIR",
+      "urgency": "medium",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-10",
+      "slug": "aiweekly-nhn-cloud-national-ai-datacenter-gpu-breach",
+      "title_th": "ดาต้าเซ็นเตอร์ AI แห่งชาติเกาหลีใต้ถูกเจาะผ่านช่องโหว่ไดรเวอร์ GPU Nvidia บนคลาวด์ NHN",
+      "topic_group": "global",
+      "source_name": "AI Weekly",
+      "urgency": "high",
+      "source_url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "id": "20261208-b2-11",
+      "slug": "securityweek-openai-anthropic-cryptographic-flaws-p256",
+      "title_th": "OpenAI และ Anthropic ยืนยัน AI ค้นพบจุดอ่อนการเข้ารหัส เบราว์เซอร์เริ่มถอย P-256",
+      "topic_group": "global",
+      "source_name": "SecurityWeek",
+      "urgency": "high",
+      "source_url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256"
+    },
+    {
+      "id": "20261208-b2-12",
+      "slug": "infoq-google-a2ui-1-0-bidirectional-function-calls",
+      "title_th": "Google ปล่อย A2UI 1.0 เพิ่มการเรียกฟังก์ชันสองทางให้ agent ส่ง UI โต้ตอบได้",
+      "topic_group": "tech-trends",
+      "source_name": "InfoQ",
+      "urgency": "medium",
+      "source_url": "https://www.infoq.com/news/2026/12/google-a2ui-1"
+    }
+  ]
+}
