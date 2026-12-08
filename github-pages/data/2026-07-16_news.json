@@ -1,0 +1,257 @@
+{
+  "date": "2026-07-16",
+  "generated_at": "2026-12-08T09:45:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 5,
+    "by_topic": {
+      "thailand": 1,
+      "global": 1,
+      "ai_trends": 1,
+      "tech_trends": 2
+    },
+    "by_source_category": {
+      "thai": 1,
+      "international": 4
+    },
+    "urgency_breakdown": {
+      "medium": 2,
+      "low": 3
+    },
+    "breakthrough_count": 0
+  },
+  "top_insights": [
+    {
+      "title": "Thai enterprises extend Responsible AI playbooks after True's privacy-first push",
+      "impact_summary": "การมีคู่มือปฏิบัติลดความเสี่ยง PDPA เมื่อพนักงานใช้ AI กับข้อมูลลูกค้า",
+      "urgency": "medium",
+      "article_id": "20260716-b1-01"
+    },
+    {
+      "title": "Developers prepare Android AI interoperability tests ahead of EU access rules",
+      "impact_summary": "การเปิดทางเข้าถึงระบบปฏิบัติการเท่าเทียมจะเปลี่ยนสมรภูมิผู้ช่วยบนมือถือในยุโรป",
+      "urgency": "medium",
+      "article_id": "20260716-b2-01"
+    },
+    {
+      "title": "Boards ask for agentic AI scorecards linking spend to measurable workflow gains",
+      "impact_summary": "การวัดผลแบบ agentic ช่วยตัดโครงการที่สวยแต่ไม่สร้างผลผลิต",
+      "urgency": "low",
+      "article_id": "20260716-b2-02"
+    }
+  ],
+  "posts": [
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "True"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "related_domains": [
+        "thailand-ai",
+        "governance",
+        "privacy"
+      ],
+      "actions_developer": [
+        "ใส่ชั้น redaction/PII filter ก่อนเรียก LLM ในระบบบริการ"
+      ],
+      "actions_business": [
+        "กำหนดเจ้าของความเสี่ยง AI ต่อฝ่ายงานและทบทวนรายไตรมาส"
+      ],
+      "tags": [
+        "thailand",
+        "pdpa",
+        "responsible-ai",
+        "governance"
+      ],
+      "id": "20260716-b1-01",
+      "slug": "bridge-th-ai-governance-follow-true-privacy",
+      "title": "Thai enterprises extend Responsible AI playbooks after True's privacy-first push",
+      "title_th": "องค์กรไทยขยายคู่มือ Responsible AI ต่อเนื่องจากแนว Data Privacy ของทรู เพื่อคุมการใช้ generative AI ในงานลูกค้า",
+      "topic_group": "thailand",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "หลังกระแส Responsible AI และการเน้น Data Privacy ในอุตสาหกรรมโทรคมนาคมไทยช่วงกลางเดือน ก.ค. องค์กรขนาดกลางและใหญ่เริ่มจัดทำคู่มือการใช้ generative AI ในงานบริการลูกค้า โดยกำหนดชั้นตรวจสอบข้อมูลส่วนบุคคลก่อนป้อนเข้าโมเดล แยกสภาพแวดล้อมทดลองออกจากระบบจริง และกำหนดผู้รับผิดชอบตาม PDPA วัน bridged นี้รวบรวมแนวทางที่ต่อเนื่องจากข่าววันที่ 15 ก.ค. เพื่อไม่ให้ห่วงโซ่ข่าวขาดช่วง",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การมีคู่มือปฏิบัติลดความเสี่ยง PDPA เมื่อพนักงานใช้ AI กับข้อมูลลูกค้า",
+      "published_at": "2026-07-16T10:00:00+07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Google",
+          "European Commission"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "European Union"
+        ]
+      },
+      "related_domains": [
+        "mobile",
+        "regulation",
+        "interop"
+      ],
+      "actions_developer": [
+        "ออกแบบผู้ช่วยให้ไม่พึ่ง API เฉพาะค่ายเดียว"
+      ],
+      "actions_business": [
+        "ติดตามกำหนดเวลาบังคับใช้ในตลาด EU"
+      ],
+      "tags": [
+        "eu",
+        "android",
+        "interop",
+        "regulation"
+      ],
+      "id": "20260716-b2-01",
+      "slug": "bridge-eu-android-ai-access-followthrough",
+      "title": "Developers prepare Android AI interoperability tests ahead of EU access rules",
+      "title_th": "นักพัฒนาเตรียมทดสอบความเท่าเทียมการเข้าถึง AI บน Android ก่อนกฎ EU มีผลบังคับใช้เต็มรูปแบบ",
+      "topic_group": "global",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "หลังทิศทางของสหภาพยุโรปที่กดดันให้ผู้ช่วย AI ค่ายอื่นเข้าถึงฟังก์ชัน Android ได้เทียบเท่าผู้ช่วยในระบบ นักพัฒนาและผู้ผลิตแอปเริ่มวางแผนชุดทดสอบความเท่าเทียมของ API การค้นหา และสิทธิ์ระบบ ก่อนที่การบังคับใช้จะเข้มขึ้นในช่วงครึ่งหลังของปี วันสรุปนี้เชื่อมต่อประเด็นที่จะเด่นในข่าววันที่ 18 ก.ค.",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การเปิดทางเข้าถึงระบบปฏิบัติการเท่าเทียมจะเปลี่ยนสมรภูมิผู้ช่วยบนมือถือในยุโรป",
+      "published_at": "2026-07-16T14:00:00+02:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "agents",
+        "roi"
+      ],
+      "actions_developer": [
+        "เก็บเมตริก tool success และ human takeover ใน production"
+      ],
+      "actions_business": [
+        "ตั้งเกณฑ์หยุดโปรเจกต์ที่ไม่มี uplift ภายใน 90 วัน"
+      ],
+      "tags": [
+        "agentic-ai",
+        "roi",
+        "governance"
+      ],
+      "id": "20260716-b2-02",
+      "slug": "bridge-agentic-investment-scorecard",
+      "title": "Boards ask for agentic AI scorecards linking spend to measurable workflow gains",
+      "title_th": "บอร์ดเริ่มขอคะแนนลงทุน AI แบบ agentic ที่ผูกงบกับผลลัพธ์เวิร์กโฟลว์ที่วัดได้",
+      "topic_group": "ai-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "องค์กรที่เริ่มลงทุนในยุค agentic AI หันมาใช้สกอร์การ์ดที่วัดงานที่ปิดได้จริง ต้นทุนต่องาน และอัตราการแทรกแซงโดยมนุษย์ แทนการนับจำนวน PoC เพื่อเตรียมรับมือกับคำถามจากผู้บริหารในช่วงครึ่งหลังปี 2569",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การวัดผลแบบ agentic ช่วยตัดโครงการที่สวยแต่ไม่สร้างผลผลิต",
+      "published_at": "2026-07-16T09:00:00-04:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": [
+          "United States"
+        ]
+      },
+      "related_domains": [
+        "robotics",
+        "health"
+      ],
+      "actions_developer": [
+        "จำลอง latency budget ของระบบควบคุมระยะไกล"
+      ],
+      "actions_business": [
+        "คุยกับฝ่ายกฎหมายเรื่องความรับผิดข้ามเขตอำนาจ"
+      ],
+      "tags": [
+        "robotics",
+        "healthcare",
+        "teleoperation"
+      ],
+      "id": "20260716-b3-01",
+      "slug": "bridge-remote-surgery-robot-follow",
+      "title": "Hospitals study remote humanoid surgery logistics after first US demo wave",
+      "title_th": "โรงพยาบาลศึกษาโลจิสติกส์ผ่าตัดทางไกลด้วยหุ่นยนต์ฮิวแมนนอยด์หลังกระแสสาธิตในสหรัฐฯ",
+      "topic_group": "tech-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "หลังข่าวการสาธิตผ่าตัดทางไกลด้วยหุ่นยนต์ฮิวแมนนอยด์ในสหรัฐฯ เครือโรงพยาบาลเริ่มประเมินความต้องการแบนด์วิดท์ ความหน่วง และมาตรฐานความรับผิด หากจะทดลองในภูมิภาคอื่น รวมถึงข้อจำกัดด้านใบอนุญาตแพทย์ข้ามรัฐ",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "ข้อจำกัดเครือข่ายและกฎหมายยังเป็นคอขวดหลักก่อนขยาย remote surgery",
+      "published_at": "2026-07-16T11:00:00-05:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Apple"
+        ],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "on-device",
+        "hardware"
+      ],
+      "actions_developer": [
+        "ออกแบบฟอลแบ็กเมื่อโมเดลบนเครื่องไม่รองรับภาษา/งาน"
+      ],
+      "actions_business": [
+        "วางแผนเปิดตลาดตามความพร้อมของชิปและกฎหมายท้องถิ่น"
+      ],
+      "tags": [
+        "apple",
+        "on-device",
+        "silicon"
+      ],
+      "id": "20260716-b2-03",
+      "slug": "bridge-apple-ai-chip-path-context",
+      "title": "Supply chain brief: Apple silicon AI features remain tied to on-device constraints",
+      "title_th": "สรุปซัพพลายเชน: ฟีเจอร์ AI ของ Apple ยังผูกกับข้อจำกัดประมวลผลบนอุปกรณ์",
+      "topic_group": "tech-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "บทวิเคราะห์ช่วงกลาง ก.ค. ย้ำว่าเส้นทาง AI ของ Apple ยังเน้นชิปและความเป็นส่วนตัวบนเครื่อง ทำให้ฟีเจอร์บางอย่างเปิดทีละภูมิภาคและพึ่งโมเดลขนาดที่รันบนอุปกรณ์ได้จริง วันเชื่อมนี้รักษาความต่อเนื่องของประเด็นจากวันที่ 15 ก.ค.",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "ข้อจำกัดบนอุปกรณ์กำหนดจังหวะเปิดฟีเจอร์ AI มากกว่าการแข่งขนาดโมเดลบนคลาวด์",
+      "published_at": "2026-07-16T08:00:00-07:00"
+    }
+  ]
+}

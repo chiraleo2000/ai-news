@@ -1,0 +1,252 @@
+{
+  "date": "2026-07-17",
+  "generated_at": "2026-12-08T09:46:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 5,
+    "by_topic": {
+      "global": 1,
+      "tech_trends": 2,
+      "thailand": 1,
+      "ai_trends": 1
+    },
+    "by_source_category": {
+      "international": 4,
+      "thai": 1
+    },
+    "urgency_breakdown": {
+      "medium": 2,
+      "low": 3
+    },
+    "breakthrough_count": 0
+  },
+  "top_insights": [
+    {
+      "title": "AI assistant makers draft Android parity checklists for EU DMA enforcement",
+      "impact_summary": "เช็กลิสต์ความเท่าเทียมกลายเป็นเอกสารสำคัญทั้งด้านผลิตภัณฑ์และกฎหมาย",
+      "urgency": "medium",
+      "article_id": "20260717-b2-01"
+    },
+    {
+      "title": "Password managers prototype secure connectors for AI coding assistants",
+      "impact_summary": "ตัวเชื่อมความลับแบบมีขอบเขตเป็นชิ้นส่วนสำคัญของ agent ที่ต้องเข้าถึงระบบจริงอย่างปลอดภัย",
+      "urgency": "medium",
+      "article_id": "20260717-b2-03"
+    },
+    {
+      "title": "Mobile AI game-creation tools gain traction ahead of weekend consumer demos",
+      "impact_summary": "การสร้างเกมด้วยพรอมต์บนมือถือขยายฐานผู้สร้างแต่เพิ่มโจทย์ลิขสิทธิ์และคุณภาพ",
+      "urgency": "low",
+      "article_id": "20260717-b2-02"
+    }
+  ],
+  "posts": [
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "European Commission",
+          "Google"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "European Union"
+        ]
+      },
+      "related_domains": [
+        "regulation",
+        "mobile"
+      ],
+      "actions_developer": [
+        "บันทึกช่องว่าง API ที่ยังเข้าไม่ถึงเทียบผู้ช่วยในระบบ"
+      ],
+      "actions_business": [
+        "เตรียมทีมกฎหมายแข่งขันสำหรับการร้องเรียน/เจรจา"
+      ],
+      "tags": [
+        "dma",
+        "android",
+        "eu",
+        "assistants"
+      ],
+      "id": "20260717-b2-01",
+      "slug": "bridge-eu-dma-android-ai-assistants-prep",
+      "title": "AI assistant makers draft Android parity checklists for EU DMA enforcement",
+      "title_th": "ผู้พัฒนาผู้ช่วย AI ร่างเช็กลิสต์ความเท่าเทียมบน Android รับการบังคับใช้ DMA ในยุโรป",
+      "topic_group": "global",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "หนึ่งวันก่อนกระแสข่าว EU–Android AI access ในวันที่ 18 ก.ค. ผู้พัฒนาผู้ช่วยภายนอกเร่งทำเช็กลิสต์สิทธิ์ระบบ การตั้งค่าเริ่มต้น และการเข้าถึงฟังก์ชันค้นหา/ผู้ช่วย เพื่อใช้เป็นหลักฐานความเท่าเทียมตาม DMA",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "เช็กลิสต์ความเท่าเทียมกลายเป็นเอกสารสำคัญทั้งด้านผลิตภัณฑ์และกฎหมาย",
+      "published_at": "2026-07-17T13:00:00+02:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "gaming",
+        "consumer-ai"
+      ],
+      "actions_developer": [
+        "ใส่ระบบตรวจเนื้อหาและที่มาของสินทรัพย์ใน pipeline"
+      ],
+      "actions_business": [
+        "กำหนดนโยบายลิขสิทธิ์สำหรับผลงานที่ผู้ใช้สร้างด้วย AI"
+      ],
+      "tags": [
+        "gaming",
+        "generative-ai",
+        "mobile"
+      ],
+      "id": "20260717-b2-02",
+      "slug": "bridge-ai-game-creation-mobile-trend",
+      "title": "Mobile AI game-creation tools gain traction ahead of weekend consumer demos",
+      "title_th": "เครื่องมือสร้างเกมด้วย AI บนมือถือได้รับความสนใจก่อนรอบสาธิตผู้บริโภคช่วงสุดสัปดาห์",
+      "topic_group": "tech-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "แพลตฟอร์มสร้างเกมบนมือถือที่รับพรอมต์แล้วสร้างฉาก/กลไกเริ่มถูกพูดถึงในชุมชนผู้สร้างคอนเทนต์ ก่อนฟีเจอร์เด่นของค่ายใหญ่จะถูกนำเสนอในข่าววันที่ 18 ก.ค. แนวโน้มนี้ชี้ว่า AI creation กำลังลงสู่ผู้ใช้ทั่วไปผ่านแอป ไม่ใช่แค่เครื่องมือเดสก์ท็อป",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การสร้างเกมด้วยพรอมต์บนมือถือขยายฐานผู้สร้างแต่เพิ่มโจทย์ลิขสิทธิ์และคุณภาพ",
+      "published_at": "2026-07-17T10:00:00-07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "security",
+        "agents"
+      ],
+      "actions_developer": [
+        "ใช้ secret broker แทนการฝัง credential ในพรอมต์"
+      ],
+      "actions_business": [
+        "กำหนดนโยบายว่า agent เข้าถึงวอลต์ได้ในสภาพแวดล้อมใด"
+      ],
+      "tags": [
+        "password-managers",
+        "agents",
+        "security"
+      ],
+      "id": "20260717-b2-03",
+      "slug": "bridge-password-manager-agent-connectors",
+      "title": "Password managers prototype secure connectors for AI coding assistants",
+      "title_th": "ตัวจัดการรหัสผ่านทดลองตัวเชื่อมปลอดภัยสำหรับผู้ช่วยเขียนโค้ดด้วย AI",
+      "topic_group": "tech-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "ผู้ให้บริการ password manager เริ่มต้นแบบตัวเชื่อมที่อนุญาตให้ AI assistant ล็อกอินแทนผู้ใช้ภายใต้การยืนยันแบบจำกัดขอบเขต เพื่อลดการวางรหัสผ่านลงในพรอมต์โดยตรง ประเด็นนี้จะถูกพูดถึงชัดในข่าววันที่ 18 ก.ค.",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "ตัวเชื่อมความลับแบบมีขอบเขตเป็นชิ้นส่วนสำคัญของ agent ที่ต้องเข้าถึงระบบจริงอย่างปลอดภัย",
+      "published_at": "2026-07-17T09:30:00-04:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Google"
+        ],
+        "people": [],
+        "products": [
+          "Gemini"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "related_domains": [
+        "thailand-ai",
+        "ux"
+      ],
+      "actions_developer": [
+        "เพิ่มชุดทดสอบภาษาไทยสำหรับการตอบและฟอร์แมต"
+      ],
+      "actions_business": [
+        "เก็บฟีดแบ็กผู้ใช้มือถือเป็นหลัก"
+      ],
+      "tags": [
+        "thailand",
+        "gemini",
+        "ux"
+      ],
+      "id": "20260717-b1-01",
+      "slug": "bridge-thailand-gemini-usage-context",
+      "title": "Thai product teams revisit Gemini Thai-language UX after local usage stats",
+      "title_th": "ทีมผลิตภัณฑ์ไทยทบทวน UX ภาษาไทยของ Gemini หลังสถิติการใช้งานในประเทศเด่นชัด",
+      "topic_group": "thailand",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "ต่อเนื่องจากสถิติการใช้งาน Gemini ในไทยที่เผยแพร่ช่วงกลางเดือน ทีมผลิตภัณฑ์ท้องถิ่นทบทวนโทนภาษา การรองรับมือถือ และการผสานเข้ากับบริการลูกค้า เพื่อให้ประสบการณ์ภาษาไทยไม่ด้อยกว่าภาษาอังกฤษ",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "UX ภาษาไทยบนมือถือเป็นตัวชี้วัดการยอมรับ AI ของผู้ใช้ทั่วไปในประเทศ",
+      "published_at": "2026-07-17T11:00:00+07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "roi",
+        "governance"
+      ],
+      "actions_developer": [
+        "ใส่ cost guardrail ต่อ agent run"
+      ],
+      "actions_business": [
+        "ผูกการเบิกงบกับ KPI เวิร์กโฟลว์"
+      ],
+      "tags": [
+        "cfo",
+        "budget",
+        "agentic-ai"
+      ],
+      "id": "20260717-b3-01",
+      "slug": "bridge-ai-investment-governance-checklist",
+      "title": "CFO offices circulate agentic investment checklists before Q3 budget locks",
+      "title_th": "ฝ่าย CFO แจกเช็กลิสต์ลงทุน AI แบบ agentic ก่อนล็อกงบไตรมาส 3",
+      "topic_group": "ai-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "ก่อนการล็อกงบไตรมาส 3 ฝ่ายการเงินหลายแห่งใช้เช็กลิสต์ที่ถามถึงขอบเขต agent การควบคุมต้นทุนโทเคน และตัวชี้วัดงานที่ปิดได้ เพื่อป้องกันงบ AI ที่ขยายโดยไม่มีเจ้าของผลลัพธ์",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "วินัยงบประมาณจะคัดกรองโครงการ agent ที่ไม่มีเส้นทางสู่ผลผลิต",
+      "published_at": "2026-07-17T08:00:00-04:00"
+    }
+  ]
+}

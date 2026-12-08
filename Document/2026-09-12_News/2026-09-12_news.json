@@ -1,0 +1,292 @@
+{
+  "date": "2026-09-12",
+  "generated_at": "2026-12-08T09:47:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 6,
+    "by_topic": {
+      "global": 2,
+      "tech_trends": 2,
+      "ai_trends": 1,
+      "thailand": 1
+    },
+    "by_source_category": {
+      "international": 5,
+      "thai": 1
+    },
+    "urgency_breakdown": {
+      "high": 1,
+      "medium": 3,
+      "low": 2
+    },
+    "breakthrough_count": 0
+  },
+  "top_insights": [
+    {
+      "title": "Labs tighten anti-distillation controls after Anthropic disclosure wave",
+      "impact_summary": "การป้องกัน distillation กลายเป็นส่วนหนึ่งของความมั่นคงโมเดล ไม่ใช่แค่ประเด็นธุรกิจ",
+      "urgency": "high",
+      "article_id": "20260912-b2-01"
+    },
+    {
+      "title": "Enterprises map multi-agent harness sprawl before platform consolidation",
+      "impact_summary": "การรวมศูนย์ harness ลดช่องโหว่นโยบายและต้นทุนซ้ำของ agent",
+      "urgency": "medium",
+      "article_id": "20260912-b2-02"
+    },
+    {
+      "title": "Consumer AI agents keep climbing US app charts amid Muse momentum",
+      "impact_summary": "การยอมรับของผู้บริโภคเร่งการลงทุนฟีเจอร์ agent บนมือถือ",
+      "urgency": "medium",
+      "article_id": "20260912-b2-03"
+    }
+  ],
+  "posts": [
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "ai-security",
+        "apis"
+      ],
+      "actions_developer": [
+        "ตั้ง anomaly detection บนปริมาณโทเคนและรูปแบบพรอมต์ซ้ำ"
+      ],
+      "actions_business": [
+        "ทบทวนสัญญา API เรื่องห้ามใช้เอาต์พุตเพื่อฝึกโมเดลคู่แข่ง"
+      ],
+      "tags": [
+        "distillation",
+        "anthropic",
+        "model-security"
+      ],
+      "id": "20260912-b2-01",
+      "slug": "bridge-anthropic-distillation-defense-follow",
+      "title": "Labs tighten anti-distillation controls after Anthropic disclosure wave",
+      "title_th": "ห้องแล็บเข้มงวดมาตรการกันกลั่นโมเดล หลังคลื่นเปิดเผยของ Anthropic เรื่องการดูดความรู้จาก Claude",
+      "topic_group": "global",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "หลัง Anthropic เปิดรายละเอียดแคมเปญกลั่นความรู้จากโมเดลของตนในช่วงต้นกลางเดือน ก.ย. ห้องแล็บอื่นเร่งทบทวนอัตราการเรียก API ที่ผิดปกติ ลายเซ็นพรอมต์ และการจำกัดเอาต์พุตที่อาจถูกใช้ฝึกโมเดลคู่แข่ง วันเชื่อม 12 ก.ย. รักษาความต่อเนื่องระหว่างรายงานวันที่ 11 และ 13 ก.ย.",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การป้องกัน distillation กลายเป็นส่วนหนึ่งของความมั่นคงโมเดล ไม่ใช่แค่ประเด็นธุรกิจ",
+      "published_at": "2026-09-12T10:00:00-07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "agents",
+        "enterprise"
+      ],
+      "actions_developer": [
+        "ทำ inventory ของ agent runtime และแหล่งความลับ"
+      ],
+      "actions_business": [
+        "ตั้งเกณฑ์คัดเลือกแพลตฟอร์มหลักภายใน 60 วัน"
+      ],
+      "tags": [
+        "agents",
+        "enterprise",
+        "platform"
+      ],
+      "id": "20260912-b2-02",
+      "slug": "bridge-enterprise-agent-harness-consolidation",
+      "title": "Enterprises map multi-agent harness sprawl before platform consolidation",
+      "title_th": "องค์กรทำแผนที่ความซ้ำซ้อนของแพลตฟอร์ม agent หลายตัวก่อนรวมศูนย์",
+      "topic_group": "tech-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "หลายบริษัทพบว่าใช้แพลตฟอร์ม agent มากกว่าหนึ่งระบบพร้อมกัน ทำให้สิทธิ์ข้อมูล นโยบาย และบันทึกการตรวจสอบกระจัดกระจาย ทีมสถาปัตยกรรมจึงเร่งจัดทำแผนที่ harness ก่อนตัดสินใจรวมศูนย์ในช่วงปลายไตรมาส",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การรวมศูนย์ harness ลดช่องโหว่นโยบายและต้นทุนซ้ำของ agent",
+      "published_at": "2026-09-12T12:00:00-04:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Meta"
+        ],
+        "people": [],
+        "products": [
+          "Muse"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "related_domains": [
+        "consumer-ai",
+        "agents"
+      ],
+      "actions_developer": [
+        "ออกแบบ deep link และการอนุญาตข้ามแอปอย่างปลอดภัย"
+      ],
+      "actions_business": [
+        "ติดตามตำแหน่งชาร์ตและรีวิวผู้ใช้รายสัปดาห์"
+      ],
+      "tags": [
+        "meta",
+        "muse",
+        "consumer-agents"
+      ],
+      "id": "20260912-b2-03",
+      "slug": "bridge-meta-muse-consumer-agent-momentum",
+      "title": "Consumer AI agents keep climbing US app charts amid Muse momentum",
+      "title_th": "เอเจนต์ AI ผู้บริโภคยังไต่ชาร์ตแอปสหรัฐฯ ต่อเนื่องตามกระแส Muse ของ Meta",
+      "topic_group": "ai-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "กระแสเอเจนต์ผู้บริโภคที่ไต่ชาร์ตแอปในสหรัฐฯ ยังต่อเนื่องหลัง Meta Muse เด่นในช่วงต้นกลางเดือน ก.ย. ผู้สังเกตการณ์ชี้ว่าการแข่งขันกำลังย้ายจากแชทบอททั่วไปไปสู่เอเจนต์ที่ทำงานข้ามแอปได้",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การยอมรับของผู้บริโภคเร่งการลงทุนฟีเจอร์ agent บนมือถือ",
+      "published_at": "2026-09-12T09:00:00-07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "public-sector",
+        "agents"
+      ],
+      "actions_developer": [
+        "ใส่เอกลักษณ์ agent และเคารพ Retry-After ในไคลเอนต์"
+      ],
+      "actions_business": [
+        "ประสานหน่วยงานรัฐเรื่องช่องทาง API สำหรับ agent ที่ถูกต้อง"
+      ],
+      "tags": [
+        "public-sector",
+        "agents",
+        "rate-limits"
+      ],
+      "id": "20260912-b3-01",
+      "slug": "bridge-public-services-agent-load",
+      "title": "Public agencies draft rate limits as AI agents flood service portals",
+      "title_th": "หน่วยงานรัฐร่างเพดานอัตราเรียก หลัง AI agent ถาโถมพอร์ทัลบริการสาธารณะ",
+      "topic_group": "global",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "หน่วยงานบริการสาธารณะหลายแห่งเริ่มร่าง rate limit และกลไกแยกทราฟฟิกมนุษย์กับ agent หลังจากปริมาณคำขออัตโนมัติเพิ่มขึ้น จนกระทบคิวของประชาชนจริง ประเด็นนี้เชื่อมกับรายงานช่วงวันที่ 11 ก.ย.",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "พอร์ทัลรัฐต้องแยก lane ของ agent เพื่อไม่ให้บริการประชาชนล่ม",
+      "published_at": "2026-09-12T15:00:00+00:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "related_domains": [
+        "security",
+        "bots"
+      ],
+      "actions_developer": [
+        "ผสม device signals กับ challenge แบบปรับตามความเสี่ยง"
+      ],
+      "actions_business": [
+        "ประเมินผลกระทบ UX ก่อนเข้ม CAPTCHA ทั่วทั้งไซต์"
+      ],
+      "tags": [
+        "captcha",
+        "bots",
+        "security"
+      ],
+      "id": "20260912-b2-04",
+      "slug": "bridge-captcha-agent-friction",
+      "title": "Security teams revisit CAPTCHA strategy as agents learn to dodge challenges",
+      "title_th": "ทีมความปลอดภัยทบทวนกลยุทธ์ CAPTCHA หลังพบว่า agent เลี่ยงความท้าทายได้เก่งขึ้น",
+      "topic_group": "tech-trends",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "งานวิจัยและรายงานอุตสาหกรรมช่วงต้นกลางเดือน ก.ย. ชี้ว่า agent ไม่ชอบ CAPTCHA แต่เริ่มมีวิธีเลี่ยงหรือขอให้มนุษย์ช่วย ทีมความปลอดภัยจึงหันไปใช้สัญญาณความเสี่ยงเชิงพฤติกรรมร่วมด้วย",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "CAPTCHA อย่างเดียวไม่พอสำหรับแยกมนุษย์กับ agent ที่ซับซ้อน",
+      "published_at": "2026-09-12T11:30:00-07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "products": [],
+        "places": [
+          "Thailand",
+          "ASEAN"
+        ]
+      },
+      "related_domains": [
+        "thailand-ai",
+        "enterprise"
+      ],
+      "actions_developer": [
+        "ทำ PoC สองแพลตฟอร์มขนานด้วยเคสธุรกิจเดียวกัน"
+      ],
+      "actions_business": [
+        "ตั้งเกณฑ์ข้อมูลพำนักในประเทศและการสนับสนุนภาษาไทย"
+      ],
+      "tags": [
+        "asean",
+        "thailand",
+        "agents",
+        "enterprise"
+      ],
+      "id": "20260912-b1-01",
+      "slug": "bridge-asean-agent-platform-watch",
+      "title": "ASEAN IT leaders watch US agent-platform consolidation for regional rollout cues",
+      "title_th": "ผู้นำไอทีอาเซียนจับตาการรวมศูนย์แพลตฟอร์ม agent ในสหรัฐฯ เพื่อวางแผนขยายในภูมิภาค",
+      "topic_group": "thailand",
+      "source_name": "Industry roundup (bridge day)",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "องค์กรในไทยและอาเซียนใช้ช่วงกลางเดือน ก.ย. ประเมินว่าแพลตฟอร์ม agent ใดจะกลายเป็นมาตรฐานองค์กร ก่อนตัดสินใจลงทุนรอบใหญ่ โดยอ้างอิงกระแส consolidation จากตลาดสหรัฐฯ",
+      "source_url": "https://chiraleo2000.github.io/ai-news/",
+      "tech_impact": "การเลือกรอบนี้มีผลต่อต้นทุนและทักษะบุคลากร AI ในภูมิภาคถึงปี 2027",
+      "published_at": "2026-09-12T16:00:00+07:00"
+    }
+  ]
+}
