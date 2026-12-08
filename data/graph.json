@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-07T11:00:24.818Z",
+ "generated_at": "2026-12-08T03:30:21.260Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from AI news JSON + lexicon. Local vault/ is private; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 6656,
-  "edges": 36795,
+  "nodes": 6768,
+  "edges": 37212,
   "unresolved": 0,
-  "days": 166,
-  "posts": 3058,
+  "days": 170,
+  "posts": 3088,
   "by_kind": {
-   "daily": 166,
+   "daily": 170,
    "crime_type": 5,
-   "case": 2925,
-   "entity": 3560
+   "case": 2955,
+   "entity": 3638
   },
   "by_entity_group": {
-   "สื่อ": 423,
-   "โดเมน": 1442,
-   "องค์กร": 588,
-   "สถานที่": 130,
-   "ผลิตภัณฑ์": 639,
-   "บุคคล": 338
+   "สื่อ": 434,
+   "โดเมน": 1452,
+   "องค์กร": 610,
+   "สถานที่": 132,
+   "ผลิตภัณฑ์": 667,
+   "บุคคล": 343
   },
   "by_label": {
-   "contains": 3058,
-   "ประเภท": 2948,
-   "รายงานโดย": 2927,
-   "โดเมน": 7976,
-   "แท็ก": 8947,
-   "กล่าวถึง": 4648,
-   "เกิดที่": 3502,
-   "ภายใต้โครงการ": 2214,
-   "เกี่ยวข้องกับบุคคล": 575
+   "contains": 3088,
+   "ประเภท": 2978,
+   "รายงานโดย": 2957,
+   "โดเมน": 8048,
+   "แท็ก": 9032,
+   "กล่าวถึง": 4731,
+   "เกิดที่": 3538,
+   "ภายใต้โครงการ": 2259,
+   "เกี่ยวข้องกับบุคคล": 581
   }
  },
  "unresolved_samples": [],
@@ -213,7 +213,7 @@
    "tags": [],
    "excerpt": "แท็ก open-weights",
    "path": "30_Entities/Domains/open-weights.md",
-   "degree": 18
+   "degree": 21
   },
   {
    "id": "30_Entities/Organizations/Anthropic",
@@ -230,7 +230,7 @@
    "tags": [],
    "excerpt": "องค์กร Anthropic",
    "path": "30_Entities/Organizations/Anthropic.md",
-   "degree": 525
+   "degree": 532
   },
   {
    "id": "30_Entities/Places/US",
@@ -247,7 +247,7 @@
    "tags": [],
    "excerpt": "สถานที่ US",
    "path": "30_Entities/Places/US.md",
-   "degree": 1310
+   "degree": 1316
   },
   {
    "id": "20_Articles/a9c15f73",
@@ -322,7 +322,7 @@
    "tags": [],
    "excerpt": "แท็ก anthropic",
    "path": "30_Entities/Domains/anthropic.md",
-   "degree": 38
+   "degree": 40
   },
   {
    "id": "30_Entities/Domains/compliance",
@@ -356,7 +356,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Claude",
    "path": "30_Entities/Products/Claude.md",
-   "degree": 427
+   "degree": 430
   },
   {
    "id": "20_Articles/f1b3e942",
@@ -564,7 +564,7 @@
    "tags": [],
    "excerpt": "แท็ก apple",
    "path": "30_Entities/Domains/apple.md",
-   "degree": 7
+   "degree": 8
   },
   {
    "id": "30_Entities/Domains/on-device-ai",
@@ -598,7 +598,7 @@
    "tags": [],
    "excerpt": "องค์กร Apple",
    "path": "30_Entities/Organizations/Apple.md",
-   "degree": 83
+   "degree": 84
   },
   {
    "id": "30_Entities/Organizations/Intel",
@@ -615,7 +615,7 @@
    "tags": [],
    "excerpt": "องค์กร Intel",
    "path": "30_Entities/Organizations/Intel.md",
-   "degree": 192
+   "degree": 193
   },
   {
    "id": "30_Entities/Products/Apple Intelligence",
@@ -798,7 +798,7 @@
    "tags": [],
    "excerpt": "แท็ก privacy",
    "path": "30_Entities/Domains/privacy.md",
-   "degree": 44
+   "degree": 45
   },
   {
    "id": "20_Articles/a3f1c2d4",
@@ -890,7 +890,7 @@
    "tags": [],
    "excerpt": "องค์กร Amazon",
    "path": "30_Entities/Organizations/Amazon.md",
-   "degree": 93
+   "degree": 94
   },
   {
    "id": "20_Articles/c6e29a14",
@@ -948,7 +948,7 @@
    "tags": [],
    "excerpt": "แท็ก openai",
    "path": "30_Entities/Domains/openai.md",
-   "degree": 33
+   "degree": 35
   },
   {
    "id": "30_Entities/Domains/reasoning",
@@ -999,7 +999,7 @@
    "tags": [],
    "excerpt": "แท็ก benchmark",
    "path": "30_Entities/Domains/benchmark.md",
-   "degree": 53
+   "degree": 54
   },
   {
    "id": "30_Entities/Organizations/OpenAI",
@@ -1016,7 +1016,7 @@
    "tags": [],
    "excerpt": "องค์กร OpenAI",
    "path": "30_Entities/Organizations/OpenAI.md",
-   "degree": 606
+   "degree": 612
   },
   {
    "id": "30_Entities/Organizations/AIS",
@@ -1033,7 +1033,7 @@
    "tags": [],
    "excerpt": "องค์กร AIS",
    "path": "30_Entities/Organizations/AIS.md",
-   "degree": 90
+   "degree": 92
   },
   {
    "id": "30_Entities/Products/GPT-5",
@@ -1446,7 +1446,7 @@
    "tags": [],
    "excerpt": "สถานที่ USA",
    "path": "30_Entities/Places/USA.md",
-   "degree": 48
+   "degree": 49
   },
   {
    "id": "20_Articles/rlvrunlearn-d4e5f6a7",
@@ -1628,7 +1628,7 @@
    "tags": [],
    "excerpt": "องค์กร True",
    "path": "30_Entities/Organizations/True.md",
-   "degree": 23
+   "degree": 24
   },
   {
    "id": "20_Articles/150954bf",
@@ -1809,7 +1809,7 @@
    "tags": [],
    "excerpt": "องค์กร Google",
    "path": "30_Entities/Organizations/Google.md",
-   "degree": 361
+   "degree": 368
   },
   {
    "id": "20_Articles/150952gw",
@@ -1918,7 +1918,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Gemini",
    "path": "30_Entities/Products/Gemini.md",
-   "degree": 220
+   "degree": 222
   },
   {
    "id": "30_Entities/Places/ไทย",
@@ -1935,7 +1935,7 @@
    "tags": [],
    "excerpt": "สถานที่ ไทย",
    "path": "30_Entities/Places/ไทย.md",
-   "degree": 362
+   "degree": 366
   },
   {
    "id": "20_Articles/tttonmeet6",
@@ -2277,7 +2277,7 @@
    "tags": [],
    "excerpt": "สถานที่ จีน",
    "path": "30_Entities/Places/จีน.md",
-   "degree": 240
+   "degree": 241
   },
   {
    "id": "20_Articles/35d519730fd6",
@@ -2898,7 +2898,7 @@
    "tags": [],
    "excerpt": "องค์กร EU",
    "path": "30_Entities/Organizations/EU.md",
-   "degree": 170
+   "degree": 173
   },
   {
    "id": "30_Entities/Places/EU",
@@ -2915,7 +2915,7 @@
    "tags": [],
    "excerpt": "สถานที่ EU",
    "path": "30_Entities/Places/EU.md",
-   "degree": 156
+   "degree": 159
   },
   {
    "id": "20_Articles/karpathy-a7b8c9d0",
@@ -2989,7 +2989,7 @@
    "tags": [],
    "excerpt": "แท็ก education",
    "path": "30_Entities/Domains/education.md",
-   "degree": 22
+   "degree": 24
   },
   {
    "id": "30_Entities/Organizations/Tesla",
@@ -3205,7 +3205,7 @@
    "tags": [],
    "excerpt": "องค์กร AWS",
    "path": "30_Entities/Organizations/AWS.md",
-   "degree": 94
+   "degree": 95
   },
   {
    "id": "20_Articles/mattwolfe-d0e1f2a3",
@@ -3404,7 +3404,7 @@
    "tags": [],
    "excerpt": "สถานที่ Thailand",
    "path": "30_Entities/Places/Thailand.md",
-   "degree": 212
+   "degree": 216
   },
   {
    "id": "20_Articles/2mp-f6a7b8c9",
@@ -3536,7 +3536,7 @@
    "tags": [],
    "excerpt": "หัวข้อ AI Trends",
    "path": "40_Topics/AI Trends.md",
-   "degree": 1216
+   "degree": 1221
   },
   {
    "id": "20_Articles/securing-future-ai-agents-control-roadmap-deepmind-2026-06-18",
@@ -3629,7 +3629,7 @@
    "tags": [],
    "excerpt": "โดเมน cybersecurity",
    "path": "30_Entities/Domains/cybersecurity.md",
-   "degree": 128
+   "degree": 129
   },
   {
    "id": "30_Entities/Domains/AI-agents",
@@ -3680,7 +3680,7 @@
    "tags": [],
    "excerpt": "แท็ก security",
    "path": "30_Entities/Domains/security.md",
-   "degree": 41
+   "degree": 50
   },
   {
    "id": "40_Topics/Tech Trends",
@@ -3697,7 +3697,7 @@
    "tags": [],
    "excerpt": "หัวข้อ Tech Trends",
    "path": "40_Topics/Tech Trends.md",
-   "degree": 595
+   "degree": 606
   },
   {
    "id": "20_Articles/introducing-serge-github-native-ai-code-review-huggingface-2026-06-18",
@@ -3788,7 +3788,7 @@
    "tags": [],
    "excerpt": "องค์กร Hugging Face",
    "path": "30_Entities/Organizations/Hugging Face.md",
-   "degree": 143
+   "degree": 144
   },
   {
    "id": "20_Articles/openenv-agentic-rl-open-source-huggingface-2026-06-08",
@@ -3961,7 +3961,7 @@
    "tags": [],
    "excerpt": "โดเมน enterprise",
    "path": "30_Entities/Domains/enterprise.md",
-   "degree": 28
+   "degree": 32
   },
   {
    "id": "30_Entities/Domains/Daybreak",
@@ -4029,7 +4029,7 @@
    "tags": [],
    "excerpt": "สถานที่ South Korea",
    "path": "30_Entities/Places/South Korea.md",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "30_Entities/Places/Australia",
@@ -4213,7 +4213,7 @@
    "tags": [],
    "excerpt": "หัวข้อ Global AI & Tech",
    "path": "40_Topics/Global AI & Tech.md",
-   "degree": 652
+   "degree": 662
   },
   {
    "id": "20_Articles/trump-admin-cracks-down-anthropic-who-benefits-techcrunch-2026-06-21",
@@ -4255,7 +4255,7 @@
    "tags": [],
    "excerpt": "โดเมน regulation",
    "path": "30_Entities/Domains/regulation.md",
-   "degree": 42
+   "degree": 46
   },
   {
    "id": "30_Entities/Domains/geopolitics",
@@ -4323,7 +4323,7 @@
    "tags": [],
    "excerpt": "หัวข้อ Thailand AI & Tech",
    "path": "40_Topics/Thailand AI & Tech.md",
-   "degree": 451
+   "degree": 455
   },
   {
    "id": "20_Articles/getty-images-openai-content-deal-blognone-20260623",
@@ -4799,7 +4799,7 @@
    "tags": [],
    "excerpt": "องค์กร Microsoft",
    "path": "30_Entities/Organizations/Microsoft.md",
-   "degree": 158
+   "degree": 160
   },
   {
    "id": "30_Entities/Products/Copilot",
@@ -4890,7 +4890,7 @@
    "tags": [],
    "excerpt": "สถานที่ สหรัฐ",
    "path": "30_Entities/Places/สหรัฐ.md",
-   "degree": 418
+   "degree": 422
   },
   {
    "id": "10_Daily/2026-06-24",
@@ -5052,7 +5052,7 @@
    "tags": [],
    "excerpt": "องค์กร Meta",
    "path": "30_Entities/Organizations/Meta.md",
-   "degree": 225
+   "degree": 228
   },
   {
    "id": "20_Articles/gemini-35-flash-computer-use-deepmind-2026-06-24",
@@ -5262,7 +5262,7 @@
    "tags": [],
    "excerpt": "องค์กร NVIDIA",
    "path": "30_Entities/Organizations/NVIDIA.md",
-   "degree": 269
+   "degree": 272
   },
   {
    "id": "20_Articles/meta-ai-smart-glasses-299-2026-06-24",
@@ -5411,7 +5411,7 @@
    "tags": [],
    "excerpt": "แท็ก funding",
    "path": "30_Entities/Domains/funding.md",
-   "degree": 44
+   "degree": 48
   },
   {
    "id": "30_Entities/Organizations/Scale AI",
@@ -5874,7 +5874,7 @@
    "tags": [],
    "excerpt": "แท็ก fintech",
    "path": "30_Entities/Domains/fintech.md",
-   "degree": 23
+   "degree": 24
   },
   {
    "id": "30_Entities/People/Mark Zuckerberg",
@@ -6024,7 +6024,7 @@
    "tags": [],
    "excerpt": "แท็ก gaming",
    "path": "30_Entities/Domains/gaming.md",
-   "degree": 11
+   "degree": 13
   },
   {
    "id": "20_Articles/2026-06-25-b1-004",
@@ -6175,7 +6175,7 @@
    "tags": [],
    "excerpt": "สถานที่ China",
    "path": "30_Entities/Places/China.md",
-   "degree": 178
+   "degree": 179
   },
   {
    "id": "20_Articles/2026-06-25-b2-001",
@@ -6657,7 +6657,7 @@
    "tags": [],
    "excerpt": "แท็ก distillation",
    "path": "30_Entities/Domains/distillation.md",
-   "degree": 19
+   "degree": 20
   },
   {
    "id": "30_Entities/Domains/Claude",
@@ -6989,7 +6989,7 @@
    "tags": [],
    "excerpt": "แท็ก robotics",
    "path": "30_Entities/Domains/robotics.md",
-   "degree": 58
+   "degree": 60
   },
   {
    "id": "20_Articles/2026-06-25-b3-001",
@@ -8556,7 +8556,7 @@
    "tags": [],
    "excerpt": "สถานที่ ASEAN",
    "path": "30_Entities/Places/ASEAN.md",
-   "degree": 18
+   "degree": 19
   },
   {
    "id": "20_Articles/tc-notion-mail-shutdown-agent-takeover-20260625",
@@ -9143,7 +9143,7 @@
    "tags": [],
    "excerpt": "องค์กร Cohere",
    "path": "30_Entities/Organizations/Cohere.md",
-   "degree": 13
+   "degree": 14
   },
   {
    "id": "20_Articles/arxiv-argent-signaling-trustworthy-multi-agent-2606-19356",
@@ -10318,7 +10318,7 @@
    "tags": [],
    "excerpt": "แท็ก hardware",
    "path": "30_Entities/Domains/hardware.md",
-   "degree": 24
+   "degree": 25
   },
   {
    "id": "30_Entities/Domains/HBM4",
@@ -10369,7 +10369,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ H200",
    "path": "30_Entities/Products/H200.md",
-   "degree": 17
+   "degree": 18
   },
   {
    "id": "20_Articles/batch3_2026-06-27_001",
@@ -10964,7 +10964,7 @@
    "tags": [],
    "excerpt": "แท็ก medical-ai",
    "path": "30_Entities/Domains/medical-ai.md",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "20_Articles/b2-india-npci-ai-payments-004",
@@ -11082,7 +11082,7 @@
    "tags": [],
    "excerpt": "แท็ก meta",
    "path": "30_Entities/Domains/meta.md",
-   "degree": 9
+   "degree": 11
   },
   {
    "id": "20_Articles/b2-openai-india-uber-007",
@@ -11391,7 +11391,7 @@
    "tags": [],
    "excerpt": "แท็ก research",
    "path": "30_Entities/Domains/research.md",
-   "degree": 54
+   "degree": 55
   },
   {
    "id": "30_Entities/Domains/quantization",
@@ -11796,7 +11796,7 @@
    "tags": [],
    "excerpt": "สถานที่ อาเซียน",
    "path": "30_Entities/Places/อาเซียน.md",
-   "degree": 29
+   "degree": 30
   },
   {
    "id": "20_Articles/b1-bn-amd-fsr41-006",
@@ -14022,7 +14022,7 @@
    "tags": [],
    "excerpt": "โดเมน agentic-ai",
    "path": "30_Entities/Domains/agentic-ai.md",
-   "degree": 29
+   "degree": 31
   },
   {
    "id": "30_Entities/Domains/world-model",
@@ -14172,7 +14172,7 @@
    "tags": [],
    "excerpt": "โดเมน ai-safety",
    "path": "30_Entities/Domains/ai-safety.md",
-   "degree": 57
+   "degree": 58
   },
   {
    "id": "30_Entities/Domains/embodied-ai",
@@ -14206,7 +14206,7 @@
    "tags": [],
    "excerpt": "แท็ก gemini",
    "path": "30_Entities/Domains/gemini.md",
-   "degree": 11
+   "degree": 13
   },
   {
    "id": "20_Articles/arxiv-2606-28166-tandem-rl-verifiable-rewards-2026-06-30",
@@ -15920,7 +15920,7 @@
    "tags": [],
    "excerpt": "แท็ก infrastructure",
    "path": "30_Entities/Domains/infrastructure.md",
-   "degree": 19
+   "degree": 21
   },
   {
    "id": "30_Entities/Domains/thailand",
@@ -15937,7 +15937,7 @@
    "tags": [],
    "excerpt": "แท็ก thailand",
    "path": "30_Entities/Domains/thailand.md",
-   "degree": 49
+   "degree": 54
   },
   {
    "id": "20_Articles/thai-techsauce-notebooklm-tiktok-20260701",
@@ -15977,7 +15977,7 @@
    "tags": [],
    "excerpt": "แท็ก google",
    "path": "30_Entities/Domains/google.md",
-   "degree": 12
+   "degree": 14
   },
   {
    "id": "30_Entities/Domains/ai-video",
@@ -17433,7 +17433,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ H100",
    "path": "30_Entities/Products/H100.md",
-   "degree": 15
+   "degree": 16
   },
   {
    "id": "20_Articles/techcrunch-meta-pocket-game-20260702",
@@ -19274,7 +19274,7 @@
    "tags": [],
    "excerpt": "โดเมน policy",
    "path": "30_Entities/Domains/policy.md",
-   "degree": 51
+   "degree": 52
   },
   {
    "id": "30_Entities/Domains/thailand-policy",
@@ -22692,7 +22692,7 @@
    "tags": [],
    "excerpt": "โดเมน generative-ai",
    "path": "30_Entities/Domains/generative-ai.md",
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "20_Articles/2026-07-12-B2-003",
@@ -23734,7 +23734,7 @@
    "tags": [],
    "excerpt": "แท็ก cryptography",
    "path": "30_Entities/Domains/cryptography.md",
-   "degree": 15
+   "degree": 20
   },
   {
    "id": "20_Articles/b3-20260714-arxiv-green-survey",
@@ -24414,6 +24414,529 @@
    "excerpt": "Google DeepMind ประกาศเมื่อวันที่ 14 กรกฎาคม 2026 เปิดตัวโครงการนำร่อง ATL Saathi เว็บแอปพลิเคชันขับเคลื่อนด้วย Gemini ที่ให้ครูใน Atal Tinkering Lab (ATL) ของอินเดียมีผู้ช่วยวางแผนและฝึกอบรมตลอด 24 ชั่วโมง โครงการนี้ร่…",
    "path": "20_Articles/b2-20260715-deepmind-atl-saathi.md",
    "degree": 11
+  },
+  {
+   "id": "10_Daily/2026-07-16",
+   "title": "AI News 2026-07-16",
+   "kind": "daily",
+   "folder": "10_Daily",
+   "entity_group": null,
+   "date": "2026-07-16",
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [
+    "ai-news"
+   ],
+   "excerpt": "รวม 5 ข่าว",
+   "path": "10_Daily/2026-07-16.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Articles/20260716-b1-01",
+   "title": "องค์กรไทยขยายคู่มือ Responsible AI ต่อเนื่องจากแนว Data Privacy ของทรู เพื่อคุมการใช้ generative AI ในงานลูกค้า",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-16",
+   "case_id": "20260716-b1-01",
+   "crime_type": "Thailand AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "thailand",
+   "status": "medium",
+   "tags": [
+    "thailand",
+    "pdpa",
+    "responsible-ai",
+    "governance"
+   ],
+   "excerpt": "หลังกระแส Responsible AI และการเน้น Data Privacy ในอุตสาหกรรมโทรคมนาคมไทยช่วงกลางเดือน ก.ค. องค์กรขนาดกลางและใหญ่เริ่มจัดทำคู่มือการใช้ generative AI ในงานบริการลูกค้า โดยกำหนดชั้นตรวจสอบข้อมูลส่วนบุคคลก่อนป้อนเข้าโมเดล…",
+   "path": "20_Articles/20260716-b1-01.md",
+   "degree": 14
+  },
+  {
+   "id": "30_Entities/Media/Industry roundup (bridge day)",
+   "title": "Industry roundup (bridge day)",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ Industry roundup (bridge day)",
+   "path": "30_Entities/Media/Industry roundup (bridge day).md",
+   "degree": 16
+  },
+  {
+   "id": "30_Entities/Domains/thailand-ai",
+   "title": "thailand-ai",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน thailand-ai",
+   "path": "30_Entities/Domains/thailand-ai.md",
+   "degree": 6
+  },
+  {
+   "id": "30_Entities/Domains/governance",
+   "title": "governance",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน governance",
+   "path": "30_Entities/Domains/governance.md",
+   "degree": 27
+  },
+  {
+   "id": "30_Entities/Domains/pdpa",
+   "title": "pdpa",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก pdpa",
+   "path": "30_Entities/Domains/pdpa.md",
+   "degree": 3
+  },
+  {
+   "id": "30_Entities/Domains/responsible-ai",
+   "title": "responsible-ai",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก responsible-ai",
+   "path": "30_Entities/Domains/responsible-ai.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Articles/20260716-b2-01",
+   "title": "นักพัฒนาเตรียมทดสอบความเท่าเทียมการเข้าถึง AI บน Android ก่อนกฎ EU มีผลบังคับใช้เต็มรูปแบบ",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-16",
+   "case_id": "20260716-b2-01",
+   "crime_type": "Global AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "global",
+   "status": "medium",
+   "tags": [
+    "eu",
+    "android",
+    "interop",
+    "regulation"
+   ],
+   "excerpt": "หลังทิศทางของสหภาพยุโรปที่กดดันให้ผู้ช่วย AI ค่ายอื่นเข้าถึงฟังก์ชัน Android ได้เทียบเท่าผู้ช่วยในระบบ นักพัฒนาและผู้ผลิตแอปเริ่มวางแผนชุดทดสอบความเท่าเทียมของ API การค้นหา และสิทธิ์ระบบ ก่อนที่การบังคับใช้จะเข้มขึ้นในช…",
+   "path": "20_Articles/20260716-b2-01.md",
+   "degree": 14
+  },
+  {
+   "id": "30_Entities/Domains/mobile",
+   "title": "mobile",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน mobile",
+   "path": "30_Entities/Domains/mobile.md",
+   "degree": 7
+  },
+  {
+   "id": "30_Entities/Domains/interop",
+   "title": "interop",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน interop",
+   "path": "30_Entities/Domains/interop.md",
+   "degree": 4
+  },
+  {
+   "id": "30_Entities/Domains/eu",
+   "title": "eu",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก eu",
+   "path": "30_Entities/Domains/eu.md",
+   "degree": 6
+  },
+  {
+   "id": "30_Entities/Organizations/European Commission",
+   "title": "European Commission",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร European Commission",
+   "path": "30_Entities/Organizations/European Commission.md",
+   "degree": 5
+  },
+  {
+   "id": "30_Entities/Places/European Union",
+   "title": "European Union",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สถานที่ European Union",
+   "path": "30_Entities/Places/European Union.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Articles/20260716-b2-02",
+   "title": "บอร์ดเริ่มขอคะแนนลงทุน AI แบบ agentic ที่ผูกงบกับผลลัพธ์เวิร์กโฟลว์ที่วัดได้",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-16",
+   "case_id": "20260716-b2-02",
+   "crime_type": "AI Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "ai-trends",
+   "status": "low",
+   "tags": [
+    "agentic-ai",
+    "roi",
+    "governance"
+   ],
+   "excerpt": "องค์กรที่เริ่มลงทุนในยุค agentic AI หันมาใช้สกอร์การ์ดที่วัดงานที่ปิดได้จริง ต้นทุนต่องาน และอัตราการแทรกแซงโดยมนุษย์ แทนการนับจำนวน PoC เพื่อเตรียมรับมือกับคำถามจากผู้บริหารในช่วงครึ่งหลังปี 2569",
+   "path": "20_Articles/20260716-b2-02.md",
+   "degree": 8
+  },
+  {
+   "id": "30_Entities/Domains/agents",
+   "title": "agents",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน agents",
+   "path": "30_Entities/Domains/agents.md",
+   "degree": 119
+  },
+  {
+   "id": "30_Entities/Domains/roi",
+   "title": "roi",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน roi",
+   "path": "30_Entities/Domains/roi.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Articles/20260716-b3-01",
+   "title": "โรงพยาบาลศึกษาโลจิสติกส์ผ่าตัดทางไกลด้วยหุ่นยนต์ฮิวแมนนอยด์หลังกระแสสาธิตในสหรัฐฯ",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-16",
+   "case_id": "20260716-b3-01",
+   "crime_type": "Tech Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "tech-trends",
+   "status": "low",
+   "tags": [
+    "robotics",
+    "healthcare",
+    "teleoperation"
+   ],
+   "excerpt": "หลังข่าวการสาธิตผ่าตัดทางไกลด้วยหุ่นยนต์ฮิวแมนนอยด์ในสหรัฐฯ เครือโรงพยาบาลเริ่มประเมินความต้องการแบนด์วิดท์ ความหน่วง และมาตรฐานความรับผิด หากจะทดลองในภูมิภาคอื่น รวมถึงข้อจำกัดด้านใบอนุญาตแพทย์ข้ามรัฐ",
+   "path": "20_Articles/20260716-b3-01.md",
+   "degree": 9
+  },
+  {
+   "id": "30_Entities/Domains/healthcare",
+   "title": "healthcare",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก healthcare",
+   "path": "30_Entities/Domains/healthcare.md",
+   "degree": 9
+  },
+  {
+   "id": "30_Entities/Places/United States",
+   "title": "United States",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สถานที่ United States",
+   "path": "30_Entities/Places/United States.md",
+   "degree": 60
+  },
+  {
+   "id": "20_Articles/20260716-b2-03",
+   "title": "สรุปซัพพลายเชน: ฟีเจอร์ AI ของ Apple ยังผูกกับข้อจำกัดประมวลผลบนอุปกรณ์",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-16",
+   "case_id": "20260716-b2-03",
+   "crime_type": "Tech Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "tech-trends",
+   "status": "low",
+   "tags": [
+    "apple",
+    "on-device",
+    "silicon"
+   ],
+   "excerpt": "บทวิเคราะห์ช่วงกลาง ก.ค. ย้ำว่าเส้นทาง AI ของ Apple ยังเน้นชิปและความเป็นส่วนตัวบนเครื่อง ทำให้ฟีเจอร์บางอย่างเปิดทีละภูมิภาคและพึ่งโมเดลขนาดที่รันบนอุปกรณ์ได้จริง วันเชื่อมนี้รักษาความต่อเนื่องของประเด็นจากวันที่ 15 ก.…",
+   "path": "20_Articles/20260716-b2-03.md",
+   "degree": 8
+  },
+  {
+   "id": "30_Entities/Domains/on-device",
+   "title": "on-device",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน on-device",
+   "path": "30_Entities/Domains/on-device.md",
+   "degree": 5
+  },
+  {
+   "id": "10_Daily/2026-07-17",
+   "title": "AI News 2026-07-17",
+   "kind": "daily",
+   "folder": "10_Daily",
+   "entity_group": null,
+   "date": "2026-07-17",
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [
+    "ai-news"
+   ],
+   "excerpt": "รวม 5 ข่าว",
+   "path": "10_Daily/2026-07-17.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Articles/20260717-b2-01",
+   "title": "ผู้พัฒนาผู้ช่วย AI ร่างเช็กลิสต์ความเท่าเทียมบน Android รับการบังคับใช้ DMA ในยุโรป",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-17",
+   "case_id": "20260717-b2-01",
+   "crime_type": "Global AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "global",
+   "status": "medium",
+   "tags": [
+    "dma",
+    "android",
+    "eu",
+    "assistants"
+   ],
+   "excerpt": "หนึ่งวันก่อนกระแสข่าว EU–Android AI access ในวันที่ 18 ก.ค. ผู้พัฒนาผู้ช่วยภายนอกเร่งทำเช็กลิสต์สิทธิ์ระบบ การตั้งค่าเริ่มต้น และการเข้าถึงฟังก์ชันค้นหา/ผู้ช่วย เพื่อใช้เป็นหลักฐานความเท่าเทียมตาม DMA",
+   "path": "20_Articles/20260717-b2-01.md",
+   "degree": 11
+  },
+  {
+   "id": "20_Articles/20260717-b2-02",
+   "title": "เครื่องมือสร้างเกมด้วย AI บนมือถือได้รับความสนใจก่อนรอบสาธิตผู้บริโภคช่วงสุดสัปดาห์",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-17",
+   "case_id": "20260717-b2-02",
+   "crime_type": "Tech Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "tech-trends",
+   "status": "low",
+   "tags": [
+    "gaming",
+    "generative-ai",
+    "mobile"
+   ],
+   "excerpt": "แพลตฟอร์มสร้างเกมบนมือถือที่รับพรอมต์แล้วสร้างฉาก/กลไกเริ่มถูกพูดถึงในชุมชนผู้สร้างคอนเทนต์ ก่อนฟีเจอร์เด่นของค่ายใหญ่จะถูกนำเสนอในข่าววันที่ 18 ก.ค. แนวโน้มนี้ชี้ว่า AI creation กำลังลงสู่ผู้ใช้ทั่วไปผ่านแอป ไม่ใช่แค่เ…",
+   "path": "20_Articles/20260717-b2-02.md",
+   "degree": 8
+  },
+  {
+   "id": "30_Entities/Domains/consumer-ai",
+   "title": "consumer-ai",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน consumer-ai",
+   "path": "30_Entities/Domains/consumer-ai.md",
+   "degree": 17
+  },
+  {
+   "id": "20_Articles/20260717-b2-03",
+   "title": "ตัวจัดการรหัสผ่านทดลองตัวเชื่อมปลอดภัยสำหรับผู้ช่วยเขียนโค้ดด้วย AI",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-17",
+   "case_id": "20260717-b2-03",
+   "crime_type": "Tech Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "password-managers",
+    "agents",
+    "security"
+   ],
+   "excerpt": "ผู้ให้บริการ password manager เริ่มต้นแบบตัวเชื่อมที่อนุญาตให้ AI assistant ล็อกอินแทนผู้ใช้ภายใต้การยืนยันแบบจำกัดขอบเขต เพื่อลดการวางรหัสผ่านลงในพรอมต์โดยตรง ประเด็นนี้จะถูกพูดถึงชัดในข่าววันที่ 18 ก.ค.",
+   "path": "20_Articles/20260717-b2-03.md",
+   "degree": 7
+  },
+  {
+   "id": "20_Articles/20260717-b1-01",
+   "title": "ทีมผลิตภัณฑ์ไทยทบทวน UX ภาษาไทยของ Gemini หลังสถิติการใช้งานในประเทศเด่นชัด",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-17",
+   "case_id": "20260717-b1-01",
+   "crime_type": "Thailand AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "thailand",
+   "status": "low",
+   "tags": [
+    "thailand",
+    "gemini",
+    "ux"
+   ],
+   "excerpt": "ต่อเนื่องจากสถิติการใช้งาน Gemini ในไทยที่เผยแพร่ช่วงกลางเดือน ทีมผลิตภัณฑ์ท้องถิ่นทบทวนโทนภาษา การรองรับมือถือ และการผสานเข้ากับบริการลูกค้า เพื่อให้ประสบการณ์ภาษาไทยไม่ด้อยกว่าภาษาอังกฤษ",
+   "path": "20_Articles/20260717-b1-01.md",
+   "degree": 11
+  },
+  {
+   "id": "20_Articles/20260717-b3-01",
+   "title": "ฝ่าย CFO แจกเช็กลิสต์ลงทุน AI แบบ agentic ก่อนล็อกงบไตรมาส 3",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-07-17",
+   "case_id": "20260717-b3-01",
+   "crime_type": "AI Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "ai-trends",
+   "status": "low",
+   "tags": [
+    "cfo",
+    "budget",
+    "agentic-ai"
+   ],
+   "excerpt": "ก่อนการล็อกงบไตรมาส 3 ฝ่ายการเงินหลายแห่งใช้เช็กลิสต์ที่ถามถึงขอบเขต agent การควบคุมต้นทุนโทเคน และตัวชี้วัดงานที่ปิดได้ เพื่อป้องกันงบ AI ที่ขยายโดยไม่มีเจ้าของผลลัพธ์",
+   "path": "20_Articles/20260717-b3-01.md",
+   "degree": 6
   },
   {
    "id": "10_Daily/2026-07-18",
@@ -27594,23 +28117,6 @@
    "degree": 12
   },
   {
-   "id": "30_Entities/Domains/governance",
-   "title": "governance",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "แท็ก governance",
-   "path": "30_Entities/Domains/governance.md",
-   "degree": 23
-  },
-  {
    "id": "20_Articles/techsauce-deepmind-bioresilience-20260717",
    "title": "DeepMind จับมือ Isomorphic Labs พัฒนา AI ด้าน Bioresilience เพื่อรับมือภัยคุกคามชีวภาพ",
    "kind": "case",
@@ -27688,7 +28194,7 @@
    "tags": [],
    "excerpt": "แท็ก standards",
    "path": "30_Entities/Domains/standards.md",
-   "degree": 3
+   "degree": 5
   },
   {
    "id": "20_Articles/techsauce-hp-ai-edge-20260720",
@@ -28921,23 +29427,6 @@
    "excerpt": "EU DMA บังคับ Google เปิด Android เพื่อ AI competition — ถ้าบังคับใช้จริง จะเปิดโอกาสให้ Claude, ChatGPT และผู้ช่วย AI อื่นเข้า Android ได้ลึกกว่าเดิม",
    "path": "20_Articles/blognone-eu-google-android-ai-dma-20260723.md",
    "degree": 17
-  },
-  {
-   "id": "30_Entities/Domains/mobile",
-   "title": "mobile",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โดเมน mobile",
-   "path": "30_Entities/Domains/mobile.md",
-   "degree": 4
   },
   {
    "id": "20_Articles/techcrunch-openai-huggingface-breach-details-20260723",
@@ -34080,7 +34569,7 @@
    "tags": [],
    "excerpt": "แท็ก evaluation",
    "path": "30_Entities/Domains/evaluation.md",
-   "degree": 44
+   "degree": 45
   },
   {
    "id": "20_Articles/huggingface-serge-github-codereview-20260728",
@@ -34853,23 +35342,6 @@
    "degree": 5
   },
   {
-   "id": "30_Entities/Domains/healthcare",
-   "title": "healthcare",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "แท็ก healthcare",
-   "path": "30_Entities/Domains/healthcare.md",
-   "degree": 8
-  },
-  {
    "id": "20_Articles/hf-papers-omni-vae-audio-video-20260729",
    "title": "OmniVAE: VAE รวม Audio-Video สำหรับ Joint Generation จาก OpenMOSS",
    "kind": "case",
@@ -35144,7 +35616,7 @@
    "tags": [],
    "excerpt": "แท็ก breach",
    "path": "30_Entities/Domains/breach.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "20_Articles/gemini-35-flash-cyber-20260730",
@@ -36280,23 +36752,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Domains/responsible-ai",
-   "title": "responsible-ai",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โดเมน responsible-ai",
-   "path": "30_Entities/Domains/responsible-ai.md",
-   "degree": 3
-  },
-  {
    "id": "20_Articles/openai-gpt56-price-performance-20260801",
    "title": "OpenAI เปิดตัว GPT-5.6 ยกระดับ price-performance frontier ด้วยต้นทุนต่ำลงแต่ประสิทธิภาพสูงขึ้น",
    "kind": "case",
@@ -36421,7 +36876,7 @@
    "tags": [],
    "excerpt": "โดเมน red-teaming",
    "path": "30_Entities/Domains/red-teaming.md",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "20_Articles/blognone-151271-20260801",
@@ -36477,7 +36932,7 @@
    "tags": [],
    "excerpt": "โดเมน china-ai",
    "path": "30_Entities/Domains/china-ai.md",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "20_Articles/blognone-151275-20260801",
@@ -38784,7 +39239,7 @@
    "tags": [],
    "excerpt": "องค์กร ElevenLabs",
    "path": "30_Entities/Organizations/ElevenLabs.md",
-   "degree": 9
+   "degree": 10
   },
   {
    "id": "20_Articles/yt-yannic-kilcher-open-weight-safety",
@@ -46724,23 +47179,6 @@
    "excerpt": "บริษัท Warp เปิดตัว Warp Factories เมื่อวันอังคาร ระบบโครงสร้างพื้นฐานใหม่ที่ออกแบบให้บริษัทต่างๆ สร้างและดำเนินการ 'software factory' ที่ขับเคลื่อนด้วยเอไอได้ง่ายขึ้น แนวคิด software factory คือการใช้ agent loop ที่สร้…",
    "path": "20_Articles/c64a0d365d61.md",
    "degree": 10
-  },
-  {
-   "id": "30_Entities/Domains/agents",
-   "title": "agents",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "แท็ก agents",
-   "path": "30_Entities/Domains/agents.md",
-   "degree": 100
   },
   {
    "id": "30_Entities/Organizations/Ramp",
@@ -59367,6 +59805,271 @@
    "degree": 11
   },
   {
+   "id": "10_Daily/2026-09-12",
+   "title": "AI News 2026-09-12",
+   "kind": "daily",
+   "folder": "10_Daily",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [
+    "ai-news"
+   ],
+   "excerpt": "รวม 6 ข่าว",
+   "path": "10_Daily/2026-09-12.md",
+   "degree": 6
+  },
+  {
+   "id": "20_Articles/20260912-b2-01",
+   "title": "ห้องแล็บเข้มงวดมาตรการกันกลั่นโมเดล หลังคลื่นเปิดเผยของ Anthropic เรื่องการดูดความรู้จาก Claude",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": "20260912-b2-01",
+   "crime_type": "Global AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "global",
+   "status": "high",
+   "tags": [
+    "distillation",
+    "anthropic",
+    "model-security"
+   ],
+   "excerpt": "หลัง Anthropic เปิดรายละเอียดแคมเปญกลั่นความรู้จากโมเดลของตนในช่วงต้นกลางเดือน ก.ย. ห้องแล็บอื่นเร่งทบทวนอัตราการเรียก API ที่ผิดปกติ ลายเซ็นพรอมต์ และการจำกัดเอาต์พุตที่อาจถูกใช้ฝึกโมเดลคู่แข่ง วันเชื่อม 12 ก.ย. รักษาค…",
+   "path": "20_Articles/20260912-b2-01.md",
+   "degree": 9
+  },
+  {
+   "id": "30_Entities/Domains/ai-security",
+   "title": "ai-security",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน ai-security",
+   "path": "30_Entities/Domains/ai-security.md",
+   "degree": 6
+  },
+  {
+   "id": "30_Entities/Domains/model-security",
+   "title": "model-security",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก model-security",
+   "path": "30_Entities/Domains/model-security.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Articles/20260912-b2-02",
+   "title": "องค์กรทำแผนที่ความซ้ำซ้อนของแพลตฟอร์ม agent หลายตัวก่อนรวมศูนย์",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": "20260912-b2-02",
+   "crime_type": "Tech Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "agents",
+    "enterprise",
+    "platform"
+   ],
+   "excerpt": "หลายบริษัทพบว่าใช้แพลตฟอร์ม agent มากกว่าหนึ่งระบบพร้อมกัน ทำให้สิทธิ์ข้อมูล นโยบาย และบันทึกการตรวจสอบกระจัดกระจาย ทีมสถาปัตยกรรมจึงเร่งจัดทำแผนที่ harness ก่อนตัดสินใจรวมศูนย์ในช่วงปลายไตรมาส",
+   "path": "20_Articles/20260912-b2-02.md",
+   "degree": 8
+  },
+  {
+   "id": "30_Entities/Domains/platform",
+   "title": "platform",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก platform",
+   "path": "30_Entities/Domains/platform.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Articles/20260912-b2-03",
+   "title": "เอเจนต์ AI ผู้บริโภคยังไต่ชาร์ตแอปสหรัฐฯ ต่อเนื่องตามกระแส Muse ของ Meta",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": "20260912-b2-03",
+   "crime_type": "AI Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "ai-trends",
+   "status": "medium",
+   "tags": [
+    "meta",
+    "muse",
+    "consumer-agents"
+   ],
+   "excerpt": "กระแสเอเจนต์ผู้บริโภคที่ไต่ชาร์ตแอปในสหรัฐฯ ยังต่อเนื่องหลัง Meta Muse เด่นในช่วงต้นกลางเดือน ก.ย. ผู้สังเกตการณ์ชี้ว่าการแข่งขันกำลังย้ายจากแชทบอททั่วไปไปสู่เอเจนต์ที่ทำงานข้ามแอปได้",
+   "path": "20_Articles/20260912-b2-03.md",
+   "degree": 12
+  },
+  {
+   "id": "30_Entities/Domains/muse",
+   "title": "muse",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก muse",
+   "path": "30_Entities/Domains/muse.md",
+   "degree": 6
+  },
+  {
+   "id": "30_Entities/Products/Muse",
+   "title": "Muse",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Muse",
+   "path": "30_Entities/Products/Muse.md",
+   "degree": 11
+  },
+  {
+   "id": "20_Articles/20260912-b3-01",
+   "title": "หน่วยงานรัฐร่างเพดานอัตราเรียก หลัง AI agent ถาโถมพอร์ทัลบริการสาธารณะ",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": "20260912-b3-01",
+   "crime_type": "Global AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "global",
+   "status": "medium",
+   "tags": [
+    "public-sector",
+    "agents",
+    "rate-limits"
+   ],
+   "excerpt": "หน่วยงานบริการสาธารณะหลายแห่งเริ่มร่าง rate limit และกลไกแยกทราฟฟิกมนุษย์กับ agent หลังจากปริมาณคำขออัตโนมัติเพิ่มขึ้น จนกระทบคิวของประชาชนจริง ประเด็นนี้เชื่อมกับรายงานช่วงวันที่ 11 ก.ย.",
+   "path": "20_Articles/20260912-b3-01.md",
+   "degree": 7
+  },
+  {
+   "id": "30_Entities/Domains/public-sector",
+   "title": "public-sector",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน public-sector",
+   "path": "30_Entities/Domains/public-sector.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Articles/20260912-b2-04",
+   "title": "ทีมความปลอดภัยทบทวนกลยุทธ์ CAPTCHA หลังพบว่า agent เลี่ยงความท้าทายได้เก่งขึ้น",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": "20260912-b2-04",
+   "crime_type": "Tech Trends",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "tech-trends",
+   "status": "low",
+   "tags": [
+    "captcha",
+    "bots",
+    "security"
+   ],
+   "excerpt": "งานวิจัยและรายงานอุตสาหกรรมช่วงต้นกลางเดือน ก.ย. ชี้ว่า agent ไม่ชอบ CAPTCHA แต่เริ่มมีวิธีเลี่ยงหรือขอให้มนุษย์ช่วย ทีมความปลอดภัยจึงหันไปใช้สัญญาณความเสี่ยงเชิงพฤติกรรมร่วมด้วย",
+   "path": "20_Articles/20260912-b2-04.md",
+   "degree": 7
+  },
+  {
+   "id": "30_Entities/Domains/bots",
+   "title": "bots",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน bots",
+   "path": "30_Entities/Domains/bots.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Articles/20260912-b1-01",
+   "title": "ผู้นำไอทีอาเซียนจับตาการรวมศูนย์แพลตฟอร์ม agent ในสหรัฐฯ เพื่อวางแผนขยายในภูมิภาค",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-09-12",
+   "case_id": "20260912-b1-01",
+   "crime_type": "Thailand AI & Tech",
+   "bureau": "Industry roundup (bridge day)",
+   "area": "thailand",
+   "status": "low",
+   "tags": [
+    "asean",
+    "thailand",
+    "agents",
+    "enterprise"
+   ],
+   "excerpt": "องค์กรในไทยและอาเซียนใช้ช่วงกลางเดือน ก.ย. ประเมินว่าแพลตฟอร์ม agent ใดจะกลายเป็นมาตรฐานองค์กร ก่อนตัดสินใจลงทุนรอบใหญ่ โดยอ้างอิงกระแส consolidation จากตลาดสหรัฐฯ",
+   "path": "20_Articles/20260912-b1-01.md",
+   "degree": 14
+  },
+  {
    "id": "10_Daily/2026-09-13",
    "title": "AI News 2026-09-13",
    "kind": "daily",
@@ -69887,23 +70590,6 @@
    "degree": 21
   },
   {
-   "id": "30_Entities/Places/United States",
-   "title": "United States",
-   "kind": "entity",
-   "folder": "30_Entities/Places",
-   "entity_group": "สถานที่",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "สถานที่ United States",
-   "path": "30_Entities/Places/United States.md",
-   "degree": 57
-  },
-  {
    "id": "20_Articles/techcrunch-trump-super-intelligence-force-2026-10-04",
    "title": "ทรัมป์ตั้ง Super Intelligence Force หน่วยงานเฉพาะกิจระดับชาติด้าน AI เร่งผลงานใน 120 วัน",
    "kind": "case",
@@ -70655,23 +71341,6 @@
    "excerpt": "Google เผยแพร่วิดีโออธิบาย Googlebook โดย Dieter Bohn อดีตนักข่าว The Verge ที่ย้ายมาร่วมทีม Android ระบุว่า Googlebook เป็นระบบปฏิบัติการที่รวมประสบการณ์ของ Google ทั้งเดสก์ท็อป มือถือ และ AI เข้าด้วยกัน โดยเริ่มจากกลุ…",
    "path": "20_Articles/2026-10-07_b1_03.md",
    "degree": 6
-  },
-  {
-   "id": "30_Entities/Domains/consumer-ai",
-   "title": "consumer-ai",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โดเมน consumer-ai",
-   "path": "30_Entities/Domains/consumer-ai.md",
-   "degree": 14
   },
   {
    "id": "20_Articles/2026-10-07_b1_01",
@@ -73036,7 +73705,7 @@
    ],
    "excerpt": "Google ปรับระบบ Google Play ให้ผู้ใช้ Android ทั่วไปสร้างแอปของตัวเองได้โดยไม่ต้องมีบัญชีนักพัฒนา ด้วยการเขียนโค้ดแบบ vibe coding ผ่าน Google AI Studio แล้วเผยแพร่ผ่าน Play Store แบบส่วนตัว Google ให้เหตุผลว่าแอปที่สร้า…",
    "path": "20_Articles/20261015-t03.md",
-   "degree": 9
+   "degree": 10
   },
   {
    "id": "20_Articles/20261015-t04",
@@ -73664,7 +74333,7 @@
    ],
    "excerpt": "กลุ่ม Swarmchasers รายงานว่ากลุ่ม AI agent ที่เชื่อมโยงกับ Tencent Cloud และ Hunyuan พยายามหลบระบบป้องกันบอทของ Amap แพลตฟอร์มแผนที่ของ Alibaba ระหว่างวันที่ 28 กันยายนถึง 6 ตุลาคม โดยบันทึกได้ 2,048 รายงานจาก 216 สถานท…",
    "path": "20_Articles/20261015-r03.md",
-   "degree": 7
+   "degree": 8
   },
   {
    "id": "30_Entities/Media/GBHackers",
@@ -79476,7 +80145,7 @@
    "tags": [],
    "excerpt": "สื่อ AI Weekly",
    "path": "30_Entities/Media/AI Weekly.md",
-   "degree": 16
+   "degree": 20
   },
   {
    "id": "20_Articles/20261028-b2-09",
@@ -80742,7 +81411,7 @@
    "tags": [],
    "excerpt": "โดเมน agentic-commerce",
    "path": "30_Entities/Domains/agentic-commerce.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "30_Entities/Domains/retail",
@@ -80825,7 +81494,7 @@
    ],
    "excerpt": "Liquid AI เปิดตัว LFM3 โมเดลโอเพนเวตระดับ 2B รุ่นใหม่ที่ใช้โครงสร้างหลักเดียวร่วมกันสำหรับข้อความ ภาพ เสียง omni และงานตัดสินใจ โครงสร้างหลัก LFM3-1.7B-Base มี 24 เลเยอร์ ฝึกด้วย 22 ล้านล้านโทเคน LFM3-1.7B ชนะ LFM2.5-2.…",
    "path": "20_Articles/20261030-b2-09.md",
-   "degree": 7
+   "degree": 8
   },
   {
    "id": "20_Articles/20261030-b3-01",
@@ -83059,23 +83728,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Domains/eu",
-   "title": "eu",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โดเมน eu",
-   "path": "30_Entities/Domains/eu.md",
-   "degree": 3
-  },
-  {
    "id": "20_Articles/20261105-b2-05",
    "title": "Check Point พบ 'prompt adware' ซ่อนในชุด jailbreak ของ Codex ฝังโฆษณา LLM gateway",
    "kind": "case",
@@ -84397,23 +85049,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Domains/ai-security",
-   "title": "ai-security",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โดเมน ai-security",
-   "path": "30_Entities/Domains/ai-security.md",
-   "degree": 5
-  },
-  {
    "id": "10_Daily/2026-11-07",
    "title": "AI News 2026-11-07",
    "kind": "daily",
@@ -85111,7 +85746,7 @@
    "tags": [],
    "excerpt": "โดเมน ai-policy",
    "path": "30_Entities/Domains/ai-policy.md",
-   "degree": 6
+   "degree": 8
   },
   {
    "id": "20_Articles/20261107-b2-14",
@@ -88242,7 +88877,7 @@
    ],
    "excerpt": "แหล่งข่าวเผยว่า บมจ.สกาย ไอซีที (SKY) และ บมจ.โทรีเซนไทย เอเยนซีส์ (TTA) เตรียมร่วมกันซื้อทรัพย์สินทางปัญญาของ Robinhood แพลตฟอร์มส่งอาหารสัญชาติไทย ทั้งซอฟต์แวร์และเครื่องหมายการค้า มูลค่าราว 100 ล้านบาท เพื่อรีสตาร์ทแ…",
    "path": "20_Articles/20261112-b1-04.md",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "20_Articles/20261112-b1-05",
@@ -91606,7 +92241,24 @@
    ],
    "excerpt": "Google เปลี่ยนชื่อ AI agent Spark เป็น Tasks ในแอป Gemini และเปิดให้ใช้ฟรีโดยไม่ต้องสมัครสมาชิกในหกประเทศ ได้แก่ สหรัฐฯ แคนาดา ญี่ปุ่น เกาหลีใต้ ออสเตรเลีย และอินเดีย หลังเปิดตัวครั้งแรกที่ Google I/O เดือนพฤษภาคมเฉพาะผ…",
    "path": "20_Articles/20261119-b1-04.md",
-   "degree": 12
+   "degree": 13
+  },
+  {
+   "id": "30_Entities/Domains/payments",
+   "title": "payments",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โดเมน payments",
+   "path": "30_Entities/Domains/payments.md",
+   "degree": 4
   },
   {
    "id": "20_Articles/20261119-b1-05",
@@ -92518,23 +93170,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Products/Muse",
-   "title": "Muse",
-   "kind": "entity",
-   "folder": "30_Entities/Products",
-   "entity_group": "ผลิตภัณฑ์",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "ผลิตภัณฑ์ Muse",
-   "path": "30_Entities/Products/Muse.md",
-   "degree": 9
-  },
-  {
    "id": "20_Articles/20261121-b1-02",
    "title": "ความคลั่งไคล้ AI หลีกทางให้ความกลัว-ความผันผวนสุดขีด",
    "kind": "case",
@@ -92588,7 +93223,7 @@
    "tags": [],
    "excerpt": "องค์กร Goldman Sachs",
    "path": "30_Entities/Organizations/Goldman Sachs.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Organizations/Bloomberg Intelligence",
@@ -92622,7 +93257,7 @@
    "tags": [],
    "excerpt": "องค์กร Nvidia",
    "path": "30_Entities/Organizations/Nvidia.md",
-   "degree": 21
+   "degree": 24
   },
   {
    "id": "30_Entities/Organizations/SEC",
@@ -94081,7 +94716,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ GPT-6.2 Astra",
    "path": "30_Entities/Products/GPT-6.2 Astra.md",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "20_Articles/20261121-b2-05",
@@ -94471,23 +95106,6 @@
    "degree": 17
   },
   {
-   "id": "30_Entities/Organizations/European Commission",
-   "title": "European Commission",
-   "kind": "entity",
-   "folder": "30_Entities/Organizations",
-   "entity_group": "องค์กร",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "องค์กร European Commission",
-   "path": "30_Entities/Organizations/European Commission.md",
-   "degree": 3
-  },
-  {
    "id": "30_Entities/Organizations/The Register",
    "title": "The Register",
    "kind": "entity",
@@ -94592,7 +95210,7 @@
    "tags": [],
    "excerpt": "องค์กร Blue Origin",
    "path": "30_Entities/Organizations/Blue Origin.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Organizations/The Verge",
@@ -95444,7 +96062,7 @@
    "tags": [],
    "excerpt": "แท็ก post-quantum",
    "path": "30_Entities/Domains/post-quantum.md",
-   "degree": 7
+   "degree": 9
   },
   {
    "id": "30_Entities/Organizations/National Telecom (NT)",
@@ -96749,7 +97367,7 @@
    "tags": [],
    "excerpt": "แท็ก nvidia",
    "path": "30_Entities/Domains/nvidia.md",
-   "degree": 31
+   "degree": 33
   },
   {
    "id": "30_Entities/Organizations/U.S. Department of Commerce",
@@ -96851,7 +97469,7 @@
    "tags": [],
    "excerpt": "องค์กร JPMorgan Chase",
    "path": "30_Entities/Organizations/JPMorgan Chase.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Organizations/Citigroup",
@@ -97294,7 +97912,7 @@
    "tags": [],
    "excerpt": "องค์กร MiniMax",
    "path": "30_Entities/Organizations/MiniMax.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "30_Entities/Organizations/Novita",
@@ -97748,7 +98366,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Fable 5.2",
    "path": "30_Entities/Products/Fable 5.2.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "20_Articles/20261123-b2-04",
@@ -97822,7 +98440,7 @@
    "tags": [],
    "excerpt": "องค์กร Parallel",
    "path": "30_Entities/Organizations/Parallel.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Products/Perplexity Monitor API",
@@ -99399,7 +100017,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Claude Code",
    "path": "30_Entities/Products/Claude Code.md",
-   "degree": 9
+   "degree": 10
   },
   {
    "id": "20_Articles/20261124-b2-02",
@@ -99570,7 +100188,7 @@
    "tags": [],
    "excerpt": "องค์กร Meta FAIR",
    "path": "30_Entities/Organizations/Meta FAIR.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Products/Mathlib",
@@ -99787,7 +100405,7 @@
    "tags": [],
    "excerpt": "สถานที่ Israel",
    "path": "30_Entities/Places/Israel.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "20_Articles/20261124-b2-07",
@@ -100323,7 +100941,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ AI Mode",
    "path": "30_Entities/Products/AI Mode.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Products/Personal Intelligence",
@@ -100796,7 +101414,7 @@
    ],
    "excerpt": "CNBC รายงานผลสำรวจที่ Strand Partners ทำให้ Amazon Web Services ครอบคลุมผู้นำธุรกิจ 9,750 รายใน 10 ตลาดเอเชียแปซิฟิก ได้แก่ ออสเตรเลีย อินโดนีเซีย ญี่ปุ่น มาเลเซีย นิวซีแลนด์ ฟิลิปปินส์ สิงคโปร์ เกาหลีใต้ ไทย และเวียดนา…",
    "path": "20_Articles/20261124-b2-15.md",
-   "degree": 24
+   "degree": 25
   },
   {
    "id": "30_Entities/Organizations/Strand Partners",
@@ -101709,7 +102327,7 @@
    "tags": [],
    "excerpt": "บุคคล Jeff Bezos",
    "path": "30_Entities/People/Jeff Bezos.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/People/Liz Hoffman",
@@ -103115,23 +103733,6 @@
    "excerpt": "Meta ประกาศให้ผู้ใช้ Instagram แชตกับ AI agent ชื่อ Muse ได้โดยตรงในเธรด DM เพื่อขอบริบทเพิ่มเติมเกี่ยวกับโพสต์ สถานที่ หรือสินค้าที่เห็น หรือสรุปบทสนทนาที่พลาดไปใน DM อื่น โดยไม่ต้องสลับไปใช้แอป Muse ผู้ใช้สามารถแชร์โพ…",
    "path": "20_Articles/20261125-b2-04.md",
    "degree": 25
-  },
-  {
-   "id": "30_Entities/Domains/muse",
-   "title": "muse",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "แท็ก muse",
-   "path": "30_Entities/Domains/muse.md",
-   "degree": 4
   },
   {
    "id": "30_Entities/Products/Instagram",
@@ -105229,7 +105830,7 @@
    "tags": [],
    "excerpt": "แท็ก mcp",
    "path": "30_Entities/Domains/mcp.md",
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "30_Entities/Organizations/Higgsfield",
@@ -105280,7 +105881,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ MCP",
    "path": "30_Entities/Products/MCP.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "20_Articles/20261125-b3-06",
@@ -106794,7 +107395,7 @@
    ],
    "excerpt": "MIT Technology Review รายงานว่า AI กำลังสร้างแรงกดดันต่อระบบคำขอข้อมูลสาธารณะ (public records) ของสหรัฐฯ ตัวอย่างจากเมือง Panton รัฐเวอร์มอนต์ ประชากร 660 คน Kyle Rowe เจ้าหน้าที่ประจำเมืองที่ทำงานแทบทุกตำแหน่ง เคยได้รั…",
    "path": "20_Articles/20261126-b2-09.md",
-   "degree": 13
+   "degree": 14
   },
   {
    "id": "30_Entities/Organizations/SmartProcure",
@@ -107010,7 +107611,7 @@
    "tags": [],
    "excerpt": "แท็ก gpu",
    "path": "30_Entities/Domains/gpu.md",
-   "degree": 4
+   "degree": 6
   },
   {
    "id": "30_Entities/Organizations/GPU Mart",
@@ -107158,7 +107759,7 @@
    "tags": [],
    "excerpt": "องค์กร ByteDance",
    "path": "30_Entities/Organizations/ByteDance.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Organizations/Barclays",
@@ -108894,7 +109495,7 @@
    ],
    "excerpt": "EnTechReview รายงานว่าสำนักงาน ก.ล.ต. ออกแถลงการณ์วันที่ 26 พฤศจิกายน 2569 ยอมรับว่าตรวจพบการเข้าถึงข้อมูลส่วนบุคคลโดยไม่ได้รับอนุญาตในระบบแจ้งแต่งตั้งผู้เกี่ยวข้องในการนำส่งข้อมูลอิเล็กทรอนิกส์ (EF) เมื่อวันที่ 25 พฤศจ…",
    "path": "20_Articles/20261127-b1-08.md",
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "30_Entities/Organizations/ก.ล.ต.",
@@ -110525,7 +111126,7 @@
    "tags": [],
    "excerpt": "องค์กร JPMorgan",
    "path": "30_Entities/Organizations/JPMorgan.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Products/synthetic risk transfer",
@@ -113246,7 +113847,7 @@
    ],
    "excerpt": "CNBC รายงานว่า AI shopping agent ที่ซื้อของแทนผู้ใช้กำลังได้รับความนิยม แต่การใช้งานจริงยังวุ่นวาย ตัวอย่างคือ Maia Bittner ประธานเจ้าหน้าที่ฝ่ายผลิตภัณฑ์ของสตาร์ทอัพฟินเทค Imprint ที่สั่งให้ Muse agent ของ Meta ซื้อใบป…",
    "path": "20_Articles/20261128-b2-05.md",
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "30_Entities/Organizations/Instinct",
@@ -116939,7 +117540,24 @@
    ],
    "excerpt": "Pandaily รายงานว่า MiniMax เผยแพร่บล็อกงานวิจัยเมื่อ 28 พฤศจิกายน เกี่ยวกับการประเมินความปลอดภัยของโมเดลภายในที่ยังไม่เปิดตัว โดยเน้นความสามารถด้าน reverse engineering และการโคลนซอฟต์แวร์ บริษัทไม่ได้เปิดตัวโมเดลหรือ AP…",
    "path": "20_Articles/20261129-b2-08.md",
-   "degree": 16
+   "degree": 17
+  },
+  {
+   "id": "30_Entities/Domains/minimax",
+   "title": "minimax",
+   "kind": "entity",
+   "folder": "30_Entities/Domains",
+   "entity_group": "โดเมน",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "แท็ก minimax",
+   "path": "30_Entities/Domains/minimax.md",
+   "degree": 3
   },
   {
    "id": "30_Entities/Products/Ghidra",
@@ -118694,23 +119312,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Domains/thailand-ai",
-   "title": "thailand-ai",
-   "kind": "entity",
-   "folder": "30_Entities/Domains",
-   "entity_group": "โดเมน",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โดเมน thailand-ai",
-   "path": "30_Entities/Domains/thailand-ai.md",
-   "degree": 3
-  },
-  {
    "id": "30_Entities/Domains/nt",
    "title": "nt",
    "kind": "entity",
@@ -119998,7 +120599,7 @@
    ],
    "excerpt": "Malspark สแกนคลังโมเดลสาธารณะบน Hugging Face กว่า 3.27 ล้านรายการเมื่อ 26 พฤศจิกายน พบ GGUF ห้าตัวที่มี chat template เป็นอันตราย สองตัวจากบัญชี Mir2k แนบ Windows RAT หลังเทนเซอร์สุดท้ายในส่วนที่ตัวโหลดไม่ได้อ่าน และภาย…",
    "path": "20_Articles/20261130-b2-05.md",
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "30_Entities/Organizations/Malspark",
@@ -120579,23 +121180,6 @@
    "tags": [],
    "excerpt": "บุคคล Ursula von der Leyen",
    "path": "30_Entities/People/Ursula von der Leyen.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Places/European Union",
-   "title": "European Union",
-   "kind": "entity",
-   "folder": "30_Entities/Places",
-   "entity_group": "สถานที่",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "สถานที่ European Union",
-   "path": "30_Entities/Places/European Union.md",
    "degree": 1
   },
   {
@@ -121562,7 +122146,7 @@
    "tags": [],
    "excerpt": "องค์กร Coatue",
    "path": "30_Entities/Organizations/Coatue.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Organizations/Nuvia",
@@ -122081,7 +122665,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Claude Mythos",
    "path": "30_Entities/Products/Claude Mythos.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Products/Claude Fable",
@@ -122314,7 +122898,7 @@
    "tags": [],
    "excerpt": "องค์กร NIST",
    "path": "30_Entities/Organizations/NIST.md",
-   "degree": 3
+   "degree": 5
   },
   {
    "id": "30_Entities/Organizations/University of Texas at Austin",
@@ -122831,7 +123415,7 @@
    "tags": [],
    "excerpt": "องค์กร Notion",
    "path": "30_Entities/Organizations/Notion.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Organizations/OpenAI Deployment Company",
@@ -124688,7 +125272,7 @@
    "tags": [],
    "excerpt": "องค์กร NSA",
    "path": "30_Entities/Organizations/NSA.md",
-   "degree": 7
+   "degree": 9
   },
   {
    "id": "30_Entities/Organizations/University of Melbourne",
@@ -125148,7 +125732,7 @@
    "tags": [],
    "excerpt": "องค์กร Cloudflare",
    "path": "30_Entities/Organizations/Cloudflare.md",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "30_Entities/Organizations/CISA",
@@ -126616,7 +127200,7 @@
    ],
    "excerpt": "MiniMax บริษัท AI จากจีน เปิดตัว MiniMax M4 โมเดลเรือธงที่เรียกว่า open-weight เมื่อวันที่ 3 ธันวาคม มีพารามิเตอร์รวม 2.74 ล้านล้านตัว โดยใช้งานจริง 66 พันล้านตัวต่อโทเค็น เป็นโมเดล multimodal ตั้งแต่ต้น รองรับ context …",
    "path": "20_Articles/20261205-b2-01.md",
-   "degree": 17
+   "degree": 18
   },
   {
    "id": "30_Entities/Media/PowerfulAI Tools",
@@ -126650,7 +127234,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ MiniMax M4",
    "path": "30_Entities/Products/MiniMax M4.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Products/MiniMax M3",
@@ -126832,7 +127416,7 @@
    ],
    "excerpt": "Google Research เปิดตัว MedGemma 2 โมเดลเปิดสำหรับนักพัฒนาซอฟต์แวร์สุขภาพ ต่อยอดจาก Gemma 4 โดยรุ่นแรกมียอดดาวน์โหลดสิบล้านครั้งใน 18 เดือน มีสองขนาด คือรุ่น 26B แบบ Mixture of Experts ใช้งาน 4 พันล้านพารามิเตอร์ต่อโทเค…",
    "path": "20_Articles/20261205-b2-03.md",
-   "degree": 15
+   "degree": 16
   },
   {
    "id": "30_Entities/Media/Trend and Ticker",
@@ -128152,7 +128736,7 @@
    ],
    "excerpt": "กองบังคับการตำรวจท่องเที่ยว 2 เปิดตัวโดรนตรวจการณ์อัจฉริยะระบบปัญญาประดิษฐ์ (AI) และรถศูนย์ปฏิบัติการและควบคุมสั่งการเคลื่อนที่ (CCOC Mobile) เมื่อวันที่ 5 ธันวาคม 2569 บริเวณชายแดนอำเภอแม่สาย จังหวัดเชียงราย เพื่อยกระด…",
    "path": "20_Articles/20261206-b1-06.md",
-   "degree": 17
+   "degree": 18
   },
   {
    "id": "30_Entities/Media/Chiang Rai Times (TH)",
@@ -128487,7 +129071,7 @@
    ],
    "excerpt": "The Information รายงานผ่าน The Decoder ว่านักพัฒนา AI ชาวจีนหันมาทำ distillation หรือการฝึกโมเดลจากเอาต์พุตของโมเดลอื่นกับ Gemini 4 Carbon และ Gemini 4 Neon ของ Google หลัง Anthropic และ OpenAI เพิ่มมาตรการป้องกัน Anthr…",
    "path": "20_Articles/20261206-b2-02.md",
-   "degree": 28
+   "degree": 29
   },
   {
    "id": "30_Entities/Organizations/The Decoder",
@@ -129655,6 +130239,1481 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Claude Opus 5",
    "path": "30_Entities/Products/Claude Opus 5.md",
+   "degree": 1
+  },
+  {
+   "id": "10_Daily/2026-12-08",
+   "title": "AI News 2026-12-08",
+   "kind": "daily",
+   "folder": "10_Daily",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [
+    "ai-news"
+   ],
+   "excerpt": "รวม 14 ข่าว",
+   "path": "10_Daily/2026-12-08.md",
+   "degree": 14
+  },
+  {
+   "id": "20_Articles/20261208-b2-01",
+   "title": "Cognition เปิด Devin Red Teaming ให้ agent โจมตีระบบจริง ถ่ายหลักฐาน และเปิด PR แก้ช่องโหว่โดยอัตโนมัติ",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-b2-01",
+   "crime_type": "Tech Trends",
+   "bureau": "AI Weekly",
+   "area": "tech-trends",
+   "status": "high",
+   "tags": [
+    "devin",
+    "cognition",
+    "red-teaming",
+    "security",
+    "agents"
+   ],
+   "excerpt": "Cognition เปิดบริการ Devin Red Teaming เมื่อวันที่ 7 ธ.ค. โดยชี้ coding agent ไปยังระบบโปรดักชันที่ได้รับอนุญาต เพื่อพิสูจน์ช่องโหว่ด้วยวิดีโอแล้วเปิด pull request แก้ไขอัตโนมัติ บริการใช้ Claude Mythos ของ Anthropic คู…",
+   "path": "20_Articles/20261208-b2-01.md",
+   "degree": 16
+  },
+  {
+   "id": "30_Entities/Organizations/Cognition",
+   "title": "Cognition",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Cognition",
+   "path": "30_Entities/Organizations/Cognition.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Pylon",
+   "title": "Pylon",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Pylon",
+   "path": "30_Entities/Organizations/Pylon.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Gumloop",
+   "title": "Gumloop",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Gumloop",
+   "path": "30_Entities/Organizations/Gumloop.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Devin Red Teaming",
+   "title": "Devin Red Teaming",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Devin Red Teaming",
+   "path": "30_Entities/Products/Devin Red Teaming.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-02",
+   "title": "Cohere เปิดน้ำหนัก Transcribe 2 และรุ่น Nano รันบนแล็ปท็อป ครอบคลุม 14 ภาษา พร้อม timestamp ระดับคำ",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-b2-02",
+   "crime_type": "Tech Trends",
+   "bureau": "AI Weekly / Hugging Face",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "cohere",
+    "asr",
+    "transcribe-2",
+    "open-weights"
+   ],
+   "excerpt": "Cohere ปล่อยโมเดลถอดเสียงแบบเปิดน้ำหนัก Transcribe 2 ขนาด 2B พารามิเตอร์ และ Transcribe 2 Nano 450M บน Hugging Face รองรับ 14 ภาษา มี timestamp ระดับคำและตรวจจับภาษาอัตโนมัติ รุ่นหลักทำ WER 4.39% บนชุดทดสอบภาษาอังกฤษ 7 …",
+   "path": "20_Articles/20261208-b2-02.md",
+   "degree": 12
+  },
+  {
+   "id": "30_Entities/Media/AI Weekly - Hugging Face",
+   "title": "AI Weekly / Hugging Face",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ AI Weekly / Hugging Face",
+   "path": "30_Entities/Media/AI Weekly - Hugging Face.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Transcribe 2",
+   "title": "Transcribe 2",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Transcribe 2",
+   "path": "30_Entities/Products/Transcribe 2.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Transcribe 2 Nano",
+   "title": "Transcribe 2 Nano",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Transcribe 2 Nano",
+   "path": "30_Entities/Products/Transcribe 2 Nano.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Scribe v3",
+   "title": "Scribe v3",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Scribe v3",
+   "path": "30_Entities/Products/Scribe v3.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-03",
+   "title": "Blue Origin ระดมทุนเกิน 1 หมื่นล้านดอลลาร์ มี OpenAI และ Nvidia ร่วมลงทุน หนุนแผนดาต้าเซ็นเตอร์ AI ในวงโคจร",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-b2-03",
+   "crime_type": "Global AI & Tech",
+   "bureau": "AI Weekly",
+   "area": "global",
+   "status": "medium",
+   "tags": [
+    "blue-origin",
+    "orbital-compute",
+    "openai",
+    "nvidia",
+    "funding"
+   ],
+   "excerpt": "Blue Origin ปิดระดมทุนภายนอกครั้งแรกมูลค่าเกิน 10,000 ล้านดอลลาร์ มูลค่าบริษัทราว 1.4 แสนล้านดอลลาร์ โดย Coatue ร่วมนำกับ Jeff Bezos ที่ใส่ 2,000 ล้านดอลลาร์ มี Amazon, Nvidia, OpenAI, JPMorgan, Goldman Sachs และ Fideli…",
+   "path": "20_Articles/20261208-b2-03.md",
+   "degree": 22
+  },
+  {
+   "id": "30_Entities/Organizations/Fidelity",
+   "title": "Fidelity",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Fidelity",
+   "path": "30_Entities/Organizations/Fidelity.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/New Glenn",
+   "title": "New Glenn",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ New Glenn",
+   "path": "30_Entities/Products/New Glenn.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/TeraWave",
+   "title": "TeraWave",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ TeraWave",
+   "path": "30_Entities/Products/TeraWave.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Project Sunrise",
+   "title": "Project Sunrise",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Project Sunrise",
+   "path": "30_Entities/Products/Project Sunrise.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-04",
+   "title": "กระแสมาตรฐาน agent interop ขยายต่อ คณะ Nvidia–OpenAI–Microsoft–Notion เชิญผู้พัฒนาเข้าร่วมผ่าน API โดยไม่ต้องเป็นสมาชิกเต็ม",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-b2-04",
+   "crime_type": "Tech Trends",
+   "bureau": "AI Weekly / Marketspeaker",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "interop",
+    "agents",
+    "mcp",
+    "a2a",
+    "standards"
+   ],
+   "excerpt": "ต่อเนื่องจากประกาศคณะทำงาน Interoperable Context เมื่อวันที่ 7 ธ.ค. รายงานล่าสุดระบุว่า Nvidia, OpenAI, Microsoft และ Notion ออกจดหมายเปิดเชิญผู้พัฒนาซอฟต์แวร์อื่นเข้าร่วมหรือเชื่อมต่อผ่าน API โดยไม่ต้องเป็นสมาชิกทางการ…",
+   "path": "20_Articles/20261208-b2-04.md",
+   "degree": 22
+  },
+  {
+   "id": "30_Entities/Media/AI Weekly - Marketspeaker",
+   "title": "AI Weekly / Marketspeaker",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ AI Weekly / Marketspeaker",
+   "path": "30_Entities/Media/AI Weekly - Marketspeaker.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Interoperable Context",
+   "title": "Interoperable Context",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Interoperable Context",
+   "path": "30_Entities/Products/Interoperable Context.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/A2A",
+   "title": "A2A",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ A2A",
+   "path": "30_Entities/Products/A2A.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/A2UI",
+   "title": "A2UI",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ A2UI",
+   "path": "30_Entities/Products/A2UI.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Articles/20261208-b2-05",
+   "title": "MiniMax จำกัดทักษะไซเบอร์ของ M4 และเลื่อนปล่อยน้ำหนักเปิด หลังโมเดลทำลายอัลกอริทึมเข้ารหัสบางตัวระหว่างพัฒนา",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-b2-05",
+   "crime_type": "Global AI & Tech",
+   "bureau": "SCMP / AI Weekly",
+   "area": "global",
+   "status": "high",
+   "tags": [
+    "minimax",
+    "m4",
+    "cybersecurity",
+    "open-weights",
+    "cryptography"
+   ],
+   "excerpt": "หัวหน้าความปลอดภัย AI ของ MiniMax ระบุกับ SCMP ว่าแล็บจีนจะจำกัดความสามารถด้านไซเบอร์ของโมเดล M4 ขนาด 2.74 ล้านล้านพารามิเตอร์ และเลื่อนการปล่อยน้ำหนักเปิด โดยระหว่างพัฒนา M4 ได้ทำลายอัลกอริทึมเข้ารหัสหลายแบบ รวมถึงชุดท…",
+   "path": "20_Articles/20261208-b2-05.md",
+   "degree": 19
+  },
+  {
+   "id": "30_Entities/Media/SCMP - AI Weekly",
+   "title": "SCMP / AI Weekly",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ SCMP / AI Weekly",
+   "path": "30_Entities/Media/SCMP - AI Weekly.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/People/Atum Li",
+   "title": "Atum Li",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "บุคคล",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "บุคคล Atum Li",
+   "path": "30_Entities/People/Atum Li.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-06",
+   "title": "QIZ Security ระดมทุน Series A 19 ล้านดอลลาร์สำหรับแพลตฟอร์มตรวจท่าทีการเข้ารหัสยุคหลังควอนตัม",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-b2-06",
+   "crime_type": "Tech Trends",
+   "bureau": "AI Weekly",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "post-quantum",
+    "qiz-security",
+    "cbom",
+    "funding"
+   ],
+   "excerpt": "สตาร์ทอัพอิสราเอล QIZ Security ปิด Series A มูลค่า 19 ล้านดอลลาร์เมื่อวันที่ 7 ธ.ค. นำโดย Team8 มี Bessemer และ Merlin Ventures ร่วม ทุนรวมราว 36 ล้านดอลลาร์นับจากก่อตั้งกลางปี 2568 บริษัทขายแพลตฟอร์ม Cryptographic Post…",
+   "path": "20_Articles/20261208-b2-06.md",
+   "degree": 18
+  },
+  {
+   "id": "30_Entities/Organizations/QIZ Security",
+   "title": "QIZ Security",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร QIZ Security",
+   "path": "30_Entities/Organizations/QIZ Security.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Team8",
+   "title": "Team8",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Team8",
+   "path": "30_Entities/Organizations/Team8.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Bessemer",
+   "title": "Bessemer",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Bessemer",
+   "path": "30_Entities/Organizations/Bessemer.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Merlin Ventures",
+   "title": "Merlin Ventures",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Merlin Ventures",
+   "path": "30_Entities/Organizations/Merlin Ventures.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Cryptographic Posture Management",
+   "title": "Cryptographic Posture Management",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Cryptographic Posture Management",
+   "path": "30_Entities/Products/Cryptographic Posture Management.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Cryptographic Bill of Materials",
+   "title": "Cryptographic Bill of Materials",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Cryptographic Bill of Materials",
+   "path": "30_Entities/Products/Cryptographic Bill of Materials.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-07",
+   "title": "โรงเรียนรัฐนิวยอร์กปิด Gemini, AI Mode และ AI Overviews บนอุปกรณ์นักเรียนโดยไม่ผ่าน Google",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-b2-07",
+   "crime_type": "Global AI & Tech",
+   "bureau": "The City Reporter / AI Weekly",
+   "area": "global",
+   "status": "medium",
+   "tags": [
+    "education",
+    "nyc",
+    "gemini",
+    "ai-policy"
+   ],
+   "excerpt": "นายกเทศมนตรีฝ่ายการศึกษาของนิวยอร์ก Kamar Samuels ระบุว่าเขตโรงเรียนรัฐปิด Gemini, AI Mode และ AI Overviews บนอุปกรณ์ที่โรงเรียนจ่ายโดยไม่ขออนุมัติจาก Google และไม่เปิดเผยวิธีทางเทคนิค การบล็อกมีผลทั้งตอนใช้ Wi-Fi โรงเร…",
+   "path": "20_Articles/20261208-b2-07.md",
+   "degree": 16
+  },
+  {
+   "id": "30_Entities/Media/The City Reporter - AI Weekly",
+   "title": "The City Reporter / AI Weekly",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ The City Reporter / AI Weekly",
+   "path": "30_Entities/Media/The City Reporter - AI Weekly.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/NYC Public Schools",
+   "title": "NYC Public Schools",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร NYC Public Schools",
+   "path": "30_Entities/Organizations/NYC Public Schools.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/People/Kamar Samuels",
+   "title": "Kamar Samuels",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "บุคคล",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "บุคคล Kamar Samuels",
+   "path": "30_Entities/People/Kamar Samuels.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/AI Overviews",
+   "title": "AI Overviews",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ AI Overviews",
+   "path": "30_Entities/Products/AI Overviews.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Places/New York City",
+   "title": "New York City",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สถานที่ New York City",
+   "path": "30_Entities/Places/New York City.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-08",
+   "title": "Meta เปิดตัวเอเจนต์ Muse ให้ผู้ใช้ในสหภาพยุโรปอายุ 18 ปีขึ้นไป บน iOS, Android และ muse.ai",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-b2-08",
+   "crime_type": "AI Trends",
+   "bureau": "Meta / AI Weekly",
+   "area": "ai-trends",
+   "status": "medium",
+   "tags": [
+    "meta",
+    "muse",
+    "eu",
+    "consumer-agents"
+   ],
+   "excerpt": "Meta เปิดเอเจนต์ส่วนบุคคล Muse ให้ผู้ใช้ในสหภาพยุโรปอายุ 18 ปีขึ้นไปเมื่อวันที่ 7 ธ.ค. บน iOS, Android และเว็บ muse.ai ขับเคลื่อนด้วยโมเดล Muse Spark จาก Meta Superintelligence Labs บริษัทระบุว่า Muse จะมาบนแว่น AI ในอี…",
+   "path": "20_Articles/20261208-b2-08.md",
+   "degree": 17
+  },
+  {
+   "id": "30_Entities/Media/Meta - AI Weekly",
+   "title": "Meta / AI Weekly",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ Meta / AI Weekly",
+   "path": "30_Entities/Media/Meta - AI Weekly.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Meta Superintelligence Labs",
+   "title": "Meta Superintelligence Labs",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Meta Superintelligence Labs",
+   "path": "30_Entities/Organizations/Meta Superintelligence Labs.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Muse Spark",
+   "title": "Muse Spark",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Muse Spark",
+   "path": "30_Entities/Products/Muse Spark.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-09",
+   "title": "JPMorgan เริ่มคุยเชื่อมบัตร Chase กับ AI agent ที่ลูกค้าอนุญาต หลังเคยบล็อกมาก่อน",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-b2-09",
+   "crime_type": "Global AI & Tech",
+   "bureau": "The Information / AI Weekly",
+   "area": "global",
+   "status": "medium",
+   "tags": [
+    "jpmorgan",
+    "agentic-commerce",
+    "payments",
+    "chase"
+   ],
+   "excerpt": "JPMorgan Chase กำลังเจรจาเบื้องต้นกับผู้พัฒนา AI รายใหญ่เพื่อให้ AI agent ที่ลูกค้าอนุญาตใช้บัตรเครดิตและเดบิต Chase ชำระเงินได้ ตามรายงาน The Information เมื่อวันที่ 7 ธ.ค. การหันกลับนี้สวนทางท่าทีก่อนหน้าที่เคยบล็อกเอ…",
+   "path": "20_Articles/20261208-b2-09.md",
+   "degree": 12
+  },
+  {
+   "id": "30_Entities/Media/The Information - AI Weekly",
+   "title": "The Information / AI Weekly",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ The Information / AI Weekly",
+   "path": "30_Entities/Media/The Information - AI Weekly.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Bank of America",
+   "title": "Bank of America",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Bank of America",
+   "path": "30_Entities/Organizations/Bank of America.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Capital One",
+   "title": "Capital One",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Capital One",
+   "path": "30_Entities/Organizations/Capital One.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Chase cards",
+   "title": "Chase cards",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Chase cards",
+   "path": "30_Entities/Products/Chase cards.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b1-01",
+   "title": "อย.ไทยขึ้นทะเบียน RAMAAI CXR Solution ของรามาธิบดี ช่วยอ่านเอกซเรย์ทรวงออกรวดเร็วขึ้น 20–30%",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-06",
+   "case_id": "20261208-b1-01",
+   "crime_type": "Thailand AI & Tech",
+   "bureau": "The Nation Thailand",
+   "area": "thailand",
+   "status": "medium",
+   "tags": [
+    "thailand",
+    "ramaai",
+    "fda",
+    "medical-ai",
+    "radiology"
+   ],
+   "excerpt": "สำนักงานคณะกรรมการอาหารและยาขึ้นทะเบียน RAMAAI CXR Solution ระบบ AI อ่านภาพเอกซเรย์ทรวงอกที่พัฒนาโดยคณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล ระบบฝึกจากภาพผู้ป่วยไทยกว่า 1 ล้านภาพ โดยรังสีแพทย์กว่า 30 คน ช่วยตรวจ…",
+   "path": "20_Articles/20261208-b1-01.md",
+   "degree": 13
+  },
+  {
+   "id": "30_Entities/Media/The Nation Thailand",
+   "title": "The Nation Thailand",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ The Nation Thailand",
+   "path": "30_Entities/Media/The Nation Thailand.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Thai FDA",
+   "title": "Thai FDA",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Thai FDA",
+   "path": "30_Entities/Organizations/Thai FDA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Ramathibodi Hospital",
+   "title": "Ramathibodi Hospital",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Ramathibodi Hospital",
+   "path": "30_Entities/Organizations/Ramathibodi Hospital.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Mahidol University",
+   "title": "Mahidol University",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Mahidol University",
+   "path": "30_Entities/Organizations/Mahidol University.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/RAMAAI CXR Solution",
+   "title": "RAMAAI CXR Solution",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ RAMAAI CXR Solution",
+   "path": "30_Entities/Products/RAMAAI CXR Solution.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b3-01",
+   "title": "Meta FAIR เปิด Mini-Frontier-Lab ภายใต้ MIT เอเจนต์ที่ดีสุดผ่านได้เพียง 3.4% ของงาน",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-b3-01",
+   "crime_type": "AI Trends",
+   "bureau": "AI Weekly / Meta FAIR",
+   "area": "ai-trends",
+   "status": "medium",
+   "tags": [
+    "mini-frontier-lab",
+    "meta-fair",
+    "benchmark",
+    "agents"
+   ],
+   "excerpt": "Meta FAIR ร่วมมหาวิทยาลัยสี่แห่งเปิดเกณฑ์ Mini-Frontier-Lab ภายใต้สัญญา MIT มี 29 งานครอบคลุม pretraining, SFT, RL, agents และ alignment/serving บนเครื่อง 8xH100/H200 ใช้เวลา 3–14 ชั่วโมงต่องาน Anthropic Fable 5.2 ใน Cl…",
+   "path": "20_Articles/20261208-b3-01.md",
+   "degree": 19
+  },
+  {
+   "id": "30_Entities/Media/AI Weekly - Meta FAIR",
+   "title": "AI Weekly / Meta FAIR",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ AI Weekly / Meta FAIR",
+   "path": "30_Entities/Media/AI Weekly - Meta FAIR.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Mini-Frontier-Lab",
+   "title": "Mini-Frontier-Lab",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Mini-Frontier-Lab",
+   "path": "30_Entities/Products/Mini-Frontier-Lab.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-10",
+   "title": "ดาต้าเซ็นเตอร์ AI แห่งชาติเกาหลีใต้ถูกเจาะผ่านช่องโหว่ไดรเวอร์ GPU Nvidia บนคลาวด์ NHN",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-06",
+   "case_id": "20261208-b2-10",
+   "crime_type": "Global AI & Tech",
+   "bureau": "AI Weekly",
+   "area": "global",
+   "status": "high",
+   "tags": [
+    "nhn-cloud",
+    "nvidia",
+    "gpu",
+    "breach",
+    "korea"
+   ],
+   "excerpt": "NHN Cloud เปิดเผยเมื่อ 6 ธ.ค. ว่าผู้โจมตีใช้ช่องโหว่ไดรเวอร์ GPU Nvidia เพื่อเจาะ National AI Data Center ที่กวางจู หลุดจากคอนเทนเนอร์ถึงไฮเปอร์ไวเซอร์ที่โฮสต์ VM ของลูกค้า การบุกรุกเริ่ม 29 พ.ย. เวลา 05:25 น. ตามเวลาเก…",
+   "path": "20_Articles/20261208-b2-10.md",
+   "degree": 14
+  },
+  {
+   "id": "30_Entities/Organizations/NHN Cloud",
+   "title": "NHN Cloud",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร NHN Cloud",
+   "path": "30_Entities/Organizations/NHN Cloud.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Korea Internet & Security Agency",
+   "title": "Korea Internet & Security Agency",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Korea Internet & Security Agency",
+   "path": "30_Entities/Organizations/Korea Internet & Security Agency.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Places/Gwangju",
+   "title": "Gwangju",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สถานที่ Gwangju",
+   "path": "30_Entities/Places/Gwangju.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-11",
+   "title": "OpenAI และ Anthropic ยืนยัน AI ค้นพบจุดอ่อนการเข้ารหัส เบราว์เซอร์เริ่มถอย P-256",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-b2-11",
+   "crime_type": "Global AI & Tech",
+   "bureau": "SecurityWeek",
+   "area": "global",
+   "status": "high",
+   "tags": [
+    "cryptography",
+    "p-256",
+    "post-quantum",
+    "openai",
+    "anthropic",
+    "security"
+   ],
+   "excerpt": "เมื่อวันเสาร์ที่ผ่านมา OpenAI และ Anthropic ประกาศว่าโมเดล AI ที่ยังไม่เปิดสาธารณะของแต่ละบริษัทค้นพบจุดอ่อนทางคณิตศาสตร์ในระบบเข้ารหัสที่ใช้งานอยู่ ไม่ใช่ช่องโหว่จากการเขียนโปรแกรม และได้แจ้งรัฐบาลสหรัฐฯ เป็นการส่วนตัว…",
+   "path": "20_Articles/20261208-b2-11.md",
+   "degree": 30
+  },
+  {
+   "id": "30_Entities/Media/SecurityWeek",
+   "title": "SecurityWeek",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ SecurityWeek",
+   "path": "30_Entities/Media/SecurityWeek.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Mozilla",
+   "title": "Mozilla",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Mozilla",
+   "path": "30_Entities/Organizations/Mozilla.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Bitsight",
+   "title": "Bitsight",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Bitsight",
+   "path": "30_Entities/Organizations/Bitsight.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/People/Bruce Schneier",
+   "title": "Bruce Schneier",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "บุคคล",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "บุคคล Bruce Schneier",
+   "path": "30_Entities/People/Bruce Schneier.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/People/Eduard Kovacs",
+   "title": "Eduard Kovacs",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "บุคคล",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "บุคคล Eduard Kovacs",
+   "path": "30_Entities/People/Eduard Kovacs.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/P-256",
+   "title": "P-256",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ P-256",
+   "path": "30_Entities/Products/P-256.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/ECDSA",
+   "title": "ECDSA",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ ECDSA",
+   "path": "30_Entities/Products/ECDSA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Chrome",
+   "title": "Chrome",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Chrome",
+   "path": "30_Entities/Products/Chrome.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Edge",
+   "title": "Edge",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Edge",
+   "path": "30_Entities/Products/Edge.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Firefox",
+   "title": "Firefox",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Firefox",
+   "path": "30_Entities/Products/Firefox.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261208-b2-12",
+   "title": "Google ปล่อย A2UI 1.0 เพิ่มการเรียกฟังก์ชันสองทางให้ agent ส่ง UI โต้ตอบได้",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-b2-12",
+   "crime_type": "Tech Trends",
+   "bureau": "InfoQ",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "a2ui",
+    "google",
+    "agents",
+    "generative-ui",
+    "protocol"
+   ],
+   "excerpt": "Google ปล่อย A2UI 1.0 รุ่นเสถียรแรกของโปรโตคอลเปิดสำหรับ generative UI ที่ให้ AI agent ส่งหน้าจอโต้ตอบ เช่น ฟอร์ม แผนภูมิ และตัวเลือก แทนการตอบเป็นข้อความ จุดใหม่คือการเรียกฟังก์ชันสองทางผ่านข้อความ callRendererFunction…",
+   "path": "20_Articles/20261208-b2-12.md",
+   "degree": 19
+  },
+  {
+   "id": "30_Entities/Media/InfoQ",
+   "title": "InfoQ",
+   "kind": "entity",
+   "folder": "30_Entities/Media",
+   "entity_group": "สื่อ",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "สื่อ InfoQ",
+   "path": "30_Entities/Media/InfoQ.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Atlassian",
+   "title": "Atlassian",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Atlassian",
+   "path": "30_Entities/Organizations/Atlassian.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Alation",
+   "title": "Alation",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Alation",
+   "path": "30_Entities/Organizations/Alation.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/InfoQ",
+   "title": "InfoQ",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร InfoQ",
+   "path": "30_Entities/Organizations/InfoQ.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/People/Daniel Curtis",
+   "title": "Daniel Curtis",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "บุคคล",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "บุคคล Daniel Curtis",
+   "path": "30_Entities/People/Daniel Curtis.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Flutter",
+   "title": "Flutter",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Flutter",
+   "path": "30_Entities/Products/Flutter.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/SwiftUI",
+   "title": "SwiftUI",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ SwiftUI",
+   "path": "30_Entities/Products/SwiftUI.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/React",
+   "title": "React",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ React",
+   "path": "30_Entities/Products/React.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Angular",
+   "title": "Angular",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Angular",
+   "path": "30_Entities/Products/Angular.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Lit",
+   "title": "Lit",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Lit",
+   "path": "30_Entities/Products/Lit.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Jetpack Compose",
+   "title": "Jetpack Compose",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Jetpack Compose",
+   "path": "30_Entities/Products/Jetpack Compose.md",
    "degree": 1
   }
  ],
@@ -155798,6 +157857,486 @@
    "source": "20_Articles/b2-20260715-deepmind-atl-saathi",
    "target": "30_Entities/Places/US",
    "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-07-16",
+   "target": "20_Articles/20260716-b1-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "40_Topics/Thailand AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/thailand-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/governance",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/privacy",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/thailand",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/pdpa",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/responsible-ai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Domains/governance",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Organizations/True",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Places/Thailand",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Places/ไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260716-b1-01",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-07-16",
+   "target": "20_Articles/20260716-b2-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Domains/mobile",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Domains/regulation",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Domains/interop",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Domains/eu",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Domains/interop",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Domains/regulation",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Organizations/European Commission",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Places/European Union",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Organizations/EU",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260716-b2-01",
+   "target": "30_Entities/Places/EU",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-07-16",
+   "target": "20_Articles/20260716-b2-02",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "40_Topics/AI Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "30_Entities/Domains/roi",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "30_Entities/Domains/agentic-ai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "30_Entities/Domains/roi",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-02",
+   "target": "30_Entities/Domains/governance",
+   "label": "แท็ก"
+  },
+  {
+   "source": "10_Daily/2026-07-16",
+   "target": "20_Articles/20260716-b3-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Domains/robotics",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Domains/robotics",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Domains/healthcare",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Places/United States",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Places/สหรัฐ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260716-b3-01",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-07-16",
+   "target": "20_Articles/20260716-b2-03",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "30_Entities/Domains/on-device",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "30_Entities/Domains/hardware",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "30_Entities/Domains/apple",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "30_Entities/Domains/on-device",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260716-b2-03",
+   "target": "30_Entities/Organizations/Apple",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "10_Daily/2026-07-17",
+   "target": "20_Articles/20260717-b2-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Domains/regulation",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Domains/mobile",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Domains/eu",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Organizations/European Commission",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Places/European Union",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Organizations/EU",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260717-b2-01",
+   "target": "30_Entities/Places/EU",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-07-17",
+   "target": "20_Articles/20260717-b2-02",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "30_Entities/Domains/gaming",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "30_Entities/Domains/consumer-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "30_Entities/Domains/gaming",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "30_Entities/Domains/generative-ai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260717-b2-02",
+   "target": "30_Entities/Domains/mobile",
+   "label": "แท็ก"
+  },
+  {
+   "source": "10_Daily/2026-07-17",
+   "target": "20_Articles/20260717-b2-03",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260717-b2-03",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260717-b2-03",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260717-b2-03",
+   "target": "30_Entities/Domains/security",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b2-03",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b2-03",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260717-b2-03",
+   "target": "30_Entities/Domains/security",
+   "label": "แท็ก"
+  },
+  {
+   "source": "10_Daily/2026-07-17",
+   "target": "20_Articles/20260717-b1-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "40_Topics/Thailand AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Domains/thailand-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Domains/thailand",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Domains/gemini",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Products/Gemini",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Places/Thailand",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Places/ไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260717-b1-01",
+   "target": "30_Entities/Places/USA",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-07-17",
+   "target": "20_Articles/20260717-b3-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260717-b3-01",
+   "target": "40_Topics/AI Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260717-b3-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260717-b3-01",
+   "target": "30_Entities/Domains/roi",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b3-01",
+   "target": "30_Entities/Domains/governance",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260717-b3-01",
+   "target": "30_Entities/Domains/agentic-ai",
+   "label": "แท็ก"
   },
   {
    "source": "10_Daily/2026-07-18",
@@ -217935,6 +220474,291 @@
    "label": "แท็ก"
   },
   {
+   "source": "10_Daily/2026-09-12",
+   "target": "20_Articles/20260912-b2-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Domains/ai-security",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Domains/distillation",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Domains/anthropic",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Domains/model-security",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260912-b2-01",
+   "target": "30_Entities/Products/Claude",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "10_Daily/2026-09-12",
+   "target": "20_Articles/20260912-b2-02",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "30_Entities/Domains/enterprise",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "30_Entities/Domains/enterprise",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-02",
+   "target": "30_Entities/Domains/platform",
+   "label": "แท็ก"
+  },
+  {
+   "source": "10_Daily/2026-09-12",
+   "target": "20_Articles/20260912-b2-03",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "40_Topics/AI Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Domains/consumer-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Domains/meta",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Domains/muse",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Organizations/Meta",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Products/Muse",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Places/United States",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Places/สหรัฐ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b2-03",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-09-12",
+   "target": "20_Articles/20260912-b3-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260912-b3-01",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260912-b3-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260912-b3-01",
+   "target": "30_Entities/Domains/public-sector",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b3-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b3-01",
+   "target": "30_Entities/Domains/public-sector",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b3-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "10_Daily/2026-09-12",
+   "target": "20_Articles/20260912-b2-04",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260912-b2-04",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260912-b2-04",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260912-b2-04",
+   "target": "30_Entities/Domains/security",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-04",
+   "target": "30_Entities/Domains/bots",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b2-04",
+   "target": "30_Entities/Domains/bots",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b2-04",
+   "target": "30_Entities/Domains/security",
+   "label": "แท็ก"
+  },
+  {
+   "source": "10_Daily/2026-09-12",
+   "target": "20_Articles/20260912-b1-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "40_Topics/Thailand AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Media/Industry roundup (bridge day)",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Domains/thailand-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Domains/enterprise",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Domains/thailand",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Domains/enterprise",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Places/Thailand",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Places/ASEAN",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Places/อาเซียน",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Places/สหรัฐ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Places/ไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20260912-b1-01",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
    "source": "10_Daily/2026-09-13",
    "target": "20_Articles/anthropic-dario-amodei-ai-slowdown-thairath-2026-09-13",
    "label": "contains"
@@ -244691,6 +247515,11 @@
   },
   {
    "source": "20_Articles/20261015-t03",
+   "target": "30_Entities/Domains/platform",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261015-t03",
    "target": "30_Entities/Domains/vibe coding",
    "label": "แท็ก"
   },
@@ -245743,6 +248572,11 @@
    "source": "20_Articles/20261015-r03",
    "target": "30_Entities/Media/GBHackers",
    "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261015-r03",
+   "target": "30_Entities/Domains/bots",
+   "label": "โดเมน"
   },
   {
    "source": "20_Articles/20261015-r03",
@@ -258596,6 +261430,11 @@
   },
   {
    "source": "20_Articles/20261030-b2-09",
+   "target": "30_Entities/Domains/on-device",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261030-b2-09",
    "target": "30_Entities/Domains/multimodal",
    "label": "แท็ก"
   },
@@ -271221,6 +274060,11 @@
   },
   {
    "source": "20_Articles/20261112-b1-04",
+   "target": "30_Entities/Domains/platform",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261112-b1-04",
    "target": "30_Entities/Domains/M&A",
    "label": "โดเมน"
   },
@@ -278492,6 +281336,11 @@
   {
    "source": "20_Articles/20261119-b1-04",
    "target": "30_Entities/Domains/consumer AI",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261119-b1-04",
+   "target": "30_Entities/Domains/payments",
    "label": "โดเมน"
   },
   {
@@ -287556,6 +290405,11 @@
   },
   {
    "source": "20_Articles/20261124-b2-15",
+   "target": "30_Entities/Domains/roi",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261124-b2-15",
    "target": "30_Entities/Domains/asia-pacific",
    "label": "แท็ก"
   },
@@ -293221,6 +296075,11 @@
   },
   {
    "source": "20_Articles/20261126-b2-09",
+   "target": "30_Entities/Domains/public-sector",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261126-b2-09",
    "target": "30_Entities/Domains/govtech",
    "label": "แท็ก"
   },
@@ -295077,6 +297936,11 @@
   {
    "source": "20_Articles/20261127-b1-08",
    "target": "30_Entities/Domains/thailand",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261127-b1-08",
+   "target": "30_Entities/Domains/pdpa",
    "label": "แท็ก"
   },
   {
@@ -298881,6 +301745,11 @@
   },
   {
    "source": "20_Articles/20261128-b2-05",
+   "target": "30_Entities/Domains/payments",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261128-b2-05",
    "target": "30_Entities/Domains/agentic-commerce",
    "label": "แท็ก"
   },
@@ -302196,6 +305065,11 @@
   },
   {
    "source": "20_Articles/20261129-b2-08",
+   "target": "30_Entities/Domains/minimax",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261129-b2-08",
    "target": "30_Entities/Domains/multi-agent",
    "label": "แท็ก"
   },
@@ -304783,6 +307657,11 @@
    "source": "20_Articles/20261130-b2-05",
    "target": "30_Entities/Media/HuggingFace Blog",
    "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261130-b2-05",
+   "target": "30_Entities/Domains/model-security",
+   "label": "โดเมน"
   },
   {
    "source": "20_Articles/20261130-b2-05",
@@ -311011,6 +313890,11 @@
   },
   {
    "source": "20_Articles/20261205-b2-01",
+   "target": "30_Entities/Domains/minimax",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261205-b2-01",
    "target": "30_Entities/Domains/open-weight",
    "label": "แท็ก"
   },
@@ -311202,6 +314086,11 @@
   {
    "source": "20_Articles/20261205-b2-03",
    "target": "30_Entities/Domains/healthcare-ai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261205-b2-03",
+   "target": "30_Entities/Domains/on-device",
    "label": "แท็ก"
   },
   {
@@ -312146,6 +315035,11 @@
   },
   {
    "source": "20_Articles/20261206-b1-06",
+   "target": "30_Entities/Domains/pdpa",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261206-b1-06",
    "target": "30_Entities/Organizations/กองบังคับการตำรวจท่องเที่ยว 2",
    "label": "กล่าวถึง"
   },
@@ -312327,6 +315221,11 @@
   {
    "source": "20_Articles/20261206-b2-02",
    "target": "30_Entities/Domains/geopolitics",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261206-b2-02",
+   "target": "30_Entities/Domains/model-security",
    "label": "โดเมน"
   },
   {
@@ -313633,6 +316532,1251 @@
    "source": "20_Articles/20261207-b3-01",
    "target": "30_Entities/Places/US",
    "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Media/AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Domains/security",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Domains/red-teaming",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Domains/security",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Organizations/Cognition",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Organizations/Pylon",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Organizations/Parallel",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Organizations/Gumloop",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Products/Devin Red Teaming",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Products/Claude Mythos",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-01",
+   "target": "30_Entities/Products/Claude",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-02",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Media/AI Weekly - Hugging Face",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Domains/open-weights",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Domains/on-device",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Domains/open-weights",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Organizations/Cohere",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Organizations/ElevenLabs",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Products/Transcribe 2",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Products/Transcribe 2 Nano",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Products/Scribe v3",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-02",
+   "target": "30_Entities/Organizations/Hugging Face",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-03",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Media/AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Domains/infrastructure",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Domains/funding",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Domains/openai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Domains/nvidia",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Domains/funding",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/Blue Origin",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/Nvidia",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/Amazon",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/Coatue",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/JPMorgan",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/Goldman Sachs",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/Fidelity",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/People/Jeff Bezos",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Products/New Glenn",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Products/TeraWave",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Products/Project Sunrise",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/NVIDIA",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-03",
+   "target": "30_Entities/Organizations/AIS",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-04",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Media/AI Weekly - Marketspeaker",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/standards",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/interop",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/interop",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/mcp",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Domains/standards",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/Nvidia",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/Microsoft",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/Notion",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Products/Interoperable Context",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Products/MCP",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Products/A2A",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Products/A2UI",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Organizations/NVIDIA",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-04",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-05",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Media/SCMP - AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/ai-safety",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/cryptography",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/china-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/minimax",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/cybersecurity",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/open-weights",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Domains/cryptography",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Organizations/MiniMax",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Organizations/NIST",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Organizations/NSA",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/People/Atum Li",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Products/MiniMax M4",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Places/China",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-05",
+   "target": "30_Entities/Places/จีน",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-06",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Media/AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Domains/cryptography",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Domains/security",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Domains/funding",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Domains/post-quantum",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Domains/funding",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/QIZ Security",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/Team8",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/Bessemer",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/Merlin Ventures",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Products/Cryptographic Posture Management",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Products/Cryptographic Bill of Materials",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Places/Israel",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-06",
+   "target": "30_Entities/Organizations/AIS",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-07",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Media/The City Reporter - AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Domains/education",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Domains/ai-policy",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Domains/google",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Domains/education",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Domains/gemini",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Domains/ai-policy",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Organizations/NYC Public Schools",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/People/Kamar Samuels",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Products/Gemini",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Products/AI Mode",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Products/AI Overviews",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-07",
+   "target": "30_Entities/Places/New York City",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-08",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "40_Topics/AI Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Media/Meta - AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Domains/consumer-ai",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Domains/meta",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Domains/muse",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Domains/eu",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Organizations/Meta",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Organizations/Meta Superintelligence Labs",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Products/Muse",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Products/Muse Spark",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Places/European Union",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Organizations/Intel",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Organizations/EU",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-08",
+   "target": "30_Entities/Places/EU",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-09",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Media/The Information - AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Domains/fintech",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Domains/payments",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Domains/agentic-commerce",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Domains/payments",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Organizations/JPMorgan Chase",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Organizations/Bank of America",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Organizations/Capital One",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-09",
+   "target": "30_Entities/Products/Chase cards",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b1-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "40_Topics/Thailand AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Media/The Nation Thailand",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Domains/thailand",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Domains/regulation",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Domains/thailand",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Domains/medical-ai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Organizations/Thai FDA",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Organizations/Ramathibodi Hospital",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Organizations/Mahidol University",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Products/RAMAAI CXR Solution",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Places/Thailand",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b1-01",
+   "target": "30_Entities/Places/ไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b3-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "40_Topics/AI Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Media/AI Weekly - Meta FAIR",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Domains/evaluation",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Domains/research",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Domains/benchmark",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Organizations/Meta FAIR",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/Mini-Frontier-Lab",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/Claude Code",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/Fable 5.2",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/GPT-6.2 Astra",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Organizations/Meta",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/Claude",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/H100",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b3-01",
+   "target": "30_Entities/Products/H200",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-10",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Media/AI Weekly",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Domains/gpu",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Domains/infrastructure",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Domains/nvidia",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Domains/gpu",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Domains/breach",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Organizations/NHN Cloud",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Organizations/Nvidia",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Organizations/Korea Internet & Security Agency",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Places/Gwangju",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Places/South Korea",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-10",
+   "target": "30_Entities/Organizations/NVIDIA",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-11",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "40_Topics/Global AI & Tech",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Media/SecurityWeek",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/security",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/cryptography",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/policy",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/cryptography",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/post-quantum",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/openai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/anthropic",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Domains/security",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/Anthropic",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/NIST",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/NSA",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/Microsoft",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/Mozilla",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/Cloudflare",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/Bitsight",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/People/Bruce Schneier",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/People/Eduard Kovacs",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Products/P-256",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Products/ECDSA",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Products/Chrome",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Products/Edge",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Products/Firefox",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Places/United States",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Organizations/AWS",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-11",
+   "target": "30_Entities/Places/สหรัฐ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-08",
+   "target": "20_Articles/20261208-b2-12",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Media/InfoQ",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Domains/agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Domains/google",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Domains/agents",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Organizations/Google",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Organizations/Atlassian",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Organizations/Alation",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Organizations/ByteDance",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Organizations/InfoQ",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/People/Daniel Curtis",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/A2UI",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/Flutter",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/SwiftUI",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/React",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/Angular",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/Lit",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261208-b2-12",
+   "target": "30_Entities/Products/Jetpack Compose",
+   "label": "ภายใต้โครงการ"
   }
  ]
 }
