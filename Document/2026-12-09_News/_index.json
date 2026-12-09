@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T09:50:00+07:00",
+  "total": 8,
+  "files": [
+    "2026-12-09_news.json",
+    "2026-12-09_news.html",
+    "2026-12-09_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261209-b1-01",
+      "slug": "beartai-aipass-3-nvidia-50000-free-api-keys",
+      "title_th": "AiPASS 3.0 จับมือ NVIDIA แจก API key ฟรี 50,000 ชุด ใช้ได้ 10 ล้านโทเคนต่อวันนาน 3 เดือน",
+      "topic_group": "thailand",
+      "source_name": "Beartai",
+      "urgency": "medium",
+      "source_url": "https://www.beartai.com/read/1513759/"
+    },
+    {
+      "id": "20261209-b1-02",
+      "slug": "techsauce-openai-thailand-chatgpt-usage-2026",
+      "title_th": "OpenAI เผยรายงาน 2026 in ChatGPT ผู้ใช้รายสัปดาห์ในไทยโต 40% ติดท็อป 20 ของโลก",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "urgency": "low",
+      "source_url": "https://techsauce.co/news/openai-thailand-chatgpt-usage-insights-2026"
+    },
+    {
+      "id": "20261209-b1-03",
+      "slug": "techsauce-nadella-two-frontiers-of-intelligence-cost-to-outcome",
+      "title_th": "Satya Nadella ชี้ศึก AI ถัดไปคือต้นทุนต่อผลลัพธ์ ไม่ใช่แค่ความฉลาดของโมเดล",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/news/satya-nadella-ai-cost-to-outcome-frontier-economics-of-intelligence"
+    },
+    {
+      "id": "20261209-b1-04",
+      "slug": "techsauce-nvidia-mellanox-china-deal-deepseek",
+      "title_th": "สภาคองเกรสตั้งข้อสงสัยดีลลับ Nvidia–จีน เก็บเทคโนโลยีเชื่อมชิปไว้นอกสหรัฐ อาจหนุน DeepSeek",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "urgency": "high",
+      "source_url": "https://techsauce.co/news/nvidia-mellanox-secret-china-deal-deepseek-infiniband-h800"
+    },
+    {
+      "id": "20261209-b2-01",
+      "slug": "openai-scaling-coordinated-response-critical-vulnerabilities",
+      "title_th": "OpenAI ใช้ Codex และโมเดล Daybreak ช่วยหาและประสานแก้ช่องโหว่ NemesIIS ใน Exchange และ SharePoint",
+      "topic_group": "tech-trends",
+      "source_name": "OpenAI Blog",
+      "urgency": "high",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai/"
+    },
+    {
+      "id": "20261209-b2-02",
+      "slug": "openai-millennium-expands-access",
+      "title_th": "Millennium ขยายการเข้าถึงโมเดลและความเชี่ยวชาญของ OpenAI ด้วยข้อตกลงหลายปี",
+      "topic_group": "global",
+      "source_name": "OpenAI Blog",
+      "urgency": "low",
+      "source_url": "https://openai.com/index/millennium-expands-openai-access/"
+    },
+    {
+      "id": "20261209-b2-03",
+      "slug": "huggingface-post-quantum-ssh-on-the-hub",
+      "title_th": "Hugging Face เตรียมหมุนเวียน SSH host key พร้อมคีย์ post-quantum วันที่ 9 ธ.ค.",
+      "topic_group": "tech-trends",
+      "source_name": "HuggingFace Blog",
+      "urgency": "medium",
+      "source_url": "https://huggingface.co/blog/ssh-post-quantum"
+    },
+    {
+      "id": "20261209-b3-01",
+      "slug": "hf-papers-vidu-s3-real-time-video-models",
+      "title_th": "Vidu S3 ชุดโมเดลวิดีโอเรียลไทม์ 1080p สำหรับโต้ตอบ ตัดต่อ และสร้างเกมจากโค้ด",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Papers",
+      "urgency": "medium",
+      "source_url": "https://huggingface.co/papers/2612.05429"
+    }
+  ]
+}
