@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:42:40+07:00",
+  "total": 12,
+  "files": [
+    "2026-12-10_news.json",
+    "2026-12-10_news.html",
+    "2026-12-10_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261210-b1-01",
+      "slug": "blognone-claude-finds-dwarf-planet-tno-2",
+      "title_th": "นักวิจัยใช้ Claude ค้นพบดาวเคราะห์แคระดวงใหม่ TNO-2 จากคลังภาพของกล้องโทรทรรศน์",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152359"
+    },
+    {
+      "id": "20261210-b1-02",
+      "slug": "blognone-meta-muse-ember-1-1",
+      "title_th": "Meta อัปเดต Muse Ember 1.1 ฉลาดกว่า Claude Haiku 5.5, GPT-6 Luna ลดราคาแคชลงครึ่งหนึ่ง",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152353"
+    },
+    {
+      "id": "20261210-b1-03",
+      "slug": "blognone-google-nano-banana-3",
+      "title_th": "Nano Banana 3 มาแล้ว เน้นการแก้ไขรูปภาพที่แม่นยำ แยกแยะวัตถุ สั่งแก้ไขเฉพาะเลเยอร์ได้",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152351"
+    },
+    {
+      "id": "20261210-b1-04",
+      "slug": "techsauce-gartner-top-10-tech-trends-2027",
+      "title_th": "สรุป 10 เทรนด์เทคโนโลยีปี 2027 จาก Gartner",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/tech-and-biz/gartner-top-10-tech-trends-2027"
+    },
+    {
+      "id": "20261210-b1-05",
+      "slug": "techsauce-megaspeed-nvidia-chip-smuggling-indictment",
+      "title_th": "สหรัฐฟ้องคดีลักลอบส่งชิป Nvidia ฉบับใหม่ ระบุชื่อ Shuwei Shao เกี่ยวข้อง Megaspeed",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "urgency": "high",
+      "source_url": "https://techsauce.co/news/megaspeed-nvidia-chip-smuggling-indictment-shuwei-shao-alice-huang"
+    },
+    {
+      "id": "20261210-b1-06",
+      "slug": "techsauce-gemini-notebook-comic-nano-banana-3",
+      "title_th": "Gemini Notebook เปิดฟีเจอร์ Comic ใช้ Nano Banana 3 เปลี่ยนโน้ตและไอเดียเป็นการ์ตูนหลายช่อง สั่งแก้ทีละหน้าได้",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "urgency": "low",
+      "source_url": "https://techsauce.co/ai/gemini-notebook-comic-nano-banana-3-notes-to-comics"
+    },
+    {
+      "id": "20261210-b1-07",
+      "slug": "beartai-ai-for-all-hackathon-2026-winners",
+      "title_th": "เครือซีพี อไรซ์ ทรู ร่วมกับ AWS ประกาศผล AI FOR ALL Hackathon 2026 ผลักดันนวัตกรรม AI ไทยสู่การใช้งานจริง",
+      "topic_group": "thailand",
+      "source_name": "Beartai",
+      "urgency": "medium",
+      "source_url": "https://www.beartai.com/read/1513832/"
+    },
+    {
+      "id": "20261210-b1-08",
+      "slug": "beartai-canva-cora-ai-design-agent",
+      "title_th": "Canva เปิดตัว Cora เอเจนต์ AI คู่หูงานดีไซน์รุ่นใหม่ เร็วขึ้น ลดต้นทุนกว่า 90%",
+      "topic_group": "tech-trends",
+      "source_name": "Beartai",
+      "urgency": "medium",
+      "source_url": "https://www.beartai.com/read/1513785/"
+    },
+    {
+      "id": "20261210-b2-01",
+      "slug": "openai-how-much-water-electricity-does-ai-use",
+      "title_th": "AI ใช้น้ำและไฟฟ้าเท่าไร OpenAI เผยตัวเลขต่อคำขอจากข้อมูลจริง",
+      "topic_group": "global",
+      "source_name": "OpenAI Blog",
+      "urgency": "medium",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+      "id": "20261210-b2-02",
+      "slug": "openai-violence-interventions-chatgpt-moonshot",
+      "title_th": "OpenAI จับมือ Moonshot ใช้มาตรการแทรกแซงเร็วขึ้นเพื่อป้องกันอันตรายจากความรุนแรงใน ChatGPT",
+      "topic_group": "ai-trends",
+      "source_name": "OpenAI Blog",
+      "urgency": "medium",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+    },
+    {
+      "id": "20261210-b2-03",
+      "slug": "openai-mazda-astra-automotive-design",
+      "title_th": "Mazda และ OpenAI ใช้ Astra ทบทวนการออกแบบยานยนต์ด้วยเอเจนต์ AI",
+      "topic_group": "tech-trends",
+      "source_name": "OpenAI Blog",
+      "urgency": "medium",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    },
+    {
+      "id": "20261210-b2-04",
+      "slug": "huggingface-recall-eval-agent-memory-benchmark",
+      "title_th": "หน่วยความจำของเอเจนต์หาคำตอบเจอไหม Hugging Face เปิดตัวชุดทดสอบ recall-eval",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Blog",
+      "urgency": "low",
+      "source_url": "https://huggingface.co/blog/recall-eval"
+    }
+  ]
+}
