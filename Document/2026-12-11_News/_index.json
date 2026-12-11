@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T10:20:00+07:00",
+  "total": 13,
+  "files": [
+    "2026-12-11_news.json",
+    "2026-12-11_news.html",
+    "2026-12-11_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261211-b1-01",
+      "slug": "blognone-time-names-dario-amodei-person-of-the-year-2026",
+      "title_th": "TIME ยกให้ Dario Amodei ซีอีโอ Anthropic เป็น Person of the Year 2026",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "urgency": "low",
+      "source_url": "https://www.blognone.com/node/152377"
+    },
+    {
+      "id": "20261211-b1-02",
+      "slug": "blognone-anthropic-claude-explore-artifacts",
+      "title_th": "Anthropic เปิดตัว Claude Explore ค้นหาและนำ Artifacts ที่คนอื่นสร้างไว้กลับมาใช้ซ้ำ",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152376"
+    },
+    {
+      "id": "20261211-b1-03",
+      "slug": "blognone-google-gemini-agent-workspace-openai-models",
+      "title_th": "Google เปิด Gemini agent ให้ลูกค้าทั่วโลก ฝังใน Workspace และเพิ่มโมเดลของ OpenAI",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "high",
+      "source_url": "https://www.blognone.com/node/152371"
+    },
+    {
+      "id": "20261211-b1-04",
+      "slug": "blognone-openai-thailand-chatgpt-usage-report-2026",
+      "title_th": "OpenAI เผยรายงานปี 2026 การใช้ ChatGPT ของคนไทย แปลภาษามาอันดับหนึ่ง",
+      "topic_group": "thailand",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152370"
+    },
+    {
+      "id": "20261211-b1-05",
+      "slug": "blognone-google-gemini-4-third-party-coding-agents",
+      "title_th": "Google เปิดให้เอเจนต์เขียนโค้ดภายนอกใช้ Gemini 4 แต่ต้องสมัคร Google AI Ultra",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152368"
+    },
+    {
+      "id": "20261211-b1-06",
+      "slug": "blognone-mattel-cancels-ai-toy-plans",
+      "title_th": "Mattel ยกเลิกแผนพัฒนาของเล่น AI หลังประกาศจับมือ OpenAI เมื่อปีก่อน",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152369"
+    },
+    {
+      "id": "20261211-b1-07",
+      "slug": "techtalkthai-magic-pivots-to-ai-safety-research",
+      "title_th": "Magic เลิกพัฒนาโมเดลแนวหน้า หันวิจัยความปลอดภัย AI หลังปลดพนักงานหนึ่งในสาม",
+      "topic_group": "ai-trends",
+      "source_name": "TechTalkThai",
+      "urgency": "medium",
+      "source_url": "https://www.techtalkthai.com/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/"
+    },
+    {
+      "id": "20261211-b1-08",
+      "slug": "techtalkthai-xage-security-raises-65m",
+      "title_th": "Xage Security ระดมทุน 65 ล้านดอลลาร์ ปกป้องโครงสร้างพื้นฐานสำคัญและเอเจนต์ AI",
+      "topic_group": "global",
+      "source_name": "TechTalkThai",
+      "urgency": "low",
+      "source_url": "https://www.techtalkthai.com/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/"
+    },
+    {
+      "id": "20261211-b1-09",
+      "slug": "techsauce-hp-amplify-2026-five-ai-trends",
+      "title_th": "จาก Cloud สู่ Hybrid AI: 5 เทรนด์ AI จากงาน HP Amplify 2026",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/tech-and-biz/hp-amplify-2026-five-ai-trends"
+    },
+    {
+      "id": "20261211-b1-10",
+      "slug": "techsauce-lenovo-thailand-pc-market-2026-ai-pc",
+      "title_th": "ปีแห่งต้นทุนพุ่ง Lenovo ประเทศไทยเลือกขึ้นราคาแทนลดสเปก เมื่อ AI + PC เลี่ยงไม่ได้",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "urgency": "low",
+      "source_url": "https://techsauce.co/tech-and-biz/lenovo-thailand-pc-market-2026-outlook-2027-ai-pc"
+    },
+    {
+      "id": "20261211-b2-01",
+      "slug": "openai-reconstructing-molecular-structures-with-ai",
+      "title_th": "OpenAI และ Ligo Biosciences ใช้ AI สร้างโครงสร้างโมเลกุลจากข้อมูล cryo-EM",
+      "topic_group": "ai-trends",
+      "source_name": "OpenAI Blog",
+      "urgency": "high",
+      "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    {
+      "id": "20261211-b2-02",
+      "slug": "huggingface-nvidia-open-data-behind-nemotron-models",
+      "title_th": "NVIDIA เปิดเผยข้อมูลฝึกเบื้องหลังโมเดล Nemotron",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Blog",
+      "urgency": "medium",
+      "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    {
+      "id": "20261211-b2-03",
+      "slug": "huggingface-eu-ai-office-harmful-manipulation-evals",
+      "title_th": "รายงานมาตรฐานเปิดสำหรับการประเมินการชักจูงที่เป็นอันตรายของ EU AI Office",
+      "topic_group": "global",
+      "source_name": "HuggingFace Blog",
+      "urgency": "medium",
+      "source_url": "https://huggingface.co/blog/evaleval-eu-ai-office"
+    }
+  ]
+}
