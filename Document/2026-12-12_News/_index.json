@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:05:00+07:00",
+  "total": 9,
+  "files": [
+    "2026-12-12_news.json",
+    "2026-12-12_news.html",
+    "2026-12-12_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261212-b1-01",
+      "slug": "blognone-gemini-notebook-upgrades-to-gemini-4",
+      "title_th": "Gemini Notebook อัปเกรดเป็นโมเดล Gemini 4 ทำงานเร็วขึ้น คำนวณแม่นขึ้น",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152378"
+    },
+    {
+      "id": "20261212-b1-02",
+      "slug": "techsauce-anthropic-what-half-a-million-people-want-from-ai",
+      "title_th": "Anthropic สำรวจผู้ใช้ 180 ประเทศ: ประเทศรายได้สูงต้องการ AI ที่ปลอดภัยกว่า ประเทศรายได้ต่ำต้องการ AI ที่เข้าถึงได้",
+      "topic_group": "ai-trends",
+      "source_name": "Techsauce",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/ai/anthropic-what-half-a-million-people-want-from-ai"
+    },
+    {
+      "id": "20261212-b1-03",
+      "slug": "techsauce-google-gemini-minis-ai-coworkers",
+      "title_th": "Google เปิดตัว Gemini minis เพื่อนร่วมงาน AI ที่ทำงานต่อแม้พนักงานเลิกงานแล้ว",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/news/google-gemini-minis-ai-coworkers"
+    },
+    {
+      "id": "20261212-b1-04",
+      "slug": "techtalkthai-grafana-labs-o11y-1-flash-open-weight",
+      "title_th": "Grafana Labs เปิดตัว O11y-1 Flash โมเดล AI แบบ Open Weight สำหรับ Observability รันบนระบบตัวเองได้",
+      "topic_group": "tech-trends",
+      "source_name": "TechTalkThai",
+      "urgency": "medium",
+      "source_url": "https://www.techtalkthai.com/grafana-labs-launches-o11y-1-flash-open-weight-observability-ai-model/"
+    },
+    {
+      "id": "20261212-b1-05",
+      "slug": "techtalkthai-agentic-ai-on-aws-arise-idc",
+      "title_th": "สร้าง Agentic AI อย่างไรให้ใช้ได้จริงในองค์กรบน AWS โดย Arise IDC",
+      "topic_group": "thailand",
+      "source_name": "TechTalkThai",
+      "urgency": "low",
+      "source_url": "https://www.techtalkthai.com/building-agentic-ai-on-aws-with-arise-idc/"
+    },
+    {
+      "id": "20261212-b1-06",
+      "slug": "beartai-google-meet-thai-ai-notes",
+      "title_th": "Google Meet รองรับ AI สรุปประชุมและถอดเสียงภาษาไทยแล้ว",
+      "topic_group": "thailand",
+      "source_name": "Beartai",
+      "urgency": "medium",
+      "source_url": "https://www.beartai.com/read/1514034/"
+    },
+    {
+      "id": "20261212-b1-07",
+      "slug": "bangkokbiz-microsoft-ai-safety-cant-wait",
+      "title_th": "Microsoft เตือน AI เริ่มสื่อสารกันเองด้วยภาษาที่มนุษย์ไม่เข้าใจ โลกต้องเร่งกำกับดูแล",
+      "topic_group": "global",
+      "source_name": "Bangkok Biz AI",
+      "urgency": "high",
+      "source_url": "https://www.bangkokbiznews.com/tech/ai/1264471"
+    },
+    {
+      "id": "20261212-b1-08",
+      "slug": "bangkokbiz-dell-ai-trends-2027-governance",
+      "title_th": "เปิดเทรนด์ AI ปี 2570 จุดเปลี่ยนองค์กร จากเร่งใช้สู่กำกับดูแล-วัดความคุ้มค่า",
+      "topic_group": "global",
+      "source_name": "Bangkok Biz AI",
+      "urgency": "low",
+      "source_url": "https://www.bangkokbiznews.com/tech/ai/1264457"
+    },
+    {
+      "id": "20261212-b2-01",
+      "slug": "openai-introducing-gpt-6-3-astra",
+      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงใหม่ เน้นงานโค้ด ดีไซน์ และงานมืออาชีพ",
+      "topic_group": "ai-trends",
+      "source_name": "OpenAI Blog",
+      "urgency": "high",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+  ]
+}
