@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:50:00+07:00",
+  "total": 2,
+  "files": [
+    "2026-12-13_news.json",
+    "2026-12-13_news.html",
+    "2026-12-13_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261213-b1-01",
+      "slug": "techsauce-hp-wolf-security-for-ai-agents",
+      "title_th": "HP ชี้ AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น พร้อมเปิดตัว HP Wolf for AI แยกเอเจนต์ใน micro-VM",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/ai/hp-wolf-security-for-ai-and-insight-from-james-wright"
+    },
+    {
+      "id": "20261213-b1-02",
+      "slug": "blognone-openai-gpt-6-3-astra-update",
+      "title_th": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152387"
+    }
+  ]
+}
