@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-12T11:00:17.419Z",
+ "generated_at": "2026-12-13T03:30:22.508Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from AI news JSON + lexicon. Local vault/ is private; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 7054,
-  "edges": 38194,
+  "nodes": 7065,
+  "edges": 38230,
   "unresolved": 0,
-  "days": 174,
-  "posts": 3136,
+  "days": 175,
+  "posts": 3138,
   "by_kind": {
-   "daily": 174,
+   "daily": 175,
    "crime_type": 5,
-   "case": 3003,
-   "entity": 3872
+   "case": 3005,
+   "entity": 3880
   },
   "by_entity_group": {
    "สื่อ": 439,
    "โดเมน": 1469,
-   "องค์กร": 675,
+   "องค์กร": 677,
    "สถานที่": 141,
-   "ผลิตภัณฑ์": 771,
-   "บุคคล": 377
+   "ผลิตภัณฑ์": 776,
+   "บุคคล": 378
   },
   "by_label": {
-   "contains": 3136,
-   "ประเภท": 3026,
-   "รายงานโดย": 3005,
-   "โดเมน": 8177,
-   "แท็ก": 9168,
-   "กล่าวถึง": 4947,
-   "เกิดที่": 3656,
-   "ภายใต้โครงการ": 2456,
-   "เกี่ยวข้องกับบุคคล": 623
+   "contains": 3138,
+   "ประเภท": 3028,
+   "รายงานโดย": 3007,
+   "โดเมน": 8183,
+   "แท็ก": 9171,
+   "กล่าวถึง": 4954,
+   "เกิดที่": 3659,
+   "ภายใต้โครงการ": 2466,
+   "เกี่ยวข้องกับบุคคล": 624
   }
  },
  "unresolved_samples": [],
@@ -247,7 +247,7 @@
    "tags": [],
    "excerpt": "สถานที่ US",
    "path": "30_Entities/Places/US.md",
-   "degree": 1337
+   "degree": 1339
   },
   {
    "id": "20_Articles/a9c15f73",
@@ -948,7 +948,7 @@
    "tags": [],
    "excerpt": "แท็ก openai",
    "path": "30_Entities/Domains/openai.md",
-   "degree": 46
+   "degree": 47
   },
   {
    "id": "30_Entities/Domains/reasoning",
@@ -1016,7 +1016,7 @@
    "tags": [],
    "excerpt": "องค์กร OpenAI",
    "path": "30_Entities/Organizations/OpenAI.md",
-   "degree": 630
+   "degree": 631
   },
   {
    "id": "30_Entities/Organizations/AIS",
@@ -1668,7 +1668,7 @@
    "tags": [],
    "excerpt": "สื่อ Blognone",
    "path": "30_Entities/Media/Blognone.md",
-   "degree": 333
+   "degree": 334
   },
   {
    "id": "30_Entities/Domains/Cybersecurity",
@@ -2158,7 +2158,7 @@
    "tags": [],
    "excerpt": "สื่อ Techsauce",
    "path": "30_Entities/Media/Techsauce.md",
-   "degree": 228
+   "degree": 229
   },
   {
    "id": "30_Entities/Domains/AI Policy",
@@ -3536,7 +3536,7 @@
    "tags": [],
    "excerpt": "หัวข้อ AI Trends",
    "path": "40_Topics/AI Trends.md",
-   "degree": 1232
+   "degree": 1233
   },
   {
    "id": "20_Articles/securing-future-ai-agents-control-roadmap-deepmind-2026-06-18",
@@ -3629,7 +3629,7 @@
    "tags": [],
    "excerpt": "โดเมน cybersecurity",
    "path": "30_Entities/Domains/cybersecurity.md",
-   "degree": 131
+   "degree": 132
   },
   {
    "id": "30_Entities/Domains/AI-agents",
@@ -3697,7 +3697,7 @@
    "tags": [],
    "excerpt": "หัวข้อ Tech Trends",
    "path": "40_Topics/Tech Trends.md",
-   "degree": 624
+   "degree": 625
   },
   {
    "id": "20_Articles/introducing-serge-github-native-ai-code-review-huggingface-2026-06-18",
@@ -4432,7 +4432,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ ChatGPT",
    "path": "30_Entities/Products/ChatGPT.md",
-   "degree": 163
+   "degree": 164
   },
   {
    "id": "20_Articles/google-deepmind-a24-film-ai-investment-blognone-20260623",
@@ -4799,7 +4799,7 @@
    "tags": [],
    "excerpt": "องค์กร Microsoft",
    "path": "30_Entities/Organizations/Microsoft.md",
-   "degree": 166
+   "degree": 167
   },
   {
    "id": "30_Entities/Products/Copilot",
@@ -10147,7 +10147,7 @@
    "tags": [],
    "excerpt": "แท็ก pricing",
    "path": "30_Entities/Domains/pricing.md",
-   "degree": 35
+   "degree": 36
   },
   {
    "id": "30_Entities/Domains/open-weight",
@@ -10318,7 +10318,7 @@
    "tags": [],
    "excerpt": "แท็ก hardware",
    "path": "30_Entities/Domains/hardware.md",
-   "degree": 27
+   "degree": 28
   },
   {
    "id": "30_Entities/Domains/HBM4",
@@ -14073,7 +14073,7 @@
    "tags": [],
    "excerpt": "แท็ก llm",
    "path": "30_Entities/Domains/llm.md",
-   "degree": 49
+   "degree": 50
   },
   {
    "id": "20_Articles/arxiv-2606-27806-gilp-reduce-hallucination-llm-agents-2026-06-30",
@@ -15903,7 +15903,7 @@
    "tags": [],
    "excerpt": "แท็ก ai-agents",
    "path": "30_Entities/Domains/ai-agents.md",
-   "degree": 70
+   "degree": 71
   },
   {
    "id": "30_Entities/Domains/infrastructure",
@@ -19189,7 +19189,7 @@
    "tags": [],
    "excerpt": "โดเมน api-pricing",
    "path": "30_Entities/Domains/api-pricing.md",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "20_Articles/2026-07-06-B2-003",
@@ -51931,7 +51931,7 @@
    "tags": [],
    "excerpt": "แท็ก coding-agents",
    "path": "30_Entities/Domains/coding-agents.md",
-   "degree": 27
+   "degree": 28
   },
   {
    "id": "20_Articles/echowm-omnimodal-world-models-20260826",
@@ -94818,7 +94818,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ GPT-6.2 Astra",
    "path": "30_Entities/Products/GPT-6.2 Astra.md",
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "20_Articles/20261121-b2-05",
@@ -95458,7 +95458,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Codex",
    "path": "30_Entities/Products/Codex.md",
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "30_Entities/Products/Performance Factory",
@@ -96698,7 +96698,7 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ Responses API",
    "path": "30_Entities/Products/Responses API.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "20_Articles/20261122-b2-04",
@@ -102605,7 +102605,7 @@
    "tags": [],
    "excerpt": "องค์กร Techsauce",
    "path": "30_Entities/Organizations/Techsauce.md",
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "30_Entities/People/เศรษฐศิริ เศรษฐภากรณ์",
@@ -106074,7 +106074,7 @@
    "tags": [],
    "excerpt": "องค์กร HP",
    "path": "30_Entities/Organizations/HP.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Products/HP ZGX Fury",
@@ -112844,7 +112844,7 @@
    "tags": [],
    "excerpt": "แท็ก codex",
    "path": "30_Entities/Domains/codex.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Organizations/Sea",
@@ -120342,7 +120342,7 @@
    "tags": [],
    "excerpt": "องค์กร Blognone",
    "path": "30_Entities/Organizations/Blognone.md",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "30_Entities/Products/Kimi K4",
@@ -135438,7 +135438,7 @@
    "tags": [],
    "excerpt": "สถานที่ Seattle",
    "path": "30_Entities/Places/Seattle.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "20_Articles/20261211-b1-10",
@@ -136859,7 +136859,209 @@
    "tags": [],
    "excerpt": "ผลิตภัณฑ์ GPT-6.3 Astra",
    "path": "30_Entities/Products/GPT-6.3 Astra.md",
+   "degree": 2
+  },
+  {
+   "id": "10_Daily/2026-12-13",
+   "title": "AI News 2026-12-13",
+   "kind": "daily",
+   "folder": "10_Daily",
+   "entity_group": null,
+   "date": "2026-12-13",
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [
+    "ai-news"
+   ],
+   "excerpt": "รวม 2 ข่าว",
+   "path": "10_Daily/2026-12-13.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Articles/20261213-b1-01",
+   "title": "HP ชี้ AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น พร้อมเปิดตัว HP Wolf for AI แยกเอเจนต์ใน micro-VM",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-12",
+   "case_id": "20261213-b1-01",
+   "crime_type": "Tech Trends",
+   "bureau": "Techsauce",
+   "area": "tech-trends",
+   "status": "medium",
+   "tags": [
+    "ai-agent-security",
+    "hp-wolf",
+    "prompt-injection",
+    "micro-vm",
+    "firmware-security"
+   ],
+   "excerpt": "Techsauce สัมภาษณ์ James Wright รองประธานฝ่ายโซลูชันความปลอดภัยระบบส่วนบุคคลของ HP ที่งาน HP Amplify 2026 ในเมืองซีแอตเทิล โดยชี้ว่า AI ลดต้นทุนการโจมตีจนอุปกรณ์ที่เคยถูกมองข้าม เช่น เครื่องพิมพ์เก่าและเฟิร์มแวร์ กลายเป…",
+   "path": "20_Articles/20261213-b1-01.md",
+   "degree": 19
+  },
+  {
+   "id": "30_Entities/Organizations/Krebs on Security",
+   "title": "Krebs on Security",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Krebs on Security",
+   "path": "30_Entities/Organizations/Krebs on Security.md",
    "degree": 1
+  },
+  {
+   "id": "30_Entities/Organizations/Bromium",
+   "title": "Bromium",
+   "kind": "entity",
+   "folder": "30_Entities/Organizations",
+   "entity_group": "องค์กร",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "องค์กร Bromium",
+   "path": "30_Entities/Organizations/Bromium.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/People/James Wright",
+   "title": "James Wright",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "บุคคล",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "บุคคล James Wright",
+   "path": "30_Entities/People/James Wright.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/HP Wolf Security",
+   "title": "HP Wolf Security",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ HP Wolf Security",
+   "path": "30_Entities/Products/HP Wolf Security.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/HP Wolf for AI",
+   "title": "HP Wolf for AI",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ HP Wolf for AI",
+   "path": "30_Entities/Products/HP Wolf for AI.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Wolf Controller",
+   "title": "Wolf Controller",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Wolf Controller",
+   "path": "30_Entities/Products/Wolf Controller.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Sure Click",
+   "title": "Sure Click",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Sure Click",
+   "path": "30_Entities/Products/Sure Click.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Products/Windows x64",
+   "title": "Windows x64",
+   "kind": "entity",
+   "folder": "30_Entities/Products",
+   "entity_group": "ผลิตภัณฑ์",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "ผลิตภัณฑ์ Windows x64",
+   "path": "30_Entities/Products/Windows x64.md",
+   "degree": 1
+  },
+  {
+   "id": "20_Articles/20261213-b1-02",
+   "title": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+   "kind": "case",
+   "folder": "20_Articles",
+   "entity_group": null,
+   "date": "2026-12-12",
+   "case_id": "20261213-b1-02",
+   "crime_type": "AI Trends",
+   "bureau": "Blognone",
+   "area": "ai-trends",
+   "status": "medium",
+   "tags": [
+    "gpt-6-3-astra",
+    "openai",
+    "codex",
+    "persistent-mode",
+    "video-ai",
+    "pricing"
+   ],
+   "excerpt": "OpenAI ปล่อย GPT-6.3 Astra ห่างจาก GPT-6.2 Astra ไม่ถึงหนึ่งเดือน โดยระบุว่าฉลาดขึ้น เร็วขึ้น และทำงานร่วมกับทีมได้ดีขึ้น พร้อมคะแนนเบนช์มาร์กด้านโค้ดดิ้งสูงสุดเกือบทุกหมวด จุดเด่นคือโหมด Persistent ใน Codex และ Respons…",
+   "path": "20_Articles/20261213-b1-02.md",
+   "degree": 17
   }
  ],
  "edges": [
@@ -327830,6 +328032,186 @@
   },
   {
    "source": "20_Articles/20261212-b2-01",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-13",
+   "target": "20_Articles/20261213-b1-01",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "40_Topics/Tech Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Media/Techsauce",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Domains/cybersecurity",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Domains/ai-agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Domains/hardware",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Organizations/HP",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Organizations/Techsauce",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Organizations/Microsoft",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Organizations/Krebs on Security",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Organizations/Bromium",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/People/James Wright",
+   "label": "เกี่ยวข้องกับบุคคล"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Products/HP Wolf Security",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Products/HP Wolf for AI",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Products/Wolf Controller",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Products/Sure Click",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Products/Windows x64",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Places/Seattle",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Articles/20261213-b1-01",
+   "target": "30_Entities/Places/US",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "10_Daily/2026-12-13",
+   "target": "20_Articles/20261213-b1-02",
+   "label": "contains"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "40_Topics/AI Trends",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Media/Blognone",
+   "label": "รายงานโดย"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Domains/llm",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Domains/coding-agents",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Domains/api-pricing",
+   "label": "โดเมน"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Domains/openai",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Domains/codex",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Domains/pricing",
+   "label": "แท็ก"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Organizations/OpenAI",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Organizations/Blognone",
+   "label": "กล่าวถึง"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Products/GPT-6.3 Astra",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Products/GPT-6.2 Astra",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Products/ChatGPT",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Products/Codex",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
+   "target": "30_Entities/Products/Responses API",
+   "label": "ภายใต้โครงการ"
+  },
+  {
+   "source": "20_Articles/20261213-b1-02",
    "target": "30_Entities/Places/US",
    "label": "เกิดที่"
   }
