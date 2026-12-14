@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:39:36+07:00",
+  "total": 11,
+  "files": [
+    "2026-12-14_news.json",
+    "2026-12-14_news.html",
+    "2026-12-14_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261214-b1-01",
+      "slug": "blognone-canva-cora-ai-assistant",
+      "title": "Canva launches Cora, a new AI assistant that understands Canva file structure better",
+      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152407",
+      "published_at": "2026-12-13",
+      "tags": [
+        "canva",
+        "cora",
+        "ai-assistant",
+        "design-agent",
+        "ai-cost"
+      ]
+    },
+    {
+      "id": "20261214-b1-02",
+      "slug": "blognone-hassabis-deepmind-ceo-brin-mallaby",
+      "title": "Biography author explains why Demis Hassabis stepped down as DeepMind CEO because of Sergey Brin",
+      "title_th": "ผู้เขียนหนังสือ Demis Hassabis เล่าเหตุผลที่ออกจากซีอีโอ DeepMind เพราะ Sergey Brin",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.blognone.com/node/152406",
+      "published_at": "2026-12-13",
+      "tags": [
+        "deepmind",
+        "demis-hassabis",
+        "sergey-brin",
+        "agi",
+        "gemini-4"
+      ]
+    },
+    {
+      "id": "20261214-b1-03",
+      "slug": "blognone-gemini-transcribe-live-1-transcribe-1",
+      "title": "Google splits out new speech transcription models: Gemini Transcribe Live 1 and Gemini Transcribe 1",
+      "title_th": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152405",
+      "published_at": "2026-12-13",
+      "tags": [
+        "gemini",
+        "speech-to-text",
+        "transcription",
+        "voice-agents",
+        "google-ai-studio"
+      ]
+    },
+    {
+      "id": "20261214-b1-04",
+      "slug": "blognone-openai-water-electricity-per-query",
+      "title": "OpenAI reveals how much water and electricity one AI query uses",
+      "title_th": "OpenAI เผยข้อมูล 1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152403",
+      "published_at": "2026-12-13",
+      "tags": [
+        "openai",
+        "energy-use",
+        "water-use",
+        "data-center",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "20261214-b2-01",
+      "slug": "tnw-trump-nspm-19-ai-cyber-agencies",
+      "title": "Trump orders US agencies to use AI to find their own cyber weak spots",
+      "title_th": "ทรัมป์สั่งหน่วยงานสหรัฐฯ ใช้ AI ค้นหาจุดอ่อนไซเบอร์ของตนเอง ผ่านบันทึก NSPM-19",
+      "topic_group": "global",
+      "source_name": "TNW",
+      "category": "International",
+      "urgency": "high",
+      "source_url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "published_at": "2026-12-13",
+      "tags": [
+        "nspm-19",
+        "cybersecurity",
+        "us-policy",
+        "ai-defense",
+        "federal-agencies"
+      ]
+    },
+    {
+      "id": "20261214-b2-02",
+      "slug": "toms-hardware-baidu-6144-nvidia-b300-gpus",
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "title_th": "โพสต์ GitHub ที่ถูกลบชี้ Baidu อาจฝึกโมเดล AI บน GPU Nvidia B300 ที่ถูกห้ามขาย จำนวน 6,144 ตัว",
+      "topic_group": "global",
+      "source_name": "Tom's Hardware",
+      "category": "International",
+      "urgency": "medium",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "published_at": "2026-12-13",
+      "tags": [
+        "baidu",
+        "nvidia-b300",
+        "export-controls",
+        "ernie",
+        "gpu-cluster"
+      ]
+    },
+    {
+      "id": "20261214-b2-03",
+      "slug": "reuters-kashkari-ai-not-complete-bubble",
+      "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+      "title_th": "Kashkari จาก Fed ระบุยังไม่เห็นสัญญาณว่าอุตสาหกรรม AI เป็นฟองสบู่",
+      "topic_group": "global",
+      "source_name": "Reuters via SRN News",
+      "category": "International",
+      "urgency": "low",
+      "source_url": "https://srnnews.com/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble/",
+      "published_at": "2026-12-13",
+      "tags": [
+        "ai-bubble",
+        "federal-reserve",
+        "ai-investment",
+        "economy",
+        "productivity"
+      ]
+    },
+    {
+      "id": "20261214-b2-04",
+      "slug": "scmp-retry-tax-chinese-ai-video-generators",
+      "title": "Can't beat the retry tax: the real economics of cheap Chinese AI video generators",
+      "title_th": "เจาะต้นทุนจริงของเครื่องมือสร้างวิดีโอ AI จีนราคาถูก: ภาษี retry ที่ผู้ใช้ต้องจ่าย",
+      "topic_group": "tech-trends",
+      "source_name": "SCMP Tech",
+      "category": "International",
+      "urgency": "low",
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
+      "published_at": "2026-12-13",
+      "tags": [
+        "ai-video",
+        "china-ai",
+        "seedance",
+        "happywan",
+        "generation-cost"
+      ]
+    },
+    {
+      "id": "20261214-b2-05",
+      "slug": "marktechpost-deepmind-alphafold-kinome",
+      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "title_th": "Google DeepMind เปิดตัว AlphaFold Kinome ทำนายไคเนส 154 ล้านรายการใน 6 สปีชีส์",
+      "topic_group": "ai-trends",
+      "source_name": "MarkTechPost",
+      "category": "International",
+      "urgency": "medium",
+      "source_url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "published_at": "2026-12-13",
+      "tags": [
+        "alphafold",
+        "deepmind",
+        "kinase",
+        "protein-biology",
+        "drug-discovery"
+      ]
+    },
+    {
+      "id": "20261214-b3-01",
+      "slug": "toms-hardware-tracebit-ai-agents-retro-game-traps",
+      "title": "AI hacking agents get distracted by retro games during AWS attack tests, buying defenders time",
+      "title_th": "เอเจนต์ AI แฮ็กเกอร์ถูกเกมย้อนยุคดึงความสนใจ ในการทดสอบโจมตี AWS ทำให้ฝ่ายป้องกันได้เวลาเพิ่ม",
+      "topic_group": "ai-trends",
+      "source_name": "Tom's Hardware",
+      "category": "Research",
+      "urgency": "medium",
+      "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+      "published_at": "2026-12-13",
+      "tags": [
+        "ai-agents",
+        "cyber-defense",
+        "canary-credentials",
+        "tracebit",
+        "agent-safety"
+      ]
+    },
+    {
+      "id": "20261214-b3-02",
+      "slug": "the-decoder-management-research-ai-agent-teams",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "title_th": "งานวิจัยการบริหารคนหลายทศวรรษอาจเป็นแนวทางออกแบบทีมเอเจนต์ AI",
+      "topic_group": "ai-trends",
+      "source_name": "The Decoder",
+      "category": "Research",
+      "urgency": "low",
+      "source_url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "published_at": "2026-12-13",
+      "tags": [
+        "multi-agent",
+        "agent-teams",
+        "stanford",
+        "northeastern",
+        "asri"
+      ]
+    }
+  ]
+}
