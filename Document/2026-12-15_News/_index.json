@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T09:39:41+07:00",
+  "total": 10,
+  "files": [
+    "2026-12-15_news.json",
+    "2026-12-15_news.html",
+    "2026-12-15_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261215-b1-01",
+      "slug": "blognone-gemini-agent-in-gemini-app",
+      "title": "Gemini Agent now available in the Gemini app, rolling out to more countries early next year",
+      "title_th": "Gemini Agent เรียกใช้งานผ่านแอป Gemini ได้แล้ว เพิ่มความสามารถมากขึ้น ไทยได้ใช้ต้นปีหน้า",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152418",
+      "published_at": "2026-12-15T06:42:00+07:00",
+      "tags": [
+        "gemini-agent",
+        "google",
+        "ai-agent",
+        "gemini-live",
+        "rollout"
+      ]
+    },
+    {
+      "id": "20261215-b1-02",
+      "slug": "blognone-openai-skydive-voice-computer-control",
+      "title": "OpenAI launches Skydive, a voice-driven AI assistant for controlling a computer",
+      "title_th": "OpenAI เปิดตัว Skydive ผู้ช่วย AI สั่งให้ทำงานต่าง ๆ ในคอมพิวเตอร์ด้วยเสียง",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "high",
+      "source_url": "https://www.blognone.com/node/152417",
+      "published_at": "2026-12-15T05:27:00+07:00",
+      "tags": [
+        "openai",
+        "skydive",
+        "computer-use",
+        "voice-agent",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "20261215-b1-03",
+      "slug": "blognone-deepseek-v4-1-flash-1214",
+      "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, a mid-cycle update rivalling leading AI models",
+      "title_th": "DeepSeek ออกรุ่นอัปเดต DeepSeek-V4.1-Flash-1214 เทียบชั้น AI ชั้นนำ",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152416",
+      "published_at": "2026-12-14T22:08:00+07:00",
+      "tags": [
+        "deepseek",
+        "open-weights",
+        "terminal-bench",
+        "osworld",
+        "ascend"
+      ]
+    },
+    {
+      "id": "20261215-b1-04",
+      "slug": "blognone-amodei-60-minutes-ai-safety",
+      "title": "Dario Amodei on AI's unpredictability and the safety of Anthropic's released models",
+      "title_th": "Dario Amodei ชี้ AI คาดเดายากกว่าเทคโนโลยีเดิม แต่ยืนยันโมเดลที่ Anthropic ปล่อยปลอดภัย",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.blognone.com/node/152415",
+      "published_at": "2026-12-14T21:55:00+07:00",
+      "tags": [
+        "anthropic",
+        "dario-amodei",
+        "ai-safety",
+        "60-minutes",
+        "risk"
+      ]
+    },
+    {
+      "id": "20261215-b1-05",
+      "slug": "blognone-hermes-agent-1-0",
+      "title": "Hermes Agent 1.0 released with prompt caching that cuts API calls by about 15%",
+      "title_th": "Hermes Agent 1.0 ออกแล้ว เพิ่ม prompt caching ลดค่า API ราว 15%",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.blognone.com/node/152414",
+      "published_at": "2026-12-14T17:06:00+07:00",
+      "tags": [
+        "hermes-agent",
+        "nous-research",
+        "agent",
+        "prompt-caching",
+        "freemium"
+      ]
+    },
+    {
+      "id": "20261215-b1-06",
+      "slug": "techsauce-tracebit-decoy-games-distract-ai-attack-agents",
+      "title": "Tracebit's decoy games distract AI attack agents, cutting task completion by 21%",
+      "title_th": "Tracebit ใช้เกม Tetris และ NetHack หลอกเอเจนต์ AI โจมตี ทำงานสำเร็จลดลง 21%",
+      "topic_group": "ai-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/news/tracebit-ai-agents-play-tetris-games-distract-ai-cyberattacks",
+      "published_at": "2026-12-14",
+      "tags": [
+        "tracebit",
+        "ai-agents",
+        "cybersecurity",
+        "deception",
+        "canary"
+      ]
+    },
+    {
+      "id": "20261215-b1-07",
+      "slug": "techsauce-yipintsoi-next-iso-42001-ai-management",
+      "title": "Yip In Tsoi Next earns ISO/IEC 42001:2023 AI management system certification",
+      "title_th": "ยิบอินซอย เน็กซ์ รับรองมาตรฐาน ISO/IEC 42001:2023 ระบบบริหารจัดการ AI",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://techsauce.co/pr-news/yipintsoi-next-iso-iec-42001-2023-ai-management",
+      "published_at": "2026-12-14",
+      "tags": [
+        "iso-42001",
+        "ai-governance",
+        "thailand",
+        "certification",
+        "yipintsoi"
+      ]
+    },
+    {
+      "id": "20261215-b1-08",
+      "slug": "beartai-meta-edits-plus-subscription",
+      "title": "Meta launches Edits Plus: about 170 THB/month for 200GB storage and more AI, challenging CapCut",
+      "title_th": "Meta เปิดตัว Edits Plus ราว 170 บาท/เดือน ให้พื้นที่ 200GB และโควตา AI เพิ่ม ชน CapCut",
+      "topic_group": "tech-trends",
+      "source_name": "Beartai",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.beartai.com/read/1514150/",
+      "published_at": "2026-12-14",
+      "tags": [
+        "meta",
+        "edits",
+        "edits-plus",
+        "capcut",
+        "video-editing"
+      ]
+    },
+    {
+      "id": "20261215-b1-09",
+      "slug": "techtalkthai-openai-gpt-6-3-astra",
+      "title": "OpenAI launches flagship GPT-6.3 Astra with better efficiency and video processing",
+      "title_th": "OpenAI เปิดตัวโมเดลเรือธง GPT-6.3 Astra ประสิทธิภาพและประมวลผลวิดีโอดีขึ้น",
+      "topic_group": "ai-trends",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "urgency": "high",
+      "source_url": "https://www.techtalkthai.com/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "published_at": "2026-12-14",
+      "tags": [
+        "openai",
+        "gpt-6-3-astra",
+        "terminal-bench",
+        "video-ai",
+        "pricing"
+      ]
+    },
+    {
+      "id": "20261215-b2-01",
+      "slug": "openai-blog-is-insurance-the-answer-ai-risk",
+      "title": "Is insurance the answer? Dean Ball on insuring frontier AI loss-of-control risk",
+      "title_th": "OpenAI เผยบทความ Dean Ball เสนอใช้ประกันภัยกำกับความเสี่ยง AI ระดับแนวหน้า",
+      "topic_group": "global",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "urgency": "medium",
+      "source_url": "https://openai.com/index/is-insurance-the-answer/",
+      "published_at": "2026-12-14",
+      "tags": [
+        "openai",
+        "dean-ball",
+        "ai-insurance",
+        "loss-of-control",
+        "regulation"
+      ]
+    }
+  ]
+}
