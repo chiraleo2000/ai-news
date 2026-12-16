@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T09:45:00+07:00",
+  "total": 9,
+  "files": [
+    "2026-12-16_news.json",
+    "2026-12-16_news.html",
+    "2026-12-16_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261216-b1-01",
+      "slug": "blognone-oracle-q2-fy2027-earnings",
+      "title": "Oracle reports Q2 FY2027 earnings: revenue up 38%, cloud infrastructure up 146%",
+      "title_th": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152426",
+      "published_at": "2026-12-15T17:48:00+07:00",
+      "tags": [
+        "oracle",
+        "cloud-infrastructure",
+        "earnings",
+        "ai-infrastructure",
+        "capex"
+      ]
+    },
+    {
+      "id": "20261216-b1-02",
+      "slug": "techsauce-ai-labs-modern-church",
+      "title": "AI labs becoming a 'modern church' as OpenAI, Anthropic and DeepMind draw talent from government",
+      "title_th": "ห้องแล็บ AI กำลังกลายเป็น 'โบสถ์ยุคใหม่' OpenAI, Anthropic, DeepMind ดึงคนเก่งจากรัฐบาล",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/saucy-thoughts/ai-labs-amassing-power-once-held-by-governments-churches",
+      "published_at": "2026-12-15",
+      "tags": [
+        "ai-governance",
+        "talent",
+        "openai",
+        "anthropic",
+        "deepmind",
+        "policy"
+      ]
+    },
+    {
+      "id": "20261216-b1-03",
+      "slug": "techtalkthai-bloom-ai-agents-shell-commands",
+      "title": "Bloom finds AI agents now run more than half of shell commands on enterprise endpoints",
+      "title_th": "Bloom เผย เอเจนต์ AI รันเกินครึ่งของคำสั่งเชลล์บนเอนด์พอยต์องค์กรแล้ว",
+      "topic_group": "tech-trends",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "urgency": "high",
+      "source_url": "https://www.techtalkthai.com/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+      "published_at": "2026-12-15",
+      "tags": [
+        "ai-agents",
+        "endpoint-security",
+        "mcp",
+        "supply-chain",
+        "enterprise-security"
+      ]
+    },
+    {
+      "id": "20261216-b1-04",
+      "slug": "techtalkthai-commscope-physical-layer-ai-data-center",
+      "title": "6 physical layer considerations for Thai enterprises before building an AI data center, by CommScope",
+      "title_th": "6 สิ่งที่ธุรกิจองค์กรไทยต้องพิจารณาในระดับ Physical Layer ก่อนสร้าง AI Data Center โดย CommScope",
+      "topic_group": "thailand",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.techtalkthai.com/commscope-physical-layer-ai-data-center/",
+      "published_at": "2026-12-15",
+      "tags": [
+        "ai-data-center",
+        "liquid-cooling",
+        "sovereign-ai",
+        "thailand",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "20261216-b1-05",
+      "slug": "techtalkthai-gable-ai-outlook-2027",
+      "title": "GABLE unveils AI Outlook 2027: in the AI era, fast fish eat slow fish [PR]",
+      "title_th": "GABLE เปิด AI Outlook 2027 ชี้ยุค AI ปลาเร็วกินปลาช้า [PR]",
+      "topic_group": "thailand",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.techtalkthai.com/gable-ai-outlook-2027-pr/",
+      "published_at": "2026-12-15",
+      "tags": [
+        "ai-outlook-2027",
+        "ai-adoption",
+        "enterprise",
+        "thailand",
+        "press-release"
+      ]
+    },
+    {
+      "id": "20261216-b2-01",
+      "slug": "anthropic-disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+      "title_th": "Anthropic สกัดปฏิบัติการหลอกรับสมัครทหารให้รัสเซียที่ใช้ Claude เป็นเครื่องมือ",
+      "topic_group": "global",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "urgency": "high",
+      "source_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "published_at": "2026-12-15",
+      "tags": [
+        "ai-misuse",
+        "threat-intelligence",
+        "russia",
+        "claude",
+        "trust-and-safety"
+      ]
+    },
+    {
+      "id": "20261216-b2-02",
+      "slug": "anthropic-policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "title_th": "Anthropic เสนอหลักการนโยบาย ให้ผู้ประเมินอิสระเข้าไปทำงานในบริษัท AI แนวหน้า",
+      "topic_group": "global",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "urgency": "high",
+      "source_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "published_at": "2026-12-15",
+      "tags": [
+        "ai-regulation",
+        "independent-evaluation",
+        "ai-safety",
+        "frontier-ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "20261216-b3-01",
+      "slug": "arxiv-rsi-audit-frontier-agents-rl-environments",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "title_th": "RSI-Audit: วัดความสามารถเอเจนต์แนวหน้าในการตรวจสอบสภาพแวดล้อม RL เพื่อการพัฒนาตนเองแบบวนซ้ำ",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.22670",
+      "published_at": "2026-12-14",
+      "tags": [
+        "rsi-audit",
+        "recursive-self-improvement",
+        "agents",
+        "benchmark",
+        "reinforcement-learning",
+        "arxiv"
+      ]
+    },
+    {
+      "id": "20261216-b3-02",
+      "slug": "arxiv-recursive-self-improvement-agent-token-efficiency",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "title_th": "ประเมิน recursive self-improvement เพื่อลดการใช้โทเค็นของเอเจนต์ AI",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "low",
+      "source_url": "https://arxiv.org/abs/2612.22689",
+      "published_at": "2026-12-14",
+      "tags": [
+        "token-efficiency",
+        "recursive-self-improvement",
+        "agents",
+        "aflow",
+        "arxiv"
+      ]
+    }
+  ]
+}
