@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:40:00+07:00",
+  "total": 16,
+  "files": [
+    "2026-12-17_news.json",
+    "2026-12-17_news.html",
+    "2026-12-17_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261217-b1-01",
+      "slug": "blognone-gemini-for-mac-computer-use-free",
+      "title": "Gemini for Mac unlocks Computer Use for free in selected countries, adds Apple app integration and file editing",
+      "title_th": "Gemini for Mac ปลดล็อก Computer Use ใช้ฟรี (ยังไม่มีไทย) เชื่อม Apple Mail/Notes และแก้ไฟล์ได้",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152433",
+      "published_at": "2026-12-16T12:29:00+07:00",
+      "tags": [
+        "gemini",
+        "computer-use",
+        "desktop-agent",
+        "google",
+        "mac"
+      ]
+    },
+    {
+      "id": "20261217-b1-02",
+      "slug": "blognone-openai-preserving-human-understanding",
+      "title": "OpenAI says AI development must not make humans dumber; automated model training must stay under human control",
+      "title_th": "OpenAI ระบุการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง และการเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152435",
+      "published_at": "2026-12-16T16:04:00+07:00",
+      "tags": [
+        "openai",
+        "superintelligence",
+        "ai-safety",
+        "recursive-self-improvement",
+        "human-oversight"
+      ]
+    },
+    {
+      "id": "20261217-b1-03",
+      "slug": "blognone-openai-smart-speaker-q2-2027-rumor",
+      "title": "Rumor: OpenAI smart speaker to go on sale in Q2 2027 at around 10,000 baht",
+      "title_th": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.blognone.com/node/152437",
+      "published_at": "2026-12-16T18:06:00+07:00",
+      "tags": [
+        "openai",
+        "hardware",
+        "smart-speaker",
+        "ming-chi-kuo",
+        "rumor"
+      ]
+    },
+    {
+      "id": "20261217-b1-04",
+      "slug": "blognone-cloudflare-everywhere-on-premise",
+      "title": "Cloudflare launches Cloudflare Everywhere to run its software on-premise as AI agents strain CPU capacity",
+      "title_th": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152432",
+      "published_at": "2026-12-16T12:16:00+07:00",
+      "tags": [
+        "cloudflare",
+        "on-premise",
+        "ai-agents",
+        "cpu-shortage",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "20261217-b1-05",
+      "slug": "blognone-meta-muse-india-launch-upi",
+      "title": "Meta launches Muse AI assistant in India with local app support and UPI payments",
+      "title_th": "Muse เริ่มให้บริการที่อินเดียแล้ว รองรับแอปยอดนิยมในประเทศ และการจ่ายเงินผ่าน UPI",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "low",
+      "source_url": "https://www.blognone.com/node/152438",
+      "published_at": "2026-12-16T18:43:00+07:00",
+      "tags": [
+        "meta",
+        "muse",
+        "india",
+        "ai-assistant",
+        "upi"
+      ]
+    },
+    {
+      "id": "20261217-b1-06",
+      "slug": "techsauce-mit-media-lab-bangkok-bank-ai-for-work",
+      "title": "When AI can do the work, where should people stand? Ideas from MIT Media Lab and Amity at Bangkok Bank event",
+      "title_th": "เมื่อ AI ลงมือทำงานแทนคนได้ องค์กรควรวางคนไว้ตรงไหน และรู้ทันเมื่อ AI โน้มน้าว: ไอเดียจาก MIT Media Lab และ Amity",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/ai/mit-media-lab-bangkok-bank-ai-for-work-human-agency",
+      "published_at": "2026-12-16",
+      "tags": [
+        "mit-media-lab",
+        "bangkok-bank",
+        "ai-for-work",
+        "human-agency",
+        "ai-persuasion"
+      ]
+    },
+    {
+      "id": "20261217-b1-07",
+      "slug": "techsauce-trump-anthropic-valuation-g20",
+      "title": "Trump marvels at Anthropic's rapid valuation at G20 dinner as AI regulation debate continues",
+      "title_th": "Trump ทึ่ง Anthropic ตั้งมาแค่ 5 ปี แต่มีมูลค่ามหาศาลในไม่กี่ปี",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://techsauce.co/news/trump-anthropic-valuation-g20-ai-dispute",
+      "published_at": "2026-12-16",
+      "tags": [
+        "anthropic",
+        "trump",
+        "g20",
+        "ai-regulation",
+        "dario-amodei"
+      ]
+    },
+    {
+      "id": "20261217-b1-08",
+      "slug": "techtalkthai-irregular-series-b-200m",
+      "title": "Irregular raises $200M Series B to strengthen frontier AI security",
+      "title_th": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
+      "topic_group": "ai-trends",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "urgency": "medium",
+      "source_url": "https://www.techtalkthai.com/irregular-series-b-200m/",
+      "published_at": "2026-12-16T13:37:00+07:00",
+      "tags": [
+        "irregular",
+        "ai-security",
+        "funding",
+        "series-b",
+        "frontier-ai"
+      ]
+    },
+    {
+      "id": "20261217-b1-09",
+      "slug": "techtalkthai-google-gemini-titanium-cyber-defense",
+      "title": "Google launches Gemini Titanium, an AI model for cyber defense, for vetted partners",
+      "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI เพื่อการป้องกันไซเบอร์ สำหรับพาร์ตเนอร์ที่ผ่านการคัดกรอง",
+      "topic_group": "ai-trends",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "urgency": "high",
+      "source_url": "https://www.techtalkthai.com/google-launches-gemini-titanium-ai-model-for-cyber-defense/",
+      "published_at": "2026-12-17T06:39:00+07:00",
+      "tags": [
+        "gemini-titanium",
+        "google",
+        "cyber-defense",
+        "vulnerability-discovery",
+        "fairwind-beacon"
+      ]
+    },
+    {
+      "id": "20261217-b2-01",
+      "slug": "anthropic-evidence-from-scaling-agents",
+      "title": "Evidence from scaling agents at Anthropic",
+      "title_th": "หลักฐานจากการขยายขนาดเอเจนต์ที่ Anthropic: 43,000 เอเจนต์ทำงานพร้อมกัน",
+      "topic_group": "ai-trends",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "urgency": "high",
+      "source_url": "https://www.anthropic.com/institute/scaling-agents",
+      "published_at": "2026-12-15",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agent-teams",
+        "ai-rnd",
+        "scaling"
+      ]
+    },
+    {
+      "id": "20261217-b2-02",
+      "slug": "anthropic-economic-index-undercurrents-dec-2026",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "title_th": "รายงาน Anthropic Economic Index: Undercurrents ผลของ AI ต่อผลิตภาพและตลาดแรงงานสหรัฐฯ",
+      "topic_group": "global",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "urgency": "medium",
+      "source_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published_at": "2026-12-15",
+      "tags": [
+        "anthropic",
+        "economic-index",
+        "productivity",
+        "labor-market",
+        "ai-exposure"
+      ]
+    },
+    {
+      "id": "20261217-b2-03",
+      "slug": "deepmind-gemini-4-accelerating-science",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "title_th": "Gemini 4 ช่วยนักวิทยาศาสตร์เร่งงานวิจัย ตั้งแต่ควอนตัม โปรตีน ไปจนถึงซอฟต์แวร์จำลอง",
+      "topic_group": "ai-trends",
+      "source_name": "Google DeepMind",
+      "category": "International",
+      "urgency": "high",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published_at": "2026-12-15",
+      "tags": [
+        "gemini-4",
+        "google-deepmind",
+        "ai-for-science",
+        "alphafold",
+        "quantum"
+      ]
+    },
+    {
+      "id": "20261217-b2-04",
+      "slug": "deepmind-lyria-4-music-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "title_th": "Lyria 4: โมเดลสร้างเพลงของ Google ยกระดับเป็นผู้ร่วมผลิต แก้ไขรายส่วนและรายเครื่องดนตรีได้",
+      "topic_group": "tech-trends",
+      "source_name": "Google DeepMind",
+      "category": "International",
+      "urgency": "low",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published_at": "2026-12-15",
+      "tags": [
+        "lyria-4",
+        "google-deepmind",
+        "music-generation",
+        "synthid",
+        "gemini-api"
+      ]
+    },
+    {
+      "id": "20261217-b2-05",
+      "slug": "openai-dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "title_th": "OpenAI เผย Dynamic Weird Machine Programming: GPT-6 Cyber ปรับการโจมตีสดจนเจาะช่องโหว่ NGINX ได้ทุกครั้ง",
+      "topic_group": "ai-trends",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "urgency": "high",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "published_at": "2026-12-15",
+      "tags": [
+        "openai",
+        "gpt-6-cyber",
+        "exploit",
+        "nginx",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "20261217-b3-01",
+      "slug": "arxiv-zevo-autonomous-model-development",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "title_th": "Zevo: ระบบหลายเอเจนต์พัฒนาโมเดลภาษาให้ปรับปรุงตัวเองอัตโนมัติ ชนะโมเดลที่มนุษย์เทรนบนชุดทดสอบ held-out",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.22933",
+      "published_at": "2026-12-14",
+      "tags": [
+        "zevo",
+        "self-improvement",
+        "multi-agent",
+        "llm-training",
+        "zevobench"
+      ]
+    },
+    {
+      "id": "20261217-b3-02",
+      "slug": "arxiv-bigrabbit-local-moe-serving",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "title_th": "BigRabbit: เอนจินรัน MoE ในเครื่องบน GPU ผู้บริโภค ปรับขนาด batch แบบไดนามิก เร็วกว่าเดิมสูงสุด 1.75 เท่า",
+      "topic_group": "tech-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "low",
+      "source_url": "https://arxiv.org/abs/2612.22935",
+      "published_at": "2026-12-14",
+      "tags": [
+        "moe",
+        "local-inference",
+        "gpu",
+        "serving-engine",
+        "batching"
+      ]
+    }
+  ]
+}
