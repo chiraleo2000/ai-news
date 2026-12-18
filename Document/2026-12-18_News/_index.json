@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:40:00+07:00",
+  "total": 15,
+  "files": [
+    "2026-12-18_news.json",
+    "2026-12-18_news.html",
+    "2026-12-18_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261218-b1-01",
+      "slug": "blognone-google-ftc-1b-school-ai-mode-off",
+      "title": "Google pays $1B to settle FTC suit and lets schools turn off AI Mode in Search",
+      "title_th": "Google จ่าย $1 พันล้านยุติคดี FTC พร้อมให้โรงเรียนปิด AI Mode ใน Search ได้",
+      "topic_group": "global",
+      "source_url": "https://www.blognone.com/node/152447",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b1-02",
+      "slug": "blognone-nvidia-nemotron-3-5-decision",
+      "title": "NVIDIA launches Nemotron 3.5 Decision, an open decision model focused on speed",
+      "title_th": "NVIDIA เปิดตัว Nemotron 3.5 Decision โมเดลตัดสินใจแบบเปิด เน้นความเร็ว",
+      "topic_group": "ai-trends",
+      "source_url": "https://www.blognone.com/node/152448",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b1-03",
+      "slug": "blognone-meta-muse-image-2-video-2",
+      "title": "Meta updates image and video models to Muse Image 2 and Muse Video 2",
+      "title_th": "Meta อัปเดตโมเดลสร้างภาพและวิดีโอเป็น Muse Image 2 และ Muse Video 2",
+      "topic_group": "tech-trends",
+      "source_url": "https://www.blognone.com/node/152446",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b1-04",
+      "slug": "blognone-adobe-turn-off-generative-ai",
+      "title": "Adobe adds option to turn off all Generative AI in Photoshop and Lightroom",
+      "title_th": "Adobe เพิ่มตัวเลือกปิด Generative AI ทั้งหมดใน Photoshop และ Lightroom",
+      "topic_group": "tech-trends",
+      "source_url": "https://www.blognone.com/node/152443",
+      "urgency": "low"
+    },
+    {
+      "id": "20261218-b1-05",
+      "slug": "techsauce-south-korea-ai-for-all-free-agent",
+      "title": "South Korea launches free 'AI for All' agent for everyone on homegrown models",
+      "title_th": "เกาหลีใต้แจก AI Agent ฟรีให้คนทั้งประเทศ ขับเคลื่อนด้วยโมเดลที่พัฒนาเอง",
+      "topic_group": "global",
+      "source_url": "https://techsauce.co/ai/south-korea-ai-for-all-free-ai-agent-homegrown-models",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b1-06",
+      "slug": "techsauce-google-gemini-live-duplex-1",
+      "title": "Google launches real-time voice models Gemini Live 1 and Gemini Live Duplex 1",
+      "title_th": "Google เปิดตัว Gemini Live 1 และ Gemini Live Duplex 1 โมเดลสนทนาเสียงเรียลไทม์",
+      "topic_group": "ai-trends",
+      "source_url": "https://techsauce.co/ai/google-gemini-live-duplex-1-talk-like-human",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b1-07",
+      "slug": "beartai-google-flow-creative-agent",
+      "title": "Google upgrades Google Flow agent to plan, create and edit 60-second videos from one prompt",
+      "title_th": "Google อัปเกรดเอเจนต์ใน Google Flow วางแผน สร้าง ตัดต่อวิดีโอ 60 วินาทีในพรอมต์เดียว",
+      "topic_group": "tech-trends",
+      "source_url": "https://www.beartai.com/read/1514358/",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b1-08",
+      "slug": "techtalkthai-nutanix-next-bangkok-2026",
+      "title": "Nutanix .NEXT on Tour Bangkok 2026: one platform for hybrid cloud and agentic AI",
+      "title_th": "Nutanix .NEXT on Tour Bangkok 2026 หนึ่งแพลตฟอร์มสำหรับไฮบริดคลาวด์และ Agentic AI",
+      "topic_group": "thailand",
+      "source_url": "https://www.techtalkthai.com/nutanix-next-on-tour-bangkok-2026-one-platform-one-experience/",
+      "urgency": "low"
+    },
+    {
+      "id": "20261218-b1-09",
+      "slug": "techsauce-daywork-pre-series-a",
+      "title": "Daywork closes Pre-Series A led by Finno Efra and CyberAgent Capital to develop AI",
+      "title_th": "Daywork ปิดระดมทุน Pre-Series A จาก Finno Efra และ CyberAgent Capital เพื่อพัฒนา AI",
+      "topic_group": "thailand",
+      "source_url": "https://techsauce.co/deal-digest/daywork-pre-series-a-finno-efra-cyberagent-capital",
+      "urgency": "low"
+    },
+    {
+      "id": "20261218-b2-01",
+      "slug": "anthropic-claude-conjectures",
+      "title": "Introducing Claude Conjectures: an open catalog of AI-generated biology discoveries with up to $100M in grants",
+      "title_th": "Anthropic เปิดตัว Claude Conjectures แคตตาล็อกข้อสันนิษฐานชีววิทยาที่ Claude ค้นพบ พร้อมทุนสูงสุด $100 ล้าน",
+      "topic_group": "ai-trends",
+      "source_url": "https://www.anthropic.com/conjectures",
+      "urgency": "high"
+    },
+    {
+      "id": "20261218-b2-02",
+      "slug": "huggingface-smolswarm-self-distillation",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "title_th": "SmolSwarm: สอนเอเจนต์ให้ทำงานร่วมกันด้วย self-distillation",
+      "topic_group": "ai-trends",
+      "source_url": "https://huggingface.co/blog/smolswarm",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b2-03",
+      "slug": "huggingface-mapping-ai-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "title_th": "แผนที่ระบบนิเวศการประเมิน AI: ความเชี่ยวชาญ การเข้าถึง และความเปิดเผย",
+      "topic_group": "global",
+      "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b2-04",
+      "slug": "huggingface-ibm-granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: augmenting frontier models with Granite Switch",
+      "title_th": "IBM Granite Switch 4.1.2 เสริมโมเดลชั้นนำด้วยอแดปเตอร์เฉพาะทาง",
+      "topic_group": "tech-trends",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b3-01",
+      "slug": "arxiv-molmoweb2-open-visual-web-agents",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "title_th": "MolmoWeb2: เอเจนต์เว็บเชิงภาพแบบเปิดที่พัฒนาด้วยการเรียนรู้แบบเสริมกำลัง",
+      "topic_group": "ai-trends",
+      "source_url": "https://arxiv.org/abs/2612.27067",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261218-b3-02",
+      "slug": "arxiv-sampling-lm-by-perturbing-weights",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "title_th": "การสุ่มตัวอย่างจากโมเดลภาษาด้วยการรบกวนน้ำหนัก",
+      "topic_group": "ai-trends",
+      "source_url": "https://arxiv.org/abs/2612.27227",
+      "urgency": "low"
+    }
+  ]
+}
