@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:42:03+07:00",
+  "total": 14,
+  "files": [
+    "2026-12-19_news.json",
+    "2026-12-19_news.html",
+    "2026-12-19_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261219-b1-01",
+      "slug": "techtalkthai-gemini-helium",
+      "title": "Google launches Gemini Helium, a faster and cheaper model than Hydrogen for high-volume workloads and subagents",
+      "title_th": "Google เปิดตัว Gemini Helium โมเดลเร็วและประหยัดกว่า Hydrogen สำหรับงานปริมาณมากและ Subagent",
+      "topic_group": "tech-trends",
+      "source_url": "https://www.techtalkthai.com/google-launches-gemini-helium-fast-ai-model-for-high-volume-workloads/",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b1-02",
+      "slug": "techtalkthai-mistral-5-nano-flash",
+      "title": "Mistral launches Nano and Flash, the first two models of the Mistral 5 family",
+      "title_th": "Mistral เปิดตัว Nano และ Flash สองโมเดลแรกจากตระกูล Mistral 5",
+      "topic_group": "ai-trends",
+      "source_url": "https://www.techtalkthai.com/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b1-03",
+      "slug": "techtalkthai-msc-ai-dlc-kiro-workshop",
+      "title": "MSC uses Use Case Discovery and AI-DLC workshops to turn business problems into application prototypes with Kiro for 30+ organizations",
+      "title_th": "MSC ใช้เวิร์กช็อป Use Case Discovery และ AI-DLC ช่วยลูกค้ากว่า 30 องค์กรสร้างต้นแบบแอปด้วย Kiro",
+      "topic_group": "thailand",
+      "source_url": "https://www.techtalkthai.com/msc-use-case-discovery-ai-dlc-workshop-kiro-application-prototype-guest-post/",
+      "urgency": "low"
+    },
+    {
+      "id": "20261219-b1-04",
+      "slug": "techsauce-science-breakthrough-2026-ai-mathematics",
+      "title": "Science names AI's impact on mathematics its 2026 Breakthrough of the Year after AI-assisted work on the Riemann problem",
+      "title_th": "Science ยกให้ AI กับคณิตศาสตร์เป็น Breakthrough of the Year 2026 หลัง AI ช่วยพิสูจน์ปัญหา Riemann",
+      "topic_group": "ai-trends",
+      "source_url": "https://techsauce.co/news/science-breakthrough-of-the-year-2026-ai-mathematics-riemann",
+      "urgency": "high"
+    },
+    {
+      "id": "20261219-b1-05",
+      "slug": "techsauce-mit-ai-written-applications-hiring",
+      "title": "AI-written applications make it harder for graduates to get hired, an MIT study finds",
+      "title_th": "ใบสมัครที่ AI เขียนทำให้ผู้จบใหม่หางานยากขึ้น งานวิจัย MIT ชี้นายจ้างหันพึ่งประสบการณ์และการแนะนำ",
+      "topic_group": "global",
+      "source_url": "https://techsauce.co/saucy-thoughts/-ai-written-applications-graduates-harder-to-get-hired",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b1-06",
+      "slug": "techsauce-embeddinggemma-biomedicine",
+      "title": "Google DeepMind launches EmbeddingGemma for Biomedicine, one embedding model for X-rays, medical reports and gene data",
+      "title_th": "Google DeepMind เปิดตัว EmbeddingGemma for Biomedicine โมเดลเดียวค้นหาภาพเอกซเรย์ รายงานแพทย์ และข้อมูลยีน",
+      "topic_group": "ai-trends",
+      "source_url": "https://techsauce.co/healthtech/google-deepmind-embeddinggemma-biomedicine-medical-ai-embedding",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b1-07",
+      "slug": "techsauce-yc-top-100-companies-2026",
+      "title": "Y Combinator unveils its 2026 Top 100 most valuable startups, led by AI and fintech",
+      "title_th": "Y Combinator เปิดรายชื่อ Top 100 สตาร์ทอัพมูลค่าสูงสุดปี 2026 AI และฟินเทคนำ",
+      "topic_group": "global",
+      "source_url": "https://techsauce.co/tech-and-biz/yc-top-100-companies-2026",
+      "urgency": "low"
+    },
+    {
+      "id": "20261219-b2-01",
+      "slug": "openai-gpt-live-1-2-full-duplex-video",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "title_th": "OpenAI เปิดตัว GPT-Live-1.2 โมเดลเสียงที่ฟัง พูด และมองเห็นพร้อมกันแบบ full-duplex",
+      "topic_group": "tech-trends",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b2-02",
+      "slug": "thenewstack-meta-muse-glimmer-1-5",
+      "title": "Meta's Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+      "title_th": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลเขียนโค้ดระดับ Haiku รันในเครื่อง Mac ได้",
+      "topic_group": "tech-trends",
+      "source_url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b2-03",
+      "slug": "anthropic-expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "title_th": "Anthropic ขยายมาตรการป้องกัน บล็อก Claude ไม่ให้ช่วยวิจัย pretraining ของ LLM",
+      "topic_group": "ai-trends",
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "urgency": "high"
+    },
+    {
+      "id": "20261219-b2-04",
+      "slug": "huggingface-qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "title_th": "Hugging Face เผยอะแดปเตอร์ LoRA ตัวเดียวช่วย Qwen4 เขียนโค้ดแบบเอเจนต์ประหยัดโทเคนทุกระดับการให้เหตุผล",
+      "topic_group": "tech-trends",
+      "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "urgency": "low"
+    },
+    {
+      "id": "20261219-b3-01",
+      "slug": "arxiv-frontiercutbench-video-editing-agents",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "title_th": "FrontierCutBench เบนช์มาร์กวัดเอเจนต์ AI ด้านการตัดต่อและผลิตวิดีโออาชีพ",
+      "topic_group": "ai-trends",
+      "source_url": "https://arxiv.org/abs/2612.29424",
+      "urgency": "low"
+    },
+    {
+      "id": "20261219-b3-02",
+      "slug": "arxiv-rl-llm-judge-bias-cot-monitors",
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "title_th": "งานวิจัยชี้ monitor แบบ CoT และ white-box อาจพลาดอคติที่โมเดลเรียนรู้จาก RL ร่วมกับ LLM judge",
+      "topic_group": "ai-trends",
+      "source_url": "https://arxiv.org/abs/2612.29341",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261219-b3-03",
+      "slug": "arxiv-causal-verification-agentic-ai-responsibility",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "title_th": "Measurement Is Not Enough: การตรวจสอบเชิงสาเหตุของความรับผิดชอบของเอเจนต์ AI",
+      "topic_group": "ai-trends",
+      "source_url": "https://arxiv.org/abs/2612.29395",
+      "urgency": "low"
+    }
+  ]
+}
