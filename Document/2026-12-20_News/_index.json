@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:35:00+07:00",
+  "total": 12,
+  "files": [
+    "2026-12-20_news.json",
+    "2026-12-20_news.html",
+    "2026-12-20_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261220-b1-01",
+      "slug": "techsauce-verity-harding-ai-trust",
+      "title": "Former Google DeepMind policy chief Verity Harding: AI is growing fast but trust may not keep up",
+      "title_th": "AI โตเร็ว แต่ความเชื่อใจอาจโตไม่ทัน อดีต Google DeepMind ชวนธุรกิจพิสูจน์ว่าเทคโนโลยีช่วยคนอย่างไร",
+      "topic_group": "global",
+      "source_url": "https://techsauce.co/ai/verity-harding-ai-trust-hp-amplify-2026",
+      "urgency": "low"
+    },
+    {
+      "id": "20261220-b1-02",
+      "slug": "tcc-us-states-sue-ai-giants",
+      "title": "From Facebook harms to AI: US states sue tech giants, prompting calls for tighter consumer protection in Thailand",
+      "title_th": "จากภัยเฟซบุ๊ก สู่ AI สหรัฐฯ ฟ้องบริษัทยักษ์ใหญ่ เทคโนโลยี เร่งคุมเสี่ยงก่อนกระทบผู้บริโภค",
+      "topic_group": "thailand",
+      "source_url": "https://tcc.or.th/191269_sue-big-corp-ai_article",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261220-b1-03",
+      "slug": "blognone-entity-list-novagate-cloud",
+      "title": "US Commerce adds 47 companies to Entity List chip export controls, including Thailand's Novagate Cloud",
+      "title_th": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud",
+      "topic_group": "thailand",
+      "source_url": "https://www.blognone.com/node/152458",
+      "urgency": "high"
+    },
+    {
+      "id": "20261220-b1-04",
+      "slug": "blognone-microsoft-pqc-2027",
+      "title": "Microsoft brings forward its post-quantum cryptography upgrade from 2029 to 2027",
+      "title_th": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027",
+      "topic_group": "tech-trends",
+      "source_url": "https://www.blognone.com/node/152457",
+      "urgency": "low"
+    },
+    {
+      "id": "20261220-b1-05",
+      "slug": "investing-th-faa-ai-air-traffic",
+      "title": "FAA considers letting AI handle some air traffic control tasks with less human intervention",
+      "title_th": "FAA พิจารณาให้ AI ควบคุมเครื่องบินโดยมีมนุษย์แทรกแซงน้อยลง",
+      "topic_group": "global",
+      "source_url": "https://th.investing.com/news/economy-news/article-861713",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261220-b1-06",
+      "slug": "infoquest-india-child-online-safety-rules",
+      "title": "India proposes tighter rules on children's use of social media and online games, including AI chatbots",
+      "title_th": "อินเดียเสนอมาตรการคุมเข้มเด็กใช้โซเชียลมีเดีย-เกมออนไลน์",
+      "topic_group": "global",
+      "source_url": "https://infoquest.co.th/2026/695716",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261220-b2-01",
+      "slug": "anadolu-anthropic-2-trillion-market-cap",
+      "title": "Anthropic's market value tops $2 trillion, closing in on SpaceX",
+      "title_th": "Anthropic มูลค่าตลาดทะลุ 2 ล้านล้านดอลลาร์ ไล่ตามหลัง SpaceX",
+      "topic_group": "global",
+      "source_url": "https://m.aa.com.tr/en/world/anthropic-s-market-value-tops-2-trillion-closing-in-on-spacex/4164417",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261220-b2-02",
+      "slug": "axios-openai-skydive-security",
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "title_th": "Axios เตือนความเสี่ยงด้านความปลอดภัยของ Skydive ฟีเจอร์ควบคุมคอมพิวเตอร์ของ OpenAI",
+      "topic_group": "tech-trends",
+      "source_url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "urgency": "high"
+    },
+    {
+      "id": "20261220-b2-03",
+      "slug": "aiinfo-prime-intellect-intellect-4",
+      "title": "Prime Intellect releases 284B-parameter INTELLECT-4 model",
+      "title_th": "Prime Intellect เปิดตัว INTELLECT-4 โมเดลโอเพนเวต 284B พารามิเตอร์ สำหรับงานเอเจนต์ระยะยาว",
+      "topic_group": "ai-trends",
+      "source_url": "https://ai.info/news/prime-intellect-intellect-4-284b-model-release",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261220-b2-04",
+      "slug": "hermes-nvidia-cascade-3",
+      "title": "NVIDIA's Cascade-3 beats larger coding agents with only 3B active parameters",
+      "title_th": "NVIDIA เปิด Nemotron-Labs Cascade-3 โมเดล MoE 30B active 3B สำหรับ coding agent",
+      "topic_group": "ai-trends",
+      "source_url": "https://hermes-ai.net/news/nvidia-s-cascade-3-beats-larger-coding-agents-with-only-3b-active-parameters",
+      "urgency": "medium"
+    },
+    {
+      "id": "20261220-b2-05",
+      "slug": "politicaleye-meta-mtia-roadmap",
+      "title": "Meta expands its in-house AI chip ambitions with a four-generation MTIA roadmap",
+      "title_th": "Meta เผยโรดแมปชิป AI MTIA 4 รุ่นถึงปี 2027 ลดการพึ่งพา Nvidia",
+      "topic_group": "tech-trends",
+      "source_url": "https://politicaleye.news/meta-mtia-ai-chip-roadmap-2027-data-centers/",
+      "urgency": "low"
+    },
+    {
+      "id": "20261220-b3-01",
+      "slug": "sulat-google-model-specializer",
+      "title": "Google Research's Model Specializer tunes models for experts",
+      "title_th": "Google Research เปิดตัว Model Specializer เอเจนต์ปรับแต่งโมเดลให้ผู้เชี่ยวชาญโดเมน",
+      "topic_group": "ai-trends",
+      "source_url": "https://news.sulat.com/2026/12/20/model-specializer/",
+      "urgency": "medium"
+    }
+  ]
+}
