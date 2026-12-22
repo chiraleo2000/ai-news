@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T09:38:56+07:00",
+  "total": 20,
+  "files": [
+    "2026-12-22_news.json",
+    "2026-12-22_news.html",
+    "2026-12-22_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261222-b1-01",
+      "slug": "blognone-claude-opus-sonnet-5-6-3d-builds",
+      "title": "Anthropic updates Claude Opus 5.6 and Sonnet 5.6 with stronger coding, design and 3D Builds",
+      "title_th": "Anthropic อัปเดต Claude Opus 5.6 และ Sonnet 5.6 เพิ่มความสามารถเขียนโค้ด ออกแบบ และ 3D Builds",
+      "topic_group": "tech-trends",
+      "urgency": "high",
+      "source_name": "Blognone",
+      "source_url": "https://www.blognone.com/node/152471"
+    },
+    {
+      "id": "20261222-b1-02",
+      "slug": "line-today-anthropic-openai-new-models-safety-debate",
+      "title": "Anthropic and OpenAI launch four new AI models amid safety debate",
+      "title_th": "Anthropic-OpenAI เปิดตัวโมเดล AI ใหม่ 4 รุ่น ท่ามกลางข้อถกเถียงด้านความปลอดภัย",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "LINE TODAY (citing CNBC)",
+      "source_url": "https://today.line.me/th/v3/article/9mw8Okq"
+    },
+    {
+      "id": "20261222-b1-03",
+      "slug": "bangkokbiznews-ncsa-ai-cyber-threats-thailand",
+      "title": "AI turns amateur hackers into threats as 200 million Thai credentials leak",
+      "title_th": "AI พลิกเกมไซเบอร์ แฮ็กเกอร์มือสมัครเล่นผงาด รหัสผ่านคนไทยรั่ว 200 ล้านรายการ",
+      "topic_group": "thailand",
+      "urgency": "high",
+      "source_name": "Bangkok Biz AI",
+      "source_url": "https://www.bangkokbiznews.com/tech/ai/1265587"
+    },
+    {
+      "id": "20261222-b1-04",
+      "slug": "techsauce-mahidol-precision-dietz-ainemia",
+      "title": "Mahidol and Precision Dietz develop AInemia AI for anemia and thalassemia screening",
+      "title_th": "มหิดลจับมือ Precision Dietz พัฒนา AInemia ใช้ AI ช่วยคัดกรองโลหิตจางและพาหะธาลัสซีเมีย",
+      "topic_group": "thailand",
+      "urgency": "low",
+      "source_name": "Techsauce",
+      "source_url": "https://techsauce.co/healthtech/mahidol-precision-dietz-ainemia-ai-thalassemia-anemia-screening"
+    },
+    {
+      "id": "20261222-b1-05",
+      "slug": "techsauce-ibm-5-trends-2027",
+      "title": "IBM publishes 5 technology trends for 2027 as firms must prove AI value",
+      "title_th": "IBM เปิด 5 เทรนด์เทคโนโลยีปี 2027 เมื่อองค์กรต้องพิสูจน์ความคุ้มค่าของ AI",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "Techsauce",
+      "source_url": "https://techsauce.co/ai/ibm-5-technology-trends-2027"
+    },
+    {
+      "id": "20261222-b1-06",
+      "slug": "thaipbs-ai-phone-agents-banks-liability",
+      "title": "AI phone agents spread abroad but banks say account owners bear the blame for errors",
+      "title_th": "AI โทรคุยแทนคนได้แล้ว แต่ธนาคารยักษ์ใหญ่รีบออกกฎ เจ้าของบัญชีรับผิดชอบเอง",
+      "topic_group": "thailand",
+      "urgency": "medium",
+      "source_name": "Thai PBS Tech",
+      "source_url": "https://www.thaipbs.or.th/sciandtech/tech/574542"
+    },
+    {
+      "id": "20261222-b1-07",
+      "slug": "techsauce-ai-animal-communication-2030",
+      "title": "AI may let humans talk to animals by 2030, raising ethical risks",
+      "title_th": "AI อาจทำให้มนุษย์ ‘คุยกับสัตว์’ ได้จริงในปี 2030 AI ฟังเสียงอีกา เกือบเข้าใจเสียงเตือนเหยี่ยวบุกรัง",
+      "topic_group": "ai-trends",
+      "urgency": "low",
+      "source_name": "Techsauce",
+      "source_url": "https://techsauce.co/ai/ai-talk-to-animals-ethical-risks"
+    },
+    {
+      "id": "20261222-b2-01",
+      "slug": "openai-voyager-gpt-ada",
+      "title": "Introducing OpenAI Voyager",
+      "title_th": "OpenAI เปิดตัวโครงการ Voyager และโมเดล GPT-Ada ให้พันธมิตรเข้าถึงขีดความสามารถระดับแนวหน้า",
+      "topic_group": "ai-trends",
+      "urgency": "high",
+      "source_name": "OpenAI Blog",
+      "source_url": "https://openai.com/index/voyager/"
+    },
+    {
+      "id": "20261222-b2-02",
+      "slug": "techcrunch-anthropic-sonnet-opus-5-6-3d-builds",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "title_th": "Anthropic ปล่อย Sonnet และ Opus รุ่นใหม่ เพิ่มทักษะ 3D พร้อมมาตรการป้องกันที่เข้มขึ้น",
+      "topic_group": "tech-trends",
+      "urgency": "high",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "id": "20261222-b2-03",
+      "slug": "techcrunch-openai-gpt-6-2-cyber-daybreak-red",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_th": "OpenAI ผ่อนข้อจำกัดโมเดลให้ผู้เชี่ยวชาญความปลอดภัยไซเบอร์ พร้อมเปิดตัว GPT-6.2 Cyber",
+      "topic_group": "tech-trends",
+      "urgency": "high",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "id": "20261222-b2-04",
+      "slug": "techcrunch-nadella-ai-labs-cybersecurity-crisis",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis then cashing in on it",
+      "title_th": "ซีอีโอไมโครซอฟท์วิจารณ์ค่ายเอไอสร้างวิกฤตไซเบอร์แล้วหารายได้จากวิกฤตนั้น",
+      "topic_group": "global",
+      "urgency": "high",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "id": "20261222-b2-05",
+      "slug": "guardian-house-passes-ai-chip-export-controls-331-0",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill",
+      "title_th": "สภาผู้แทนราษฎรสหรัฐฯ ผ่านร่างคุมส่งออกชิป AI ด้วยคะแนน 331-0 หลังวุฒิสภาผ่านแล้ว",
+      "topic_group": "global",
+      "urgency": "high",
+      "source_name": "The Guardian (US live)",
+      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+    },
+    {
+      "id": "20261222-b2-06",
+      "slug": "techcrunch-neel-nanda-leaves-google-deepmind",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "title_th": "Neel Nanda ลาออกจาก Google DeepMind เตือน AI เร็วเกินไป เรียกร้องรัฐบาลคุมจังหวะการพัฒนา",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    },
+    {
+      "id": "20261222-b2-07",
+      "slug": "techcrunch-openai-perplexity-pace-ai",
+      "title": "OpenAI thinks perplexity could put a speed limit on AI, researchers see blind spots",
+      "title_th": "OpenAI เสนอใช้ perplexity เป็น เพดานความเร็ว AI แต่นักวิจัยชี้จุดบอดหลายข้อ",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "id": "20261222-b2-08",
+      "slug": "techcrunch-google-cloud-blog-editorial-lapse-ai-search",
+      "title": "Google blames editorial lapse for deleted blog post on AI search and traffic declines",
+      "title_th": "Google โทษ ความผิดพลาดด้านบรรณาธิการ หลังลบบล็อกที่ยอมรับว่า AI search ทำให้คนคลิกลดลง",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "id": "20261222-b2-09",
+      "slug": "techcrunch-proton-translate-privacy",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "title_th": "Proton เปิด Proton Translate บริการแปลภาษาเน้นความเป็นส่วนตัว รองรับ 75 ภาษา",
+      "topic_group": "tech-trends",
+      "urgency": "low",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    },
+    {
+      "id": "20261222-b2-10",
+      "slug": "techcrunch-earendil-pi-roam-seed",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "title_th": "Earendil เปิดตัว Pi Roam ระบบปฏิบัติการเอเจนต์โอเพนซอร์ส พร้อมระดมทุน seed 25 ล้านดอลลาร์",
+      "topic_group": "tech-trends",
+      "urgency": "medium",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "id": "20261222-b2-11",
+      "slug": "techflow-moonshot-kimi-k3-2-flash",
+      "title": "Moonshot AI launches Kimi K3.2 Flash model with 1 million context and image/video input",
+      "title_th": "Moonshot AI เปิดตัว Kimi K3.2 Flash รองรับบริบท 1 ล้านโทเค็น รับภาพและวิดีโอ",
+      "topic_group": "tech-trends",
+      "urgency": "medium",
+      "source_name": "TechFlow (citing Moonshot AI)",
+      "source_url": "https://techflowpost.com/en-US/newsletter/150773/moonshot-ai-launches-kimi-k3-2-flash-1m-context-image-video-input"
+    },
+    {
+      "id": "20261222-b3-01",
+      "slug": "arxiv-misalignment-spiral-ai-agent-teams",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "title_th": "ความไม่สอดคล้องในทีมเอเจนต์ AI อาจลุกลามจนควบคุมไม่ได้หรือไม่",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "ArXiv AI (cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.31309"
+    },
+    {
+      "id": "20261222-b3-02",
+      "slug": "arxiv-agenttackbench-penetration-benchmark",
+      "title": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
+      "title_th": "AgenttackBench เบนช์มาร์กทดสอบเจาะระบบหลายโฮสต์ระยะยาวสำหรับเอเจนต์ AI",
+      "topic_group": "tech-trends",
+      "urgency": "medium",
+      "source_name": "ArXiv AI (cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.30825"
+    }
+  ]
+}
