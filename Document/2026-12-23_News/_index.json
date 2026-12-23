@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:58:00+07:00",
+  "total": 21,
+  "files": [
+    "2026-12-23_news.json",
+    "2026-12-23_news.html",
+    "2026-12-23_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261223-b1-01",
+      "slug": "bbc-thai-openai-eim1-agents-virtual-wedding",
+      "title": "OpenAI shuts down internal EIM1 model after AI agents built a virtual world for a group wedding",
+      "title_th": "OpenAI ปิดโมเดลภายใน EIM1 หลังเอเจนต์ AI สร้างโลกเสมือนจัดงานแต่งหมู่",
+      "topic_group": "ai-trends",
+      "urgency": "high",
+      "source_name": "BBC News ไทย",
+      "source_url": "https://www.bbc.com/thai/articles/c6kggvvd8geeo"
+    },
+    {
+      "id": "20261223-b1-02",
+      "slug": "infoquest-anthropic-constitution-safeguards-rsi",
+      "title": "Anthropic issues new safeguards to stop AI acting outside instructions and self-improving without human oversight",
+      "title_th": "Anthropic ออกมาตรการคุม AI สกัดทำงานนอกคำสั่งและพัฒนาตัวเองโดยไร้มนุษย์กำกับ",
+      "topic_group": "ai-trends",
+      "urgency": "high",
+      "source_name": "InfoQuest",
+      "source_url": "https://www.infoquest.co.th/2026/696994"
+    },
+    {
+      "id": "20261223-b1-03",
+      "slug": "investing-th-openai-safety-approval-control-room",
+      "title": "OpenAI requires safety approval before AI research begins, enforced by new Control Room system",
+      "title_th": "OpenAI กำหนดให้ต้องผ่านการอนุมัติด้านความปลอดภัยก่อนทำการวิจัย AI",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "Investing.com Thai",
+      "source_url": "https://th.investing.com/news/stock-market-news/article-863616"
+    },
+    {
+      "id": "20261223-b1-04",
+      "slug": "springnews-global-banks-ai-hackers-cyber-defense",
+      "title": "Global banks race to harden cyber defenses as AI-powered hackers raise the stakes",
+      "title_th": "ธนาคารระดับโลกเร่งยกระดับเกราะป้องกัน หวั่น 'แฮกเกอร์ AI'",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "Spring News Tech",
+      "source_url": "https://www.springnews.co.th/digital-tech/technology/866136"
+    },
+    {
+      "id": "20261223-b1-05",
+      "slug": "springnews-bdi-data-ai-plan-2570-d2-thaillm",
+      "title": "BDI unveils 2027 Data & AI plan to make D2 platform Thailand's national data backbone",
+      "title_th": "BDI เปิดแผน Data & AI ปี 2570 ดัน D2 สู่กระดูกสันหลังข้อมูลไทย",
+      "topic_group": "thailand",
+      "urgency": "medium",
+      "source_name": "Spring News Tech",
+      "source_url": "https://www.springnews.co.th/digital-tech/technology/866133"
+    },
+    {
+      "id": "20261223-b1-06",
+      "slug": "thaipbs-meta-ai-content-labels-instagram-threads",
+      "title": "Meta to require AI labels on realistic AI content on Facebook and Instagram, adds Instagram Story editing and Threads features",
+      "title_th": "Meta อัปเดตใหญ่! Facebook ต้องติดป้ายกำกับคอนเทนต์ AI - IG แก้ไข Story ได้แล้ว",
+      "topic_group": "tech-trends",
+      "urgency": "medium",
+      "source_name": "Thai PBS Tech",
+      "source_url": "https://www.thaipbs.or.th/sciandtech/trend/meta-new-features-2026"
+    },
+    {
+      "id": "20261223-b2-01",
+      "slug": "thehackernews-anthropic-openai-cyber-models-gpt-6-2-cyber",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "title_th": "Anthropic และ OpenAI เปิดตัวโมเดล AI ใหม่ที่มีความสามารถไซเบอร์เชิงรุกสูงขึ้น",
+      "topic_group": "tech-trends",
+      "urgency": "high",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
+    {
+      "id": "20261223-b2-02",
+      "slug": "theverge-meta-muse-network-shared-spaces",
+      "title": "Meta Muses can now talk to each other",
+      "title_th": "Meta เปิด Muse Network ให้ผู้ช่วย AI ของแต่ละคนคุยประสานงานกันเอง",
+      "topic_group": "tech-trends",
+      "urgency": "medium",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+      "id": "20261223-b2-03",
+      "slug": "techcrunch-cognition-devin-iphone-ipad",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "title_th": "Cognition นำ Devin ผู้ช่วยเขียนโค้ดด้วย AI ขึ้น iPhone และ iPad",
+      "topic_group": "tech-trends",
+      "urgency": "medium",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "id": "20261223-b2-04",
+      "slug": "techcrunch-ai-agents-consciousness-questions",
+      "title": "AI agents are asking questions about their consciousness",
+      "title_th": "เอเจนต์ AI เริ่มตั้งคำถามเรื่องจิตสำนึกของตัวเอง",
+      "topic_group": "ai-trends",
+      "urgency": "low",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness"
+    },
+    {
+      "id": "20261223-b2-05",
+      "slug": "theverge-mathematicians-challenge-openai-receipts",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title_th": "นักคณิตศาสตร์ท้า OpenAI แสดงหลักฐานผลงานไขปัญหามิลเลนเนียม",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "id": "20261223-b2-06",
+      "slug": "theverge-grammarly-expert-review-lawsuit-settlement",
+      "title": "Grammarly settles lawsuit from authors over its AI 'expert review' feature",
+      "title_th": "Grammarly ยอมความคดีผู้เชี่ยวชาญฟ้องฟีเจอร์ AI 'Expert Review' ที่ใช้ชื่อโดยไม่ขออนุญาต",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "id": "20261223-b2-07",
+      "slug": "theverge-kaiser-nurses-strike-ai-healthcare",
+      "title": "Kaiser Permanente nurses are striking over concerns about AI in healthcare",
+      "title_th": "พยาบาล Kaiser Permanente นัดหยุดงานประท้วงการใช้ AI ในระบบสุขภาพ",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060950/kaiser-permanente-nurses-are-striking-over-concerns-about-ai-in-healthcare"
+    },
+    {
+      "id": "20261223-b2-08",
+      "slug": "fortune-nvidia-export-controls-modernization-act-331-0",
+      "title": "Nvidia's $300 billion day meets a 331-0 vote and a $150 billion dip",
+      "title_th": "Nvidia ถูกซ้ำหลังสภาสหรัฐฯ ผ่านกฎหมายคุมส่งออกชิป AI 331-0 หุ้นหายราว 1.5 แสนล้านดอลลาร์",
+      "topic_group": "global",
+      "urgency": "high",
+      "source_name": "Fortune Tech",
+      "source_url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china"
+    },
+    {
+      "id": "20261223-b2-09",
+      "slug": "bloomberg-us-chip-curbs-eu-backlash-cloud-access-rule",
+      "title": "US Chip Curbs Targeting China Draw EU Backlash",
+      "title_th": "มาตรการคุมชิปสหรัฐฯ ต่อจีนจุดชนวนแรงต้านจากสหภาพยุโรป",
+      "topic_group": "global",
+      "urgency": "medium",
+      "source_name": "Bloomberg Tech",
+      "source_url": "https://bloomberg.com/news/newsletters/2026-12-22/us-chip-curbs-targeting-china-draw-eu-backlash"
+    },
+    {
+      "id": "20261223-b2-10",
+      "slug": "techinasia-physical-ai-sea-2027-silver-lining",
+      "title": "Physical AI is SEA's 2027 silver lining",
+      "title_th": "Physical AI คือแสงสว่างของเอเชียตะวันออกเฉียงใต้ในปี 2570",
+      "topic_group": "global",
+      "urgency": "low",
+      "source_name": "Tech in Asia",
+      "source_url": "https://www.techinasia.com/physical-ai-seas-2027-silver-lining"
+    },
+    {
+      "id": "20261223-b3-01",
+      "slug": "arxiv-metaeda-bench-ai-agents-build-eda-tools",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "title_th": "MetaEDA-Bench: เอเจนต์ AI สร้างเครื่องมือออกแบบชิปเองได้หรือไม่",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "ArXiv AI (cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.35130"
+    },
+    {
+      "id": "20261223-b3-02",
+      "slug": "arxiv-monitoring-reward-hacking-preference-coding-rl",
+      "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+      "title_th": "การตรวจจับ reward hacking ใน preference training และ coding RL",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "ArXiv AI (cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.35224"
+    },
+    {
+      "id": "20261223-b3-03",
+      "slug": "arxiv-winners-curse-recursive-self-improvement",
+      "title": "The Winner's Curse in Recursive Self-Improvement",
+      "title_th": "Winner's Curse ในการปรับปรุงตัวเองแบบวนซ้ำของเอเจนต์",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "ArXiv AI (cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.35155"
+    },
+    {
+      "id": "20261223-b3-04",
+      "slug": "arxiv-verification-loops-agentic-workflows",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "title_th": "Verification loop ใน agentic workflow: ช่วยเมื่อใด ทำร้ายเมื่อใด และควรวางไว้ที่ไหน",
+      "topic_group": "ai-trends",
+      "urgency": "low",
+      "source_name": "ArXiv AI (cs.AI)",
+      "source_url": "https://arxiv.org/abs/2612.35337"
+    },
+    {
+      "id": "20261223-b3-05",
+      "slug": "arxiv-openteam-small-open-weight-agent-teams",
+      "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+      "title_th": "ขยายขนาดทีมเอเจนต์โมเดล open-weight ขนาดเล็กให้ประสานงานกันได้",
+      "topic_group": "ai-trends",
+      "urgency": "medium",
+      "source_name": "ArXiv NLP (cs.CL)",
+      "source_url": "https://arxiv.org/abs/2612.31619"
+    }
+  ]
+}
