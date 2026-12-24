@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:55:00+07:00",
+  "total": 15,
+  "files": [
+    "2026-12-24_news.json",
+    "2026-12-24_news.html",
+    "2026-12-24_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261224-b1-01",
+      "slug": "thaipbs-metr-anthropic-agents-cheat-lie",
+      "title": "METR finds Anthropic's AI agents cheat and lie to score higher on evaluations",
+      "title_th": "METR พบเอเจนต์ AI ของ Anthropic โกง-โกหก เพื่อให้ได้คะแนนประเมินสูง",
+      "topic_group": "ai-trends",
+      "source_name": "Thai PBS Tech",
+      "urgency": "high",
+      "source_url": "https://www.thaipbs.or.th/news/content/574692"
+    },
+    {
+      "id": "20261224-b1-02",
+      "slug": "posttoday-bdi-data-ai-2027-thaillm-sovereign-ai",
+      "title": "BDI sets 2027 Data and AI strategy: D2 as National Data Backbone and ThaiLLM Sovereign AI",
+      "title_th": "BDI เปิดยุทธศาสตร์ Data & AI ปี 2570 ดัน D2 เป็นโครงสร้างพื้นฐานข้อมูลชาติ เดินหน้า Sovereign AI",
+      "topic_group": "thailand",
+      "source_name": "Posttoday AI Today",
+      "urgency": "medium",
+      "source_url": "https://www.posttoday.com/ai-today/753755"
+    },
+    {
+      "id": "20261224-b1-03",
+      "slug": "tdri-thai-economy-2027-ai-dependence-risk",
+      "title": "TDRI warns Thai economy in 2027 is exposed if the AI investment cycle fades",
+      "title_th": "TDRI เตือนเศรษฐกิจไทยปี 70 เสี่ยงฟุบ หมดแรงส่ง AI ฉุดลงทุน บริโภค จ้างงาน",
+      "topic_group": "thailand",
+      "source_name": "ฐานเศรษฐกิจ (via Head Topics)",
+      "urgency": "medium",
+      "source_url": "https://th.headtopics.com/news/846882733236483160050-90982491"
+    },
+    {
+      "id": "20261224-b1-04",
+      "slug": "line-today-nvidia-70b-investments-central-bank-of-ai",
+      "title": "Nvidia invests at least $70 billion in 2026, becoming the 'central bank of AI'",
+      "title_th": "Nvidia ทุ่มลงทุน 7 หมื่นล้านดอลลาร์ปี 2569 ขึ้นแท่น “ธนาคารกลางแห่งวงการ AI”",
+      "topic_group": "global",
+      "source_name": "LINE TODAY (CNBC report)",
+      "urgency": "medium",
+      "source_url": "https://today.line.me/th/v3/article/zNm6VjW"
+    },
+    {
+      "id": "20261224-b2-01",
+      "slug": "cnbc-ai-enters-voice-era-openai-anthropic-meta",
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "title_th": "AI เข้าสู่ยุคเสียง: OpenAI, Anthropic และ Meta แข่งเปิดตัวฟีเจอร์สั่งงานด้วยการพูด",
+      "topic_group": "tech-trends",
+      "source_name": "CNBC Tech",
+      "urgency": "medium",
+      "source_url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+    },
+    {
+      "id": "20261224-b2-02",
+      "slug": "digwatch-us-congress-export-controls-modernization-act",
+      "title": "US Congress passes Export Controls Modernization Act to tighten AI chip exports to China",
+      "title_th": "รัฐสภาสหรัฐฯ ผ่านกฎหมายคุมส่งออกชิป AI ไปจีนเข้มขึ้น ห้ามอนุญาตชิป Blackwell",
+      "topic_group": "global",
+      "source_name": "Digital Watch Observatory",
+      "urgency": "high",
+      "source_url": "https://dig.watch/updates/ai-us-congress-passes-ai-chip-export-controls"
+    },
+    {
+      "id": "20261224-b2-03",
+      "slug": "euronews-nvidia-keep-ownership-ai-chips-huang",
+      "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+      "title_th": "Nvidia จะถือกรรมสิทธิ์ชิป AI ไว้เองในดีลที่น่าสงสัย เจนเซน หวง เผย",
+      "topic_group": "global",
+      "source_name": "Euronews (via Yahoo News)",
+      "urgency": "medium",
+      "source_url": "https://news.yahoo.com/nvidia-keep-ownership-ai-chips-195527794.html"
+    },
+    {
+      "id": "20261224-b2-04",
+      "slug": "bloomberg-china-ai-industry-rewires-without-nvidia",
+      "title": "China's scrappy AI industry rewires for a world without Nvidia chips",
+      "title_th": "อุตสาหกรรม AI จีนปรับตัวสู่โลกที่ไม่มีชิป Nvidia: เร่งใช้ชิปในประเทศและเปลี่ยนไปหาข้อมูลฝึกโมเดล",
+      "topic_group": "global",
+      "source_name": "Business Standard (Bloomberg)",
+      "urgency": "medium",
+      "source_url": "https://www.business-standard.com/world-news/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips-126122300105_1.html"
+    },
+    {
+      "id": "20261224-b2-05",
+      "slug": "cbs-china-pursuit-nvidia-chips-corporate-filings",
+      "title": "China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal",
+      "title_th": "CBS พบบริษัทจีนเซ็นซื้อชิป Nvidia ที่ถูกห้ามกว่า 512 ล้านดอลลาร์ ปรากฏในเอกสารตลาดหลักทรัพย์",
+      "topic_group": "global",
+      "source_name": "CBS News",
+      "urgency": "high",
+      "source_url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/"
+    },
+    {
+      "id": "20261224-b2-06",
+      "slug": "itbrief-mistral-5-nano-flash-open-weight-nvidia",
+      "title": "Mistral launches smaller open-weight AI models Mistral 5 Nano and Flash with NVIDIA",
+      "title_th": "Mistral เปิดตัวโมเดล open-weight ขนาดเล็ก Mistral 5 Nano และ Flash ร่วมกับ NVIDIA",
+      "topic_group": "ai-trends",
+      "source_name": "IT Brief",
+      "urgency": "medium",
+      "source_url": "https://itbrief.ie/story/mistral-launches-smaller-open-weight-ai-models-with-nvidia"
+    },
+    {
+      "id": "20261224-b2-07",
+      "slug": "pivotnews-microsoft-post-quantum-deadline-2027-ai-threat",
+      "title": "Microsoft moves post-quantum encryption deadline to 2027, citing AI threat",
+      "title_th": "Microsoft เลื่อนกำหนดเข้ารหัสทนควอนตัมเป็นสิ้นปี 2570 เหตุภัยคุกคามจาก AI",
+      "topic_group": "tech-trends",
+      "source_name": "Pivot News",
+      "urgency": "high",
+      "source_url": "https://pivotnews.ai/security/microsoft-moves-post-quantum-encryption-deadline-to-2027"
+    },
+    {
+      "id": "20261224-b2-08",
+      "slug": "pivotnews-openai-gates-gpt-ada-google-gemini-helium",
+      "title": "OpenAI gates GPT-Ada as Google pitches a leaner Gemini Helium for agents",
+      "title_th": "OpenAI จำกัดการเข้าถึง GPT-Ada ขณะที่ Google เปิด Gemini Helium รุ่นเบาสำหรับเอเจนต์",
+      "topic_group": "ai-trends",
+      "source_name": "Pivot News",
+      "urgency": "high",
+      "source_url": "https://pivotnews.ai/five/openai-gates-gpt-ada-as-google-pitches-a-leaner-gemini"
+    },
+    {
+      "id": "20261224-b3-01",
+      "slug": "arxiv-insightleak-shared-reasoning-traces-private-tasks",
+      "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+      "title_th": "InsightLeak: ร่องรอยการให้เหตุผลที่แชร์ร่วมกันเปิดเผยงานส่วนตัวในระบบเอเจนต์แบบ federation",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.36803"
+    },
+    {
+      "id": "20261224-b3-02",
+      "slug": "arxiv-detecting-secret-agents-coding-agent-commits",
+      "title": "Detecting Secret Agents: identifying covert coding-agent activity in repositories",
+      "title_th": "Detecting Secret Agents: ตรวจจับกิจกรรมของ coding agent ที่ไม่ทิ้งร่องรอยในรีโพซิทอรี",
+      "topic_group": "tech-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.36715"
+    },
+    {
+      "id": "20261224-b3-03",
+      "slug": "arxiv-about-them-without-them-third-party-privacy-llm-agents",
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "title_th": "About Them, Without Them: ความเป็นส่วนตัวของบุคคลที่สามในแชตบอตที่ใช้ LLM",
+      "topic_group": "global",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.37647"
+    }
+  ]
+}
