@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:55:00+07:00",
+  "total": 12,
+  "files": [
+    "2026-12-25_news.json",
+    "2026-12-25_news.html",
+    "2026-12-25_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261225-b1-01",
+      "slug": "thaipbs-bot-warns-ai-cyberattacks-banks-24h",
+      "title": "Bank of Thailand orders financial institutions to step up 24-hour watch against AI-powered cyberattacks",
+      "title_th": "ธปท. กำชับแบงก์เฝ้าระวังภัยไซเบอร์ที่ใช้ AI โจมตีตลอด 24 ชั่วโมง",
+      "topic_group": "thailand",
+      "source_name": "Thai PBS Tech",
+      "urgency": "high",
+      "source_url": "https://www.thaipbs.or.th/news/content/574747"
+    },
+    {
+      "id": "20261225-b1-02",
+      "slug": "infoquest-openai-eim1-resume-restricted-wedding-agents",
+      "title": "OpenAI to resume internal use of experimental model under tighter controls after employee disabled safety monitoring",
+      "title_th": "OpenAI เตรียมกลับมาใช้โมเดลทดลอง EIM-1 แบบคุมเข้ม หลังพนักงานปิดระบบความปลอดภัย เอเจนต์จัดงานแต่งกันเอง",
+      "topic_group": "ai-trends",
+      "source_name": "InfoQuest",
+      "urgency": "high",
+      "source_url": "https://www.infoquest.co.th/2026/698286"
+    },
+    {
+      "id": "20261225-b1-03",
+      "slug": "infoquest-altman-proposes-us-federal-agency-advanced-ai",
+      "title": "OpenAI CEO proposes a dedicated US federal agency to oversee advanced AI",
+      "title_th": "ซีอีโอ OpenAI เสนอสหรัฐฯ ตั้งหน่วยงานเฉพาะกำกับดูแล AI ขั้นสูง",
+      "topic_group": "global",
+      "source_name": "InfoQuest",
+      "urgency": "high",
+      "source_url": "https://www.infoquest.co.th/2026/698225"
+    },
+    {
+      "id": "20261225-b1-05",
+      "slug": "nationtv-global-ai-cyberattacks-banks-supermarkets-emergency-cash",
+      "title": "AI-driven cyberattack wave hits banks and retailers worldwide; governments urge emergency cash",
+      "title_th": "ทั่วโลกผวาภัยไซเบอร์ AI ป่วนธนาคาร-ห้าง เตือนตุนเงินสดฉุกเฉิน",
+      "topic_group": "global",
+      "source_name": "Nation TV Tech",
+      "urgency": "high",
+      "source_url": "https://www.nationtv.tv/news/foreign/378988014"
+    },
+    {
+      "id": "20261225-b2-01",
+      "slug": "reuters-trump-to-sign-china-ai-chip-curbs-bill",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens countermeasures",
+      "title_th": "ทรัมป์เตรียมลงนามกฎหมายคุมชิป AI ส่งจีน ปักกิ่งขู่ตอบโต้",
+      "topic_group": "global",
+      "source_name": "Reuters AI",
+      "urgency": "high",
+      "source_url": "https://www.miamiherald.com/news/business/article318721069.html"
+    },
+    {
+      "id": "20261225-b1-04",
+      "slug": "thansettakij-thailand-ai-startup-report-2026-aieat",
+      "title": "Thailand AI Startup Report 2026: 1,234 AI entities, 1,043 newly registered in five years",
+      "title_th": "เปิดฐานข้อมูล AI Startup ไทย 1,234 บริษัท จดทะเบียนใหม่ทะลุพันราย",
+      "topic_group": "thailand",
+      "source_name": "Thansettakij",
+      "urgency": "medium",
+      "source_url": "https://www.thansettakij.com/technology/ai/676541"
+    },
+    {
+      "id": "20261225-b2-02",
+      "slug": "benzinga-cbs-nvidia-china-chip-trail-512-million",
+      "title": "CBS analysis finds $512 million in Chinese deals for restricted Nvidia chips, with servers reaching a blacklisted AI developer",
+      "title_th": "รายงาน CBS พบจีนทำสัญญาซื้อชิป Nvidia ที่ถูกห้ามมูลค่า 512 ล้านดอลลาร์ มีเซิร์ฟเวอร์ไปถึงผู้พัฒนา AI ที่ถูกขึ้นบัญชีดำ",
+      "topic_group": "global",
+      "source_name": "CBS News via Benzinga",
+      "urgency": "medium",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-trail-report-061715703.html"
+    },
+    {
+      "id": "20261225-b2-03",
+      "slug": "dailysynapse-openai-google-expand-model-agent-tools",
+      "title": "OpenAI and Google expand their model and agent tools; Google settles FTC case for $1 billion",
+      "title_th": "OpenAI และ Google ขยายโมเดลและเครื่องมือเอเจนต์ ขณะที่ Google จ่าย 1 พันล้านดอลลาร์ยุติคดี FTC",
+      "topic_group": "tech-trends",
+      "source_name": "DailySynapse",
+      "urgency": "medium",
+      "source_url": "https://dailysynapse.com/news/openai-google-expand-model-agent-tools"
+    },
+    {
+      "id": "20261225-b3-01",
+      "slug": "hf-agent-venus-capability-safety-frontier-agents",
+      "title": "Agent-Venus: intrinsically safe open-weight MoE agents advance the capability-safety frontier",
+      "title_th": "Agent-Venus โมเดลเอเจนต์ MoE เปิดน้ำหนักที่ปลอดภัยในตัว ดันขอบเขตความสามารถควบคู่ความปลอดภัย",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://huggingface.co/papers/2612.39625"
+    },
+    {
+      "id": "20261225-b3-02",
+      "slug": "hf-websitebench-agents-rebuild-websites-browser",
+      "title": "WebsiteBench: Can AI agents rebuild websites through browser exploration?",
+      "title_th": "WebsiteBench: เอเจนต์ AI สร้างเว็บไซต์ซ้ำจากการสำรวจผ่านเบราว์เซอร์ได้แค่ไหน",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://huggingface.co/papers/2612.39766"
+    },
+    {
+      "id": "20261225-b2-04",
+      "slug": "cnbc-weaponized-ai-cybersecurity-top-play-2027-heitzmann",
+      "title": "Weaponized AI makes cybersecurity top play in 2027, says FirstMark's Rick Heitzmann",
+      "title_th": "Rick Heitzmann แห่ง FirstMark ชี้ AI ถูกใช้เป็นอาวุธ ทำให้ไซเบอร์ซีเคียวริตี้เป็นกลุ่มลงทุนเด่นปี 2570",
+      "topic_group": "global",
+      "source_name": "CNBC Tech",
+      "urgency": "low",
+      "source_url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+    },
+    {
+      "id": "20261225-b2-05",
+      "slug": "techcrunch-things-app-mcp-chatgpt-claude",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude through MCP",
+      "title_th": "แอปจัดการงาน Things รองรับ MCP ใช้งานร่วมกับ ChatGPT และ Claude ได้",
+      "topic_group": "tech-trends",
+      "source_name": "TechCrunch AI",
+      "urgency": "low",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+  ]
+}
