@@ -50,3 +50,11 @@ data/ai-news-mcp.sqlite-*
 github-pages/data/ai-news-mcp.sqlite
 github-pages/data/ai-news-mcp.sqlite-*
 
+# Local-only obsolete / WIP files (never commit to public repo)
+build_*_today.py
+combine_today.py
+mcp/_wip-*/
+*.bak-*
+_tmp_*
+all-news.code-workspace
+
