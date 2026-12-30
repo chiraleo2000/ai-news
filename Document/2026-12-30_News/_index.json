@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:20:00+07:00",
+  "total": 6,
+  "files": [
+    "2026-12-30_news.json",
+    "2026-12-30_news.html",
+    "2026-12-30_news.pdf"
+  ],
+  "articles": [
+    {
+      "id": "20261230-b1-01",
+      "slug": "google-gemini-4-hydrogen-carbon-code-stolen-test-system",
+      "title": "Google hacked: attackers steal code of Gemini 4 Hydrogen and Gemini 4 Carbon from a test system",
+      "title_th": "กูเกิลถูกแฮก คนร้ายขโมย \"โค้ด\" ของ Gemini 4 Hydrogen และ Gemini 4 Carbon จากระบบทดสอบ",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "urgency": "high",
+      "source_url": "https://www.blognone.com/node/152509"
+    },
+    {
+      "id": "20261230-b1-02",
+      "slug": "claude-desktop-umber-finch-device-profiling-fraud-test",
+      "title": "Claude Desktop found secretly profiling users' PCs; Anthropic says it was a fraud-prevention test",
+      "title_th": "พบ Claude Desktop แอบเก็บข้อมูลในเครื่องผู้ใช้ Anthropic ชี้แจงว่าเป็นการทดสอบป้องกัน Fraud",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "high",
+      "source_url": "https://www.blognone.com/node/152505"
+    },
+    {
+      "id": "20261230-b1-03",
+      "slug": "openrouter-verified-zdr-zero-data-retention-providers",
+      "title": "OpenRouter launches Verified ZDR label for providers independently verified not to retain prompts",
+      "title_th": "OpenRouter เปิดตัว Verified ZDR สำหรับผู้ให้บริการที่ผ่านการตรวจสอบว่าไม่เก็บข้อมูลจริง",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "urgency": "medium",
+      "source_url": "https://www.blognone.com/node/152504"
+    },
+    {
+      "id": "20261230-b1-04",
+      "slug": "singapore-police-charge-megaspeed-nvidia-servers-161m",
+      "title": "Singapore police charge Megaspeed over illegal transfer of 576 servers with NVIDIA chips worth US$161.84 million",
+      "title_th": "ตำรวจสิงคโปร์ตั้งข้อหา Megaspeed ของ Alice Huang ลักลอบโอนเซิร์ฟเวอร์ที่มีชิป NVIDIA",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "urgency": "high",
+      "source_url": "https://www.blognone.com/node/152506"
+    },
+    {
+      "id": "20261230-b3-01",
+      "slug": "evilbench-autonomous-red-team-agents-business-consequences",
+      "title": "EvilBench: benchmarking autonomous red-team agents on real-world business consequences",
+      "title_th": "EvilBench: เบนช์มาร์กวัดความสามารถเอเจนต์ red-team อัตโนมัติในการสร้างความเสียหายทางธุรกิจจริง",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.45258"
+    },
+    {
+      "id": "20261230-b3-02",
+      "slug": "when-agents-can-rewrite-model-weights",
+      "title": "When Agents Can Rewrite Model Weights: coding agents edit LLM weights directly without gradients",
+      "title_th": "When Agents Can Rewrite Model Weights: เอเจนต์เขียนโค้ดแก้น้ำหนักโมเดลโดยตรงโดยไม่ใช้ gradient",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "urgency": "medium",
+      "source_url": "https://arxiv.org/abs/2612.44245"
+    }
+  ]
+}
